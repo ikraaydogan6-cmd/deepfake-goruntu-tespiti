@@ -1,0 +1,608 @@
+{
+ "1": [
+  {
+   "yontem": "crossref_doi",
+   "http": 200,
+   "bayt": 30784,
+   "baslik": "Shortcut learning in deep neural networks",
+   "dergi": "Nature Machine Intelligence",
+   "cilt": "2",
+   "sayi": "11",
+   "sayfa": "665-673",
+   "yil": 2020,
+   "doi": "10.1038/s42256-020-00257-z",
+   "yazarlar": [
+    "Robert Geirhos",
+    "Jörn-Henrik Jacobsen",
+    "Claudio Michaelis",
+    "Richard Zemel",
+    "Wieland Brendel",
+    "Matthias Bethge",
+    "Felix A. Wichmann"
+   ]
+  }
+ ],
+ "2": [
+  {
+   "yontem": "crossref_arama",
+   "http": 200,
+   "bayt": 14947,
+   "adaylar": [
+    {
+     "baslik": "CNN-Generated Images Are Surprisingly Easy to Spot… for Now",
+     "dergi": "2020 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+     "cilt": null,
+     "sayi": null,
+     "sayfa": "8692-8701",
+     "yil": 2020,
+     "doi": "10.1109/cvpr42600.2020.00872",
+     "yazarlar": [
+      "Sheng-Yu Wang",
+      "Oliver Wang",
+      "Richard Zhang",
+      "Andrew Owens",
+      "Alexei A. Efros"
+     ]
+    },
+    {
+     "baslik": "AI-generated image detectors are surprisingly easy to mislead… for now",
+     "dergi": "2024 Asia Pacific Signal and Information Processing Association Annual Summit and Conference (APSIPA ASC)",
+     "cilt": null,
+     "sayi": null,
+     "sayfa": "1-5",
+     "yil": 2024,
+     "doi": "10.1109/apsipaasc63619.2025.10849104",
+     "yazarlar": [
+      "Zihang Lyu",
+      "Jun Xiao",
+      "Cong Zhang",
+      "Kin-Man Lam"
+     ]
+    },
+    {
+     "baslik": "Table 15: Confusion matrix for classification performed on generated textures features images using CNN.",
+     "dergi": "",
+     "cilt": null,
+     "sayi": null,
+     "sayfa": null,
+     "yil": null,
+     "doi": "10.7717/peerj-cs.536/table-15",
+     "yazarlar": []
+    }
+   ]
+  }
+ ],
+ "3": [
+  {
+   "yontem": "crossref_arama",
+   "http": 200,
+   "bayt": 35388,
+   "adaylar": [
+    {
+     "baslik": "Towards Universal Fake Image Detectors that Generalize Across Generative Models",
+     "dergi": "2023 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+     "cilt": null,
+     "sayi": null,
+     "sayfa": "24480-24489",
+     "yil": 2023,
+     "doi": "10.1109/cvpr52729.2023.02345",
+     "yazarlar": [
+      "Utkarsh Ojha",
+      "Yuheng Li",
+      "Yong Jae Lee"
+     ]
+    },
+    {
+     "baslik": "A mixture of generative models strategy helps humans generalize across tasks",
+     "dergi": "",
+     "cilt": null,
+     "sayi": null,
+     "sayfa": null,
+     "yil": 2021,
+     "doi": "10.1101/2021.02.16.431506",
+     "yazarlar": [
+      "Santiago Herce Castañón",
+      "Pedro Cardoso-Leite",
+      "Irene Altarelli",
+      "C. Shawn Green",
+      "Paul Schrater",
+      "Daphne Bavelier"
+     ]
+    },
+    {
+     "baslik": "Continuous fake media detection: Adapting deepfake detectors to new generative techniques",
+     "dergi": "Computer Vision and Image Understanding",
+     "cilt": "249",
+     "sayi": null,
+     "sayfa": "104143",
+     "yil": 2024,
+     "doi": "10.1016/j.cviu.2024.104143",
+     "yazarlar": [
+      "Francesco Tassone",
+      "Luca Maiano",
+      "Irene Amerini"
+     ]
+    }
+   ]
+  }
+ ],
+ "4": [
+  {
+   "yontem": "arxiv",
+   "http": 200,
+   "bayt": 3471,
+   "arxiv": "2306.08571",
+   "baslik": "GenImage: A Million-Scale Benchmark for Detecting AI-Generated Image",
+   "yayin": "2023-06-14T15:21:09Z",
+   "yazarlar": [
+    "Mingjian Zhu",
+    "Hanting Chen",
+    "Qiangyu Yan",
+    "Xudong Huang",
+    "Guanyu Lin",
+    "Wei Li",
+    "Zhijun Tu",
+    "Hailin Hu"
+   ],
+   "journal_ref": null,
+   "doi": null
+  }
+ ],
+ "5": [
+  {
+   "yontem": "arxiv",
+   "http": 200,
+   "bayt": 2798,
+   "arxiv": "2403.17608",
+   "baslik": "Fake or JPEG? Revealing Common Biases in Generated Image Detection Datasets",
+   "yayin": "2024-03-26T11:39:00Z",
+   "yazarlar": [
+    "Patrick Grommelt",
+    "Louis Weiss",
+    "Franz-Josef Pfreundt",
+    "Janis Keuper"
+   ],
+   "journal_ref": null,
+   "doi": null
+  }
+ ],
+ "6": [
+  {
+   "yontem": "crossref_doi",
+   "http": 200,
+   "bayt": 12196,
+   "baslik": "Mobile Computational Photography: A Tour",
+   "dergi": "Annual Review of Vision Science",
+   "cilt": "7",
+   "sayi": "1",
+   "sayfa": "571-604",
+   "yil": 2021,
+   "doi": "10.1146/annurev-vision-093019-115521",
+   "yazarlar": [
+    "Mauricio Delbracio",
+    "Damien Kelly",
+    "Michael S. Brown",
+    "Peyman Milanfar"
+   ]
+  },
+  {
+   "yontem": "arxiv",
+   "http": 200,
+   "bayt": 2401,
+   "arxiv": "2102.09000",
+   "baslik": "Mobile Computational Photography: A Tour",
+   "yayin": "2021-02-17T19:43:28Z",
+   "yazarlar": [
+    "Mauricio Delbracio",
+    "Damien Kelly",
+    "Michael S. Brown",
+    "Peyman Milanfar"
+   ],
+   "journal_ref": null,
+   "doi": null
+  }
+ ],
+ "7": [
+  {
+   "yontem": "arxiv",
+   "http": 200,
+   "bayt": 3181,
+   "arxiv": "2509.21864",
+   "baslik": "Deepfakes: we need to re-think the concept of \"real\" images",
+   "yayin": "2025-09-26T04:40:13Z",
+   "yazarlar": [
+    "Janis Keuper",
+    "Margret Keuper"
+   ],
+   "journal_ref": null,
+   "doi": null
+  }
+ ],
+ "8": [
+  {
+   "yontem": "crossref_doi",
+   "http": 200,
+   "bayt": 5827,
+   "baslik": "CIFAKE: Image Classification and Explainable Identification of AI-Generated Synthetic Images",
+   "dergi": "IEEE Access",
+   "cilt": "12",
+   "sayi": null,
+   "sayfa": "15642-15650",
+   "yil": 2024,
+   "doi": "10.1109/access.2024.3356122",
+   "yazarlar": [
+    "Jordan J. Bird",
+    "Ahmad Lotfi"
+   ]
+  }
+ ],
+ "9": [
+  {
+   "yontem": "url",
+   "url": "https://www.kaggle.com/datasets/birdy654/cifake-real-and-ai-generated-synthetic-images",
+   "http": 200,
+   "bayt": 13438
+  }
+ ],
+ "10": [
+  {
+   "yontem": "url",
+   "url": "https://www.kaggle.com/datasets/sanketghadge1/openfake-data-20k-img",
+   "http": 200,
+   "bayt": 13352
+  }
+ ],
+ "11": [
+  {
+   "yontem": "arxiv",
+   "http": 200,
+   "bayt": 3426,
+   "arxiv": "2509.09495",
+   "baslik": "OpenFake: An Open Dataset and Platform Toward Real-World Deepfake Detection",
+   "yayin": "2025-09-11T14:34:22Z",
+   "yazarlar": [
+    "Victor Livernoche",
+    "Akshatha Arodi",
+    "Andreea Musulan",
+    "Zachary Yang",
+    "Adam Salvail",
+    "Gaétan Marceau Caron",
+    "Jean-François Godbout",
+    "Reihaneh Rabbany"
+   ],
+   "journal_ref": null,
+   "doi": null
+  }
+ ],
+ "12": [
+  {
+   "yontem": "url",
+   "url": "https://huggingface.co/api/datasets/ComplexDataLab/OpenFake",
+   "http": 200,
+   "bayt": 61625,
+   "hf_id": "ComplexDataLab/OpenFake",
+   "lisans": "cc-by-nc-4.0"
+  }
+ ],
+ "13": [
+  {
+   "yontem": "url",
+   "url": "https://www.kaggle.com/datasets/cartografia/unbiased-tiny-genimage",
+   "http": 200,
+   "bayt": 11633
+  }
+ ],
+ "14": [
+  {
+   "yontem": "arxiv",
+   "http": 200,
+   "bayt": 3492,
+   "arxiv": "2601.00553",
+   "baslik": "A Comprehensive Dataset for Human vs. AI Generated Image Detection",
+   "yayin": "2026-01-02T03:58:18Z",
+   "yazarlar": [
+    "Rajarshi Roy",
+    "Ashhar Aziz",
+    "Shashwat Bajpai",
+    "Nasrin Imanpour",
+    "Gurpreet Singh",
+    "Shwetangshu Biswas",
+    "Kapil Wanaskar",
+    "Parth Patwa"
+   ],
+   "journal_ref": null,
+   "doi": null
+  },
+  {
+   "yontem": "url",
+   "url": "https://huggingface.co/api/datasets/Rajarshi-Roy-research/Defactify_Image_Dataset",
+   "http": 200,
+   "bayt": 2882,
+   "hf_id": "Rajarshi-Roy-research/Defactify_Image_Dataset",
+   "lisans": null
+  }
+ ],
+ "15": [
+  {
+   "yontem": "crossref_arama",
+   "http": 200,
+   "bayt": 30835,
+   "adaylar": [
+    {
+     "baslik": "EfficientNet",
+     "dergi": "Convolutional Neural Networks with Swift for Tensorflow",
+     "cilt": null,
+     "sayi": null,
+     "sayfa": "109-123",
+     "yil": 2021,
+     "doi": "10.1007/978-1-4842-6168-2_10",
+     "yazarlar": [
+      "Brett Koonce"
+     ]
+    },
+    {
+     "baslik": "EnhanceNet: Rethinking Model Scaling for Convolutional Neural Network",
+     "dergi": "Lecture Notes in Networks and Systems",
+     "cilt": null,
+     "sayi": null,
+     "sayfa": "1-15",
+     "yil": 2025,
+     "doi": "10.1007/978-981-96-1747-0_1",
+     "yazarlar": [
+      "Priyanka B. Kolhe",
+      "D. Shelke Ramesh",
+      "Neetu Agarwal"
+     ]
+    },
+    {
+     "baslik": "Efficient and accurate compound scaling for convolutional neural networks",
+     "dergi": "Neural Networks",
+     "cilt": "167",
+     "sayi": null,
+     "sayfa": "787-797",
+     "yil": 2023,
+     "doi": "10.1016/j.neunet.2023.08.053",
+     "yazarlar": [
+      "Chengmin Lin",
+      "Pengfei Yang",
+      "Quan Wang",
+      "Zeyu Qiu",
+      "Wenkai Lv",
+      "Zhenyi Wang"
+     ]
+    }
+   ]
+  }
+ ],
+ "16": [
+  {
+   "yontem": "crossref_arama",
+   "http": 200,
+   "bayt": 18566,
+   "adaylar": [
+    {
+     "baslik": "Deep Residual Learning for Image Recognition",
+     "dergi": "2016 IEEE Conference on Computer Vision and Pattern Recognition (CVPR)",
+     "cilt": null,
+     "sayi": null,
+     "sayfa": "770-778",
+     "yil": 2016,
+     "doi": "10.1109/cvpr.2016.90",
+     "yazarlar": [
+      "Kaiming He",
+      "Xiangyu Zhang",
+      "Shaoqing Ren",
+      "Jian Sun"
+     ]
+    },
+    {
+     "baslik": "Transform-invariant dictionary learning for face recognition",
+     "dergi": "2014 IEEE International Conference on Image Processing (ICIP)",
+     "cilt": null,
+     "sayi": null,
+     "sayfa": "348-352",
+     "yil": 2014,
+     "doi": "10.1109/icip.2014.7025069",
+     "yazarlar": [
+      "Shu Zhang",
+      "Man Zhang",
+      "Ran He",
+      "Zhenan Sun"
+     ]
+    },
+    {
+     "baslik": "A Novel Deep-learning Pipeline for Light Field Image Based Material Recognition",
+     "dergi": "2020 25th International Conference on Pattern Recognition (ICPR)",
+     "cilt": null,
+     "sayi": null,
+     "sayfa": "2422-2429",
+     "yil": 2021,
+     "doi": "10.1109/icpr48806.2021.9412007",
+     "yazarlar": [
+      "Yunlong Wang",
+      "Kunbo Zhang",
+      "Zhenan Sun"
+     ]
+    }
+   ]
+  }
+ ],
+ "17": [
+  {
+   "yontem": "arxiv",
+   "http": 200,
+   "bayt": 2560,
+   "arxiv": "2110.00476",
+   "baslik": "ResNet strikes back: An improved training procedure in timm",
+   "yayin": "2021-10-01T15:09:22Z",
+   "yazarlar": [
+    "Ross Wightman",
+    "Hugo Touvron",
+    "Hervé Jégou"
+   ],
+   "journal_ref": null,
+   "doi": null
+  }
+ ],
+ "18": [
+  {
+   "yontem": "crossref_arama",
+   "http": 200,
+   "bayt": 19002,
+   "adaylar": [
+    {
+     "baslik": "Adaptive Compression : From Visual Data to Efficient and Transferable Models",
+     "dergi": "",
+     "cilt": null,
+     "sayi": null,
+     "sayfa": null,
+     "yil": null,
+     "doi": "10.70675/ae4a7203z4b30z4b6azb64dz25b215b2f878",
+     "yazarlar": [
+      "Gabriele Spadaro"
+     ]
+    },
+    {
+     "baslik": "CLIP-FSSC: A transferable visual model for fish and shrimp species classification based on natural language supervision",
+     "dergi": "Aquacultural Engineering",
+     "cilt": "107",
+     "sayi": null,
+     "sayfa": "102460",
+     "yil": 2024,
+     "doi": "10.1016/j.aquaeng.2024.102460",
+     "yazarlar": [
+      "Kanyuan Dai",
+      "Ji Shao",
+      "Bo Gong",
+      "Ling Jing",
+      "Yingyi Chen"
+     ]
+    },
+    {
+     "baslik": "Object Recognition and Visual Question Answering with Limited Supervision: From Episodic Learning to Foundational Models",
+     "dergi": "",
+     "cilt": null,
+     "sayi": null,
+     "sayfa": null,
+     "yil": null,
+     "doi": "10.22215/etd/2026-17160",
+     "yazarlar": [
+      "Mohammad Reza Zarei"
+     ]
+    }
+   ]
+  }
+ ],
+ "19": [
+  {
+   "yontem": "crossref_arama",
+   "http": 200,
+   "bayt": 40921,
+   "adaylar": [
+    {
+     "baslik": "Grad-CAM: Visual Explanations from Deep Networks via Gradient-Based Localization",
+     "dergi": "2017 IEEE International Conference on Computer Vision (ICCV)",
+     "cilt": null,
+     "sayi": null,
+     "sayfa": "618-626",
+     "yil": 2017,
+     "doi": "10.1109/iccv.2017.74",
+     "yazarlar": [
+      "Ramprasaath R. Selvaraju",
+      "Michael Cogswell",
+      "Abhishek Das",
+      "Ramakrishna Vedantam",
+      "Devi Parikh",
+      "Dhruv Batra"
+     ]
+    },
+    {
+     "baslik": "Grad-CAM: Visual Explanations from Deep Networks via Gradient-Based Localization",
+     "dergi": "International Journal of Computer Vision",
+     "cilt": "128",
+     "sayi": "2",
+     "sayfa": "336-359",
+     "yil": 2019,
+     "doi": "10.1007/s11263-019-01228-7",
+     "yazarlar": [
+      "Ramprasaath R. Selvaraju",
+      "Michael Cogswell",
+      "Abhishek Das",
+      "Ramakrishna Vedantam",
+      "Devi Parikh",
+      "Dhruv Batra"
+     ]
+    },
+    {
+     "baslik": "RSI-Grad-CAM: Visual Explanations from Deep Networks via Riemann-Stieltjes Integrated Gradient-Based Localization",
+     "dergi": "Lecture Notes in Computer Science",
+     "cilt": null,
+     "sayi": null,
+     "sayfa": "262-274",
+     "yil": 2022,
+     "doi": "10.1007/978-3-031-20713-6_20",
+     "yazarlar": [
+      "Mirtha Lucas",
+      "Miguel Lerma",
+      "Jacob Furst",
+      "Daniela Raicu"
+     ]
+    }
+   ]
+  }
+ ],
+ "20": [
+  {
+   "yontem": "url",
+   "url": "https://c2pa.org/specifications/specifications/2.1/guidance/Guidance.html",
+   "http": 404,
+   "bayt": 9208
+  }
+ ],
+ "21": [
+  {
+   "yontem": "crossref_doi",
+   "http": 200,
+   "bayt": 13384,
+   "baslik": "Burst photography for high dynamic range and low-light imaging on mobile cameras",
+   "dergi": "ACM Transactions on Graphics",
+   "cilt": "35",
+   "sayi": "6",
+   "sayfa": "1-12",
+   "yil": 2016,
+   "doi": "10.1145/2980179.2980254",
+   "yazarlar": [
+    "Samuel W. Hasinoff",
+    "Dillon Sharlet",
+    "Ryan Geiss",
+    "Andrew Adams",
+    "Jonathan T. Barron",
+    "Florian Kainz",
+    "Jiawen Chen",
+    "Marc Levoy"
+   ]
+  }
+ ],
+ "22": [
+  {
+   "yontem": "arxiv",
+   "http": 200,
+   "bayt": 4041,
+   "arxiv": "2304.07193",
+   "baslik": "DINOv2: Learning Robust Visual Features without Supervision",
+   "yayin": "2023-04-14T15:12:19Z",
+   "yazarlar": [
+    "Maxime Oquab",
+    "Timothée Darcet",
+    "Théo Moutakanni",
+    "Huy Vo",
+    "Marc Szafraniec",
+    "Vasil Khalidov",
+    "Pierre Fernandez",
+    "Daniel Haziza"
+   ],
+   "journal_ref": null,
+   "doi": null
+  }
+ ]
+}

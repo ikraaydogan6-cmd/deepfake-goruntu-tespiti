@@ -1,0 +1,73 @@
+# ---------------------------------------------------------------
+# Python ve ortam
+# ---------------------------------------------------------------
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+node_modules/
+
+# İndirme önbellekleri (pip / Hugging Face / torch)
+.cache/
+pip-cache/
+hf_cache/
+huggingface/
+torch_cache/
+
+# Geçici çalışma dosyaları ve günlükler
+*.log
+*.err
+*.done
+*.tmp
+~$*
+
+# ---------------------------------------------------------------
+# Veri: GİZLİLİK — kişisel fotoğraflar asla yüklenmez
+# (kilitli, kilitli2, kilitli4, arkadas_seti, telefon, *_yedek ...)
+# ---------------------------------------------------------------
+data/raw/
+data/processed/*
+!data/processed/.gitkeep
+
+# ---------------------------------------------------------------
+# Model ağırlıkları (büyük dosyalar)
+# ---------------------------------------------------------------
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+results/v5/s2_devam_hatali/
+
+# ---------------------------------------------------------------
+# Kişisel içerik ve erişim bilgisi
+# ---------------------------------------------------------------
+# Grad-CAM: kilitli test 2'deki tanınabilir kişilerin fotoğrafları
+results/v3/test_sonrasi/4_gradcam.png
+# Arkadaş setinin ve kilitli test 4'ün Google Drive klasör/dosya kimlikleri
+results/v4/arkadas_drive_listesi.json
+results/v4/arkadas_drive_listesi_embedded.json
+results/v4/arkadas_indirme_manifest.json
+results/v5/kilitli4_indirme_listesi.json
+results/v5/kilitli4_kaynaklar.json
+# Yerel çalışma notları
+BENDEN_ISTENENLER.md
+# API anahtarları
+kaggle.json
+.env
+
+# ---------------------------------------------------------------
+# Büyük ara dosyalar ve yedekler
+# ---------------------------------------------------------------
+results/v3/wikimedia_aday.csv
+results/v3/wikimedia_aday_parca.jsonl
+results/v5/wikimedia_v5_aday.jsonl
+# Başkalarına ait web sayfalarının indirilmiş kopyaları
+results/rapor/kaynak_kontrol/*.html
+# Dosya yedekleri (*_yedek_*, yedek_* klasörleri)
+*yedek*
+
+# Eski demoların örnekleri (lisansı belirsiz, ağırlıkları olmadan çalışmıyor)
+app/examples/
+app/examples_v2/

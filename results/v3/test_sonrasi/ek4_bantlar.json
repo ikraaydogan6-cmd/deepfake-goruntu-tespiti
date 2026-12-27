@@ -1,0 +1,65 @@
+{
+ "etiket": "TEST SONRASI, KEŞİF AMAÇLI (ek4 kuralı, örneklem içi)",
+ "bantlar": {
+  "gercek": "<0.33",
+  "belirsiz": "0.33-0.56",
+  "yapay": ">=0.56"
+ },
+ "gruplar": {
+  "HDR+ kalibrasyon gerçek (Nexus 5/5X)": {
+   "n": 149,
+   "gercek": 149,
+   "belirsiz": 0,
+   "yapay": 0,
+   "tek_esik_0455_yapay": 0
+  },
+  "Galaxy A17 kalibrasyon gerçek": {
+   "n": 54,
+   "gercek": 53,
+   "belirsiz": 1,
+   "yapay": 0,
+   "tek_esik_0455_yapay": 0
+  },
+  "Kilitli2 gerçek (Xiaomi)": {
+   "n": 52,
+   "gercek": 29,
+   "belirsiz": 21,
+   "yapay": 2,
+   "tek_esik_0455_yapay": 12
+  },
+  "Kilitli2 yapay (Gemini)": {
+   "n": 52,
+   "gercek": 2,
+   "belirsiz": 13,
+   "yapay": 37,
+   "tek_esik_0455_yapay": 48
+  },
+  "Kalibrasyon Gemini/ChatGPT": {
+   "n": 24,
+   "gercek": 11,
+   "belirsiz": 6,
+   "yapay": 7,
+   "tek_esik_0455_yapay": 10
+  },
+  "OpenFake val yapay": {
+   "n": 795,
+   "gercek": 11,
+   "belirsiz": 42,
+   "yapay": 742,
+   "tek_esik_0455_yapay": 771
+  },
+  "HF yeni üretici yapay": {
+   "n": 1773,
+   "gercek": 189,
+   "belirsiz": 196,
+   "yapay": 1388,
+   "tek_esik_0455_yapay": 1489
+  }
+ },
+ "capraz_tahmin_kilitli2_tek_esik": {
+  "dengeli": 0.8076923076923077,
+  "gercek_dogru": 0.7692307692307693,
+  "yakalama": 0.8461538461538461,
+  "yontem": "istek_no tek/çift ikiye bölme; kural kalibrasyon + bir yarı ile seçildi, öbür yarıda ölçüldü"
+ }
+}

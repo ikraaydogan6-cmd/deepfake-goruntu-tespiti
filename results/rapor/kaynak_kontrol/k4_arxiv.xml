@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/+PtPqnpon1XJYVH/MC8XQaJbcw4</id>
+  <title>arXiv Query: search_query=&amp;id_list=2306.08571&amp;start=0&amp;max_results=10</title>
+  <updated>2026-12-06T08:35:52Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=&amp;start=0&amp;max_results=10&amp;id_list=2306.08571" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2306.08571v2</id>
+    <title>GenImage: A Million-Scale Benchmark for Detecting AI-Generated Image</title>
+    <updated>2023-06-24T08:41:47Z</updated>
+    <link href="https://arxiv.org/abs/2306.08571v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2306.08571v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The extraordinary ability of generative models to generate photographic images has intensified concerns about the spread of disinformation, thereby leading to the demand for detectors capable of distinguishing between AI-generated fake images and real images. However, the lack of large datasets containing images from the most advanced image generators poses an obstacle to the development of such detectors. In this paper, we introduce the GenImage dataset, which has the following advantages: 1) Plenty of Images, including over one million pairs of AI-generated fake images and collected real images. 2) Rich Image Content, encompassing a broad range of image classes. 3) State-of-the-art Generators, synthesizing images with advanced diffusion models and GANs. The aforementioned advantages allow the detectors trained on GenImage to undergo a thorough evaluation and demonstrate strong applicability to diverse images. We conduct a comprehensive analysis of the dataset and propose two tasks for evaluating the detection method in resembling real-world scenarios. The cross-generator image classification task measures the performance of a detector trained on one generator when tested on the others. The degraded image classification task assesses the capability of the detectors in handling degraded images such as low-resolution, blurred, and compressed images. With the GenImage dataset, researchers can effectively expedite the development and evaluation of superior AI-generated image detectors in comparison to prevailing methodologies.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-06-14T15:21:09Z</published>
+    <arxiv:comment>GitHub: https://github.com/GenImage-Dataset/GenImage</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Mingjian Zhu</name>
+    </author>
+    <author>
+      <name>Hanting Chen</name>
+    </author>
+    <author>
+      <name>Qiangyu Yan</name>
+    </author>
+    <author>
+      <name>Xudong Huang</name>
+    </author>
+    <author>
+      <name>Guanyu Lin</name>
+    </author>
+    <author>
+      <name>Wei Li</name>
+    </author>
+    <author>
+      <name>Zhijun Tu</name>
+    </author>
+    <author>
+      <name>Hailin Hu</name>
+    </author>
+    <author>
+      <name>Jie Hu</name>
+    </author>
+    <author>
+      <name>Yunhe Wang</name>
+    </author>
+  </entry>
+</feed>

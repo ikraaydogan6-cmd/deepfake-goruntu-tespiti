@@ -1,0 +1,51 @@
+{
+ "not": "v4 kalibrasyon seti; UnivFD varsayılan eşik 0,5; v4 A kendi eşiği 0,0814. Ayrıca UnivFD'ye bu sette en iyi eşik verilirse (iyimser, örneklem içi) sonuç.",
+ "univfd_0.5": {
+  "esik": 0.5,
+  "gercek_kaynak": {
+   "vision": 0.7898989898989899,
+   "wikimedia": 0.813768115942029,
+   "galaxy_a17": 0.8888888888888888,
+   "hdrplus_cal": 0.8496036712557363
+  },
+  "yakalama_grup": {
+   "openfake": 0.14968553459119496,
+   "guncel_aile": 0.011161684902692096,
+   "gorulmemis": 0.05834566372897763
+  },
+  "dengeli": 0.45430210545201627,
+  "auc": 0.24168111663073702
+ },
+ "v4A_0.0814": {
+  "esik": 0.0813845,
+  "gercek_kaynak": {
+   "vision": 0.991919191919192,
+   "wikimedia": 0.8985507246376813,
+   "galaxy_a17": 0.9074074074074074,
+   "hdrplus_cal": 0.9542136003337505
+  },
+  "yakalama_grup": {
+   "openfake": 0.9911949685534591,
+   "guncel_aile": 0.8670676235424436,
+   "gorulmemis": 0.9784472992396062
+  },
+  "dengeli": 0.9417963474265054,
+  "auc": 0.9917381354078796
+ },
+ "univfd_kendi_en_iyi_esik": {
+  "esik": 0.9550000000000001,
+  "gercek_kaynak": {
+   "vision": 0.996969696969697,
+   "wikimedia": 1.0,
+   "galaxy_a17": 1.0,
+   "hdrplus_cal": 1.0
+  },
+  "yakalama_grup": {
+   "openfake": 0.045283018867924525,
+   "guncel_aile": 0.0,
+   "gorulmemis": 0.0061231210289787695
+  },
+  "dengeli": 0.5081889021040293,
+  "auc": 0.24168111663073702
+ }
+}

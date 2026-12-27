@@ -1,0 +1,455 @@
+{
+ "olusturma": "2026-12-02T18:43:31",
+ "kural": "Kilitli test 2. Bu dosyalar ve telefon modelleri (Xiaomi 2303CRA44A, 23117RA68G; olası pazarlama adları Redmi Note 12S / Redmi Note 13 Pro) hiçbir eğitimde, ayarda, eşik veya model seçiminde kullanılmaz. Seçilen model ve eşik, Gemini eşleri geldikten sonra bir kez çalıştırılır.",
+ "kullanici_karari": "2026-12-02: dosya kontrolünden geçenlerin hepsi kilitli test 2'nin gerçek kısmı; eğitime hiçbiri konmaz.",
+ "etkin_orneklem_notu": "52 fotoğrafın hepsi 1 Kasım 2026'da tek bir etkinlikte, iki Xiaomi telefonla (2303CRA44A: 47, 23117RA68G: 5) 11:38-14:41 arasında çekildi. Sahne, ışık, kişi ve cihaz ortak olduğu için fotoğraflar bağımsız değildir; etkin örnek sayısı 52'den belirgin şekilde düşüktür ve güven aralıkları belirsizliği olduğundan az gösterebilir. Ayrıca birkaç seri çekim çifti neredeyse aynıdır (aşağıda).",
+ "yakin_kopya_ciftleri_dhash_le_64": [
+  [
+   "IMG_20261101_125557.jpg",
+   "IMG_20261101_125558.jpg"
+  ],
+  [
+   "IMG_20261101_130017.jpg",
+   "IMG_20261101_130018.jpg"
+  ],
+  [
+   "IMG_20261101_130105.jpg",
+   "IMG_20261101_130108.jpg"
+  ],
+  [
+   "IMG_20261101_130444.jpg",
+   "IMG_20261101_130445.jpg"
+  ],
+  [
+   "IMG_20261101_142828.jpg",
+   "IMG_20261101_142831.jpg"
+  ],
+  [
+   "IMG_20261101_143127.jpg",
+   "IMG_20261101_143128.jpg"
+  ]
+ ],
+ "model_sayilari": {
+  "2303CRA44A": 47,
+  "23117RA68G": 5
+ },
+ "not_23117RA68G": "Bu model ilk kilitli sette de vardı (8 fotoğraf); iki kilitli set de eğitim dışıdır.",
+ "dosyalar": [
+  {
+   "dosya": "IMG_20261101_113856.jpg",
+   "sha256": "eeb43df4ea9c05d01dd3e6c4209335ca0d57b071f3f3e2275aa940863689d547",
+   "model": "2303CRA44A",
+   "genislik": 4000,
+   "yukseklik": 3000,
+   "tarih": "2026:11:01 11:38:56"
+  },
+  {
+   "dosya": "IMG_20261101_114248.jpg",
+   "sha256": "d8b912ac56042088c5f0aa16bc9ff4d715c19dbe80463b04d779cd886dd0238a",
+   "model": "2303CRA44A",
+   "genislik": 4000,
+   "yukseklik": 3000,
+   "tarih": "2026:11:01 11:42:48"
+  },
+  {
+   "dosya": "IMG_20261101_114611.jpg",
+   "sha256": "427cbc8e94b801e9c68f69240a1fb1f8f2c62ee1c85e91b91c5c02fe3c8e61ea",
+   "model": "2303CRA44A",
+   "genislik": 4000,
+   "yukseklik": 3000,
+   "tarih": "2026:11:01 11:46:11"
+  },
+  {
+   "dosya": "IMG_20261101_114704.jpg",
+   "sha256": "0ee02b5853496ade3992faee6dbdd8982718a857956a502ea9d92be4cbe98602",
+   "model": "2303CRA44A",
+   "genislik": 4000,
+   "yukseklik": 3000,
+   "tarih": "2026:11:01 11:47:04"
+  },
+  {
+   "dosya": "IMG_20261101_114707.jpg",
+   "sha256": "1f73534c848192325c43609570f51b819e8666c64a7e2f878baf89a3f432ca88",
+   "model": "2303CRA44A",
+   "genislik": 4000,
+   "yukseklik": 3000,
+   "tarih": "2026:11:01 11:47:07"
+  },
+  {
+   "dosya": "IMG_20261101_114711.jpg",
+   "sha256": "3fe805f74a6c061694071dbbc514ec379ca60bdbd79622759630e388ea5d9c2f",
+   "model": "2303CRA44A",
+   "genislik": 4000,
+   "yukseklik": 3000,
+   "tarih": "2026:11:01 11:47:11"
+  },
+  {
+   "dosya": "IMG_20261101_115003.jpg",
+   "sha256": "06a777d7fde9963b30c77b273c2a5ef273262eb9cd10bce60466ff12acbccd5b",
+   "model": "2303CRA44A",
+   "genislik": 3264,
+   "yukseklik": 2448,
+   "tarih": "2026:11:01 11:50:03"
+  },
+  {
+   "dosya": "IMG_20261101_115031.jpg",
+   "sha256": "bd08d6dfbab9eed5c7300c478745e02a936309497332af0ac275b702af5ead9c",
+   "model": "2303CRA44A",
+   "genislik": 3264,
+   "yukseklik": 2448,
+   "tarih": "2026:11:01 11:50:31"
+  },
+  {
+   "dosya": "IMG_20261101_115353.jpg",
+   "sha256": "51ea8aa53e4dc2a4ba6cb55dc2ba7c5b206c703c1949b1480796c0cdfd08ce10",
+   "model": "2303CRA44A",
+   "genislik": 4000,
+   "yukseklik": 3000,
+   "tarih": "2026:11:01 11:53:53"
+  },
+  {
+   "dosya": "IMG_20261101_124616.jpg",
+   "sha256": "94761fe886751b90f84aa940f04fa940711c313bc69742d47a1db081340b5f3f",
+   "model": "2303CRA44A",
+   "genislik": 3000,
+   "yukseklik": 4000,
+   "tarih": "2026:11:01 12:46:16"
+  },
+  {
+   "dosya": "IMG_20261101_124634.jpg",
+   "sha256": "0fd88cfb9cf80b72be202904f273d1e2be1aaccbe5b36b64a0b72f29788461d9",
+   "model": "2303CRA44A",
+   "genislik": 4000,
+   "yukseklik": 3000,
+   "tarih": "2026:11:01 12:46:34"
+  },
+  {
+   "dosya": "IMG_20261101_125505.jpg",
+   "sha256": "7ee8dc6961fd004eaec82a50cde08cd3c8484dcee631fa588bd99014208e8c66",
+   "model": "2303CRA44A",
+   "genislik": 3000,
+   "yukseklik": 4000,
+   "tarih": "2026:11:01 12:55:05"
+  },
+  {
+   "dosya": "IMG_20261101_125519.jpg",
+   "sha256": "0f6fa042f1c52eb2b3062e8b73eea72995068e6af02eb4c459e851e81579d4fe",
+   "model": "2303CRA44A",
+   "genislik": 3000,
+   "yukseklik": 4000,
+   "tarih": "2026:11:01 12:55:19"
+  },
+  {
+   "dosya": "IMG_20261101_125557.jpg",
+   "sha256": "ed1e0a0de5875ad0214db343f72d79f29e8dfb4fded2b29178c8ac0c2cc04c90",
+   "model": "2303CRA44A",
+   "genislik": 3000,
+   "yukseklik": 4000,
+   "tarih": "2026:11:01 12:55:57"
+  },
+  {
+   "dosya": "IMG_20261101_125558.jpg",
+   "sha256": "4eb0b080a5a5d593b0350587e74b2c656f87b74887d043f058fdffe238d6a6bc",
+   "model": "2303CRA44A",
+   "genislik": 3000,
+   "yukseklik": 4000,
+   "tarih": "2026:11:01 12:55:58"
+  },
+  {
+   "dosya": "IMG_20261101_125618.jpg",
+   "sha256": "2a20ed17a1c5ad19bf58d243b4a42fcaf2e88d18a9282dca75a78a2bb5982d51",
+   "model": "2303CRA44A",
+   "genislik": 4000,
+   "yukseklik": 3000,
+   "tarih": "2026:11:01 12:56:18"
+  },
+  {
+   "dosya": "IMG_20261101_125625.jpg",
+   "sha256": "5bf38251dea00df17d8a7643606b70ccfcdcff861d30bd24a107bee0aaf7498d",
+   "model": "2303CRA44A",
+   "genislik": 4000,
+   "yukseklik": 3000,
+   "tarih": "2026:11:01 12:56:25"
+  },
+  {
+   "dosya": "IMG_20261101_125639.jpg",
+   "sha256": "1dbef9a1526f85b6d22de1e1b175130c6ac3368cd0e0e28ff521853eccd426dd",
+   "model": "2303CRA44A",
+   "genislik": 4000,
+   "yukseklik": 3000,
+   "tarih": "2026:11:01 12:56:39"
+  },
+  {
+   "dosya": "IMG_20261101_125718.jpg",
+   "sha256": "d375ea51c1ecf324334b39cade8400b4f5fb310a742ecf92dc48c1f9ae7d3d6e",
+   "model": "2303CRA44A",
+   "genislik": 3000,
+   "yukseklik": 4000,
+   "tarih": "2026:11:01 12:57:18"
+  },
+  {
+   "dosya": "IMG_20261101_125719.jpg",
+   "sha256": "d8643e2f5c0ce1d3a5d4f52b333a9e7f516edfa37b94fd8d611576459a2c02fc",
+   "model": "2303CRA44A",
+   "genislik": 3000,
+   "yukseklik": 4000,
+   "tarih": "2026:11:01 12:57:19"
+  },
+  {
+   "dosya": "IMG_20261101_125732.jpg",
+   "sha256": "02dff3c35b034160c6db557c28ac48c5fe3cccf0d0b38c3f13af840f6358b512",
+   "model": "2303CRA44A",
+   "genislik": 3000,
+   "yukseklik": 4000,
+   "tarih": "2026:11:01 12:57:32"
+  },
+  {
+   "dosya": "IMG_20261101_125739.jpg",
+   "sha256": "c0bffff700ec159c566367df5505b6dcc91ef9ad3ddce5a9e80a733344ac8e77",
+   "model": "2303CRA44A",
+   "genislik": 3000,
+   "yukseklik": 4000,
+   "tarih": "2026:11:01 12:57:39"
+  },
+  {
+   "dosya": "IMG_20261101_125752.jpg",
+   "sha256": "6df4670ef6538b73574e7ff258f82d9226266975a1ef5220f83184a46b8c0636",
+   "model": "2303CRA44A",
+   "genislik": 4000,
+   "yukseklik": 3000,
+   "tarih": "2026:11:01 12:57:52"
+  },
+  {
+   "dosya": "IMG_20261101_125830.jpg",
+   "sha256": "36613ceb7118ee1aeb8af11939e9334ab69fb84d0af62933ae3fb095adb3ffd1",
+   "model": "2303CRA44A",
+   "genislik": 4000,
+   "yukseklik": 3000,
+   "tarih": "2026:11:01 12:58:30"
+  },
+  {
+   "dosya": "IMG_20261101_125844.jpg",
+   "sha256": "26dbb69421026db622a6a2127c34c4f1abfa9c45548cf26f1135870b57648432",
+   "model": "2303CRA44A",
+   "genislik": 4000,
+   "yukseklik": 3000,
+   "tarih": "2026:11:01 12:58:44"
+  },
+  {
+   "dosya": "IMG_20261101_125934.jpg",
+   "sha256": "c7c4ec7108055d2d932b10f85b9fdc8776dbfe61ff4ae3f1d83402e475d4d1aa",
+   "model": "2303CRA44A",
+   "genislik": 4000,
+   "yukseklik": 3000,
+   "tarih": "2026:11:01 12:59:34"
+  },
+  {
+   "dosya": "IMG_20261101_125938.jpg",
+   "sha256": "207e969985a5f100bd47fcb73b67ed50fc329edc21ead2b83d2313bfc3bc7d6d",
+   "model": "2303CRA44A",
+   "genislik": 4000,
+   "yukseklik": 3000,
+   "tarih": "2026:11:01 12:59:39"
+  },
+  {
+   "dosya": "IMG_20261101_130017.jpg",
+   "sha256": "a6e712da1d18d5f18b5ad64b7926edb4b90f9c030c24508fd444101dda054660",
+   "model": "2303CRA44A",
+   "genislik": 3000,
+   "yukseklik": 4000,
+   "tarih": "2026:11:01 13:00:17"
+  },
+  {
+   "dosya": "IMG_20261101_130018.jpg",
+   "sha256": "e576b33058c2fe3d68b9430bc024cb5df45f5b6fdb8640948b06f528b8e2f5db",
+   "model": "2303CRA44A",
+   "genislik": 3000,
+   "yukseklik": 4000,
+   "tarih": "2026:11:01 13:00:18"
+  },
+  {
+   "dosya": "IMG_20261101_130050.jpg",
+   "sha256": "951be614d55e0ed91994aded62833af7074ba3929299a0e3a32d4e21f3b92052",
+   "model": "2303CRA44A",
+   "genislik": 4000,
+   "yukseklik": 3000,
+   "tarih": "2026:11:01 13:00:50"
+  },
+  {
+   "dosya": "IMG_20261101_130055.jpg",
+   "sha256": "f362bf51e6dc1a1f4a780b62865c050205f5f99cd7371b6525b3a3c7cc7f5de6",
+   "model": "2303CRA44A",
+   "genislik": 3000,
+   "yukseklik": 4000,
+   "tarih": "2026:11:01 13:00:55"
+  },
+  {
+   "dosya": "IMG_20261101_130105.jpg",
+   "sha256": "520a74bc17204f9fc074624d988013f97e570b2f5057f6f0603dce6574bc3fc5",
+   "model": "2303CRA44A",
+   "genislik": 4000,
+   "yukseklik": 3000,
+   "tarih": "2026:11:01 13:01:05"
+  },
+  {
+   "dosya": "IMG_20261101_130108.jpg",
+   "sha256": "9a5a1d0a87d3d264cfbdb56a69b667e6bbc5e49c88d32be4bdad009eede520d1",
+   "model": "2303CRA44A",
+   "genislik": 4000,
+   "yukseklik": 3000,
+   "tarih": "2026:11:01 13:01:08"
+  },
+  {
+   "dosya": "IMG_20261101_130132.jpg",
+   "sha256": "91f25951406171f0b777ed0a5698c14279891c5f1f133a4da2d36b85d82d778d",
+   "model": "2303CRA44A",
+   "genislik": 3000,
+   "yukseklik": 4000,
+   "tarih": "2026:11:01 13:01:32"
+  },
+  {
+   "dosya": "IMG_20261101_130144.jpg",
+   "sha256": "8551018a1bdccb96372b175567c086cf1a1b6e3d981e7b1dfa993eafef539921",
+   "model": "2303CRA44A",
+   "genislik": 4000,
+   "yukseklik": 3000,
+   "tarih": "2026:11:01 13:01:44"
+  },
+  {
+   "dosya": "IMG_20261101_130242.jpg",
+   "sha256": "dfdd1a8b8da4a142a7e5942bbac945b66554b7af338c50fe84ae838ee8036b24",
+   "model": "2303CRA44A",
+   "genislik": 4000,
+   "yukseklik": 3000,
+   "tarih": "2026:11:01 13:02:42"
+  },
+  {
+   "dosya": "IMG_20261101_130444.jpg",
+   "sha256": "6680c125c89835f0b08aeea5a915d6b5b1524d5c4949c6edbc9fbb5dd44e5953",
+   "model": "2303CRA44A",
+   "genislik": 4000,
+   "yukseklik": 3000,
+   "tarih": "2026:11:01 13:04:44"
+  },
+  {
+   "dosya": "IMG_20261101_130445.jpg",
+   "sha256": "e1c9af896b9d911e5d506a7dd375f117a167cec1f1d6da0eb078c5f171333dab",
+   "model": "2303CRA44A",
+   "genislik": 4000,
+   "yukseklik": 3000,
+   "tarih": "2026:11:01 13:04:45"
+  },
+  {
+   "dosya": "IMG_20261101_140912.jpg",
+   "sha256": "eeba4d817c72772070735b23e3ab3eb01b30477284b27517f331d0841fb1f586",
+   "model": "2303CRA44A",
+   "genislik": 4000,
+   "yukseklik": 3000,
+   "tarih": "2026:11:01 14:09:12"
+  },
+  {
+   "dosya": "IMG_20261101_140915.jpg",
+   "sha256": "1288d9f642dce24e9d625f0b65029e0a5c20de11ba2fb77ce82baa65451279f7",
+   "model": "2303CRA44A",
+   "genislik": 4000,
+   "yukseklik": 3000,
+   "tarih": "2026:11:01 14:09:15"
+  },
+  {
+   "dosya": "IMG_20261101_142722.jpg",
+   "sha256": "799262ad14d54096a2a47396b3ee82c3ee8b6ebcfd58b78e68bc3b46b4116c66",
+   "model": "2303CRA44A",
+   "genislik": 3000,
+   "yukseklik": 4000,
+   "tarih": "2026:11:01 14:27:22"
+  },
+  {
+   "dosya": "IMG_20261101_142806.jpg",
+   "sha256": "42fe9d1d3e49edf73086c72ff16ed8e719698a6d8e61443f7cbabf7a515084fa",
+   "model": "2303CRA44A",
+   "genislik": 4000,
+   "yukseklik": 3000,
+   "tarih": "2026:11:01 14:28:06"
+  },
+  {
+   "dosya": "IMG_20261101_142828.jpg",
+   "sha256": "f585ee6100ff2c9069451a9a0d8288d0c5b8a0b309cca7c7ef5919b90a97a2ed",
+   "model": "23117RA68G",
+   "genislik": 12288,
+   "yukseklik": 16320,
+   "tarih": "2026:11:01 14:28:28"
+  },
+  {
+   "dosya": "IMG_20261101_142831.jpg",
+   "sha256": "f0bf6d5e7f60645e9f1acc95f6c72a493d8d298313d787b6592f6000ced6beb1",
+   "model": "23117RA68G",
+   "genislik": 12288,
+   "yukseklik": 16320,
+   "tarih": "2026:11:01 14:28:31"
+  },
+  {
+   "dosya": "IMG_20261101_142843.jpg",
+   "sha256": "004076f50b780e5cef961cd2c61c3c8e0c8a32015d7221b9f2ba0af992dd1dff",
+   "model": "2303CRA44A",
+   "genislik": 4000,
+   "yukseklik": 3000,
+   "tarih": "2026:11:01 14:28:43"
+  },
+  {
+   "dosya": "IMG_20261101_143100.jpg",
+   "sha256": "568c0787c6cfc9fed154c33470702dcab6cca9b2779079ef01a5f1c2ba5faa78",
+   "model": "2303CRA44A",
+   "genislik": 3000,
+   "yukseklik": 4000,
+   "tarih": "2026:11:01 14:31:00"
+  },
+  {
+   "dosya": "IMG_20261101_143127.jpg",
+   "sha256": "51128f8d09d6dc1b06de823e7f0a1488d1cefa15288410bc640c3f4487cdf29e",
+   "model": "2303CRA44A",
+   "genislik": 4000,
+   "yukseklik": 3000,
+   "tarih": "2026:11:01 14:31:27"
+  },
+  {
+   "dosya": "IMG_20261101_143128.jpg",
+   "sha256": "3df051b85cd2da4cf6c08d085c6d6463d7713c28838e5f23ebaae02a436a6a7c",
+   "model": "2303CRA44A",
+   "genislik": 4000,
+   "yukseklik": 3000,
+   "tarih": "2026:11:01 14:31:28"
+  },
+  {
+   "dosya": "IMG_20261101_143156.jpg",
+   "sha256": "25a11069864a24a01f6eca6c1179ed18ea58522822b0e9834a8e7bf35aa5dcfb",
+   "model": "23117RA68G",
+   "genislik": 16320,
+   "yukseklik": 12288,
+   "tarih": "2026:11:01 14:31:56"
+  },
+  {
+   "dosya": "IMG_20261101_143207.jpg",
+   "sha256": "1580ef166a75f5658b3d762f0fc8fbcf7c57fb4db89319554c20bf35a8f926d5",
+   "model": "23117RA68G",
+   "genislik": 16320,
+   "yukseklik": 12288,
+   "tarih": "2026:11:01 14:32:07"
+  },
+  {
+   "dosya": "IMG_20261101_143213.jpg",
+   "sha256": "23e17ac089cc8d58d5ba84fee4aa84d33b005ba444f5bd32ef300d454d05d77a",
+   "model": "2303CRA44A",
+   "genislik": 4000,
+   "yukseklik": 3000,
+   "tarih": "2026:11:01 14:32:13"
+  },
+  {
+   "dosya": "IMG_20261101_144116.jpg",
+   "sha256": "649d9edb1bd88e3a93043dd7f1b3b7be6241e43d606a8542d7d19cafe748f32f",
+   "model": "23117RA68G",
+   "genislik": 3072,
+   "yukseklik": 3072,
+   "tarih": "2026:11:01 14:41:16"
+  }
+ ]
+}

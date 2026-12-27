@@ -1,0 +1,241 @@
+{
+ "aciklama": "v5_b8_ema_w_r336 kalibrasyon puanları (results/v5/cal_v5_b8_ema_w_r336.npy), eşik 0,18; model çalıştırılmadı. Kalibrasyon model/eşik seçiminde kullanıldı: iyimserdir, bağımsız test değildir.",
+ "esik": 0.18,
+ "gruplar": {
+  "chatgpt": {
+   "n": 1,
+   "yakalanan": 0,
+   "oran": 0.0
+  },
+  "dalle3": {
+   "n": 25,
+   "yakalanan": 25,
+   "oran": 1.0
+  },
+  "ek_bitmind_nano_banana": {
+   "n": 286,
+   "yakalanan": 286,
+   "oran": 1.0
+  },
+  "gemini": {
+   "n": 23,
+   "yakalanan": 13,
+   "oran": 0.5652
+  },
+  "hf_aurora-20-1-25": {
+   "n": 17,
+   "yakalanan": 17,
+   "oran": 1.0
+  },
+  "hf_ernie-image": {
+   "n": 9,
+   "yakalanan": 9,
+   "oran": 1.0
+  },
+  "hf_ernie-image-turbo": {
+   "n": 31,
+   "yakalanan": 30,
+   "oran": 0.9677
+  },
+  "hf_flux.2-klein-9b": {
+   "n": 344,
+   "yakalanan": 294,
+   "oran": 0.8547
+  },
+  "hf_frames-23-1-25": {
+   "n": 8,
+   "yakalanan": 8,
+   "oran": 1.0
+  },
+  "hf_gpt-image-1.5": {
+   "n": 216,
+   "yakalanan": 216,
+   "oran": 1.0
+  },
+  "hf_gpt-image-2": {
+   "n": 22,
+   "yakalanan": 22,
+   "oran": 1.0
+  },
+  "hf_halfmoon-4-4-25": {
+   "n": 9,
+   "yakalanan": 9,
+   "oran": 1.0
+  },
+  "hf_ideogram-2.0": {
+   "n": 9,
+   "yakalanan": 9,
+   "oran": 1.0
+  },
+  "hf_illustrious": {
+   "n": 291,
+   "yakalanan": 291,
+   "oran": 1.0
+  },
+  "hf_lumina-17-2-25": {
+   "n": 20,
+   "yakalanan": 20,
+   "oran": 1.0
+  },
+  "hf_midjourney-7": {
+   "n": 123,
+   "yakalanan": 122,
+   "oran": 0.9919
+  },
+  "hf_nano-banana-pro": {
+   "n": 11,
+   "yakalanan": 11,
+   "oran": 1.0
+  },
+  "hf_recraft-v2": {
+   "n": 8,
+   "yakalanan": 8,
+   "oran": 1.0
+  },
+  "hf_recraft-v3": {
+   "n": 32,
+   "yakalanan": 31,
+   "oran": 0.9688
+  },
+  "hf_seedream-v5.0": {
+   "n": 11,
+   "yakalanan": 11,
+   "oran": 1.0
+  },
+  "hf_sora-2": {
+   "n": 25,
+   "yakalanan": 25,
+   "oran": 1.0
+  },
+  "hf_veo-3": {
+   "n": 75,
+   "yakalanan": 75,
+   "oran": 1.0
+  },
+  "hf_wan-video-2.5": {
+   "n": 34,
+   "yakalanan": 34,
+   "oran": 1.0
+  },
+  "hf_z-image-turbo": {
+   "n": 478,
+   "yakalanan": 469,
+   "oran": 0.9812
+  },
+  "kilitli2_gemini": {
+   "n": 52,
+   "yakalanan": 39,
+   "oran": 0.75
+  },
+  "mllm_FLUX.2_Hybrid": {
+   "n": 200,
+   "yakalanan": 198,
+   "oran": 0.99
+  },
+  "mllm_FLUX.2_Structure": {
+   "n": 187,
+   "yakalanan": 187,
+   "oran": 1.0
+  },
+  "mllm_FLUX.2_Texture": {
+   "n": 200,
+   "yakalanan": 200,
+   "oran": 1.0
+  },
+  "mllm_GPT_Image_2_Hybrid": {
+   "n": 278,
+   "yakalanan": 257,
+   "oran": 0.9245
+  },
+  "mllm_Nano_Banana_2_Hybrid": {
+   "n": 296,
+   "yakalanan": 240,
+   "oran": 0.8108
+  },
+  "mllm_Qwen_Image_2.1_Hybrid": {
+   "n": 99,
+   "yakalanan": 96,
+   "oran": 0.9697
+  },
+  "mllm_Qwen_Image_2.1_Structure": {
+   "n": 98,
+   "yakalanan": 98,
+   "oran": 1.0
+  },
+  "mllm_Qwen_Image_2.1_Texture": {
+   "n": 100,
+   "yakalanan": 100,
+   "oran": 1.0
+  },
+  "openfake_val_fake": {
+   "n": 795,
+   "yakalanan": 789,
+   "oran": 0.9925
+  },
+  "sim_tel_gpt2": {
+   "n": 278,
+   "yakalanan": 260,
+   "oran": 0.9353
+  },
+  "sim_tel_nb2": {
+   "n": 296,
+   "yakalanan": 240,
+   "oran": 0.8108
+  },
+  "galaxy_a17": {
+   "n": 54,
+   "gercek_dogru": 49,
+   "oran": 0.9074
+  },
+  "hdrplus_cal": {
+   "n": 149,
+   "gercek_dogru": 148,
+   "oran": 0.9933
+  },
+  "kilitli2_gercek_cal": {
+   "n": 48,
+   "gercek_dogru": 48,
+   "oran": 1.0
+  },
+  "kilitli3_gercek_cal": {
+   "n": 108,
+   "gercek_dogru": 90,
+   "oran": 0.8333
+  },
+  "openfake_val_real": {
+   "n": 801,
+   "gercek_dogru": 427,
+   "oran": 0.5331
+  },
+  "sim_tel_gercek": {
+   "n": 60,
+   "gercek_dogru": 53,
+   "oran": 0.8833
+  },
+  "vision_cal": {
+   "n": 390,
+   "gercek_dogru": 374,
+   "oran": 0.959
+  },
+  "vision_cal_fb": {
+   "n": 195,
+   "gercek_dogru": 186,
+   "oran": 0.9538
+  },
+  "vision_cal_wa": {
+   "n": 195,
+   "gercek_dogru": 185,
+   "oran": 0.9487
+  },
+  "wiki5_cal": {
+   "n": 263,
+   "gercek_dogru": 246,
+   "oran": 0.9354
+  },
+  "wiki_phone_cal": {
+   "n": 86,
+   "gercek_dogru": 84,
+   "oran": 0.9767
+  }
+ }
+}

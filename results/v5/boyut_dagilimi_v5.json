@@ -1,0 +1,466 @@
+{
+ "cal | gercek | hdrplus": {
+  "n": 149,
+  "kisa_kenar_5_50_95": [
+   2464.0,
+   2464.0,
+   3024.0
+  ],
+  "mp_ortanca": 8.08,
+  "kisa_lt512": 0.0,
+  "uzanti": {
+   ".jpg": 149
+  },
+  "jpeg_kalite_ortanca": 95,
+  "jpeg_orani_ornek": 1.0
+ },
+ "cal | gercek | kilitli2": {
+  "n": 48,
+  "kisa_kenar_5_50_95": [
+   3000.0,
+   3000.0,
+   9062.0
+  ],
+  "mp_ortanca": 12.0,
+  "kisa_lt512": 0.0,
+  "uzanti": {
+   ".jpg": 48
+  },
+  "jpeg_kalite_ortanca": 95,
+  "jpeg_orani_ornek": 1.0
+ },
+ "cal | gercek | kilitli3": {
+  "n": 108,
+  "kisa_kenar_5_50_95": [
+   1844.0,
+   3060.0,
+   3060.0
+  ],
+  "mp_ortanca": 12.48,
+  "kisa_lt512": 0.0,
+  "uzanti": {
+   ".jpg": 108
+  },
+  "jpeg_kalite_ortanca": 96,
+  "jpeg_orani_ornek": 1.0
+ },
+ "cal | gercek | openfake": {
+  "n": 801,
+  "kisa_kenar_5_50_95": [
+   126.0,
+   468.0,
+   1000.0
+  ],
+  "mp_ortanca": 0.31,
+  "kisa_lt512": 0.589,
+  "uzanti": {
+   ".jpg": 801
+  },
+  "jpeg_kalite_ortanca": 95,
+  "jpeg_orani_ornek": 1.0
+ },
+ "cal | gercek | sim_tel": {
+  "n": 60,
+  "kisa_kenar_5_50_95": [
+   2048.0,
+   2048.0,
+   2048.0
+  ],
+  "mp_ortanca": 5.59,
+  "kisa_lt512": 0.0,
+  "uzanti": {
+   ".jpg": 60
+  },
+  "jpeg_kalite_ortanca": 87,
+  "jpeg_orani_ornek": 1.0
+ },
+ "cal | gercek | telefon": {
+  "n": 54,
+  "kisa_kenar_5_50_95": [
+   2884.0,
+   3060.0,
+   3060.0
+  ],
+  "mp_ortanca": 12.48,
+  "kisa_lt512": 0.0,
+  "uzanti": {
+   ".jpg": 54
+  },
+  "jpeg_kalite_ortanca": 96,
+  "jpeg_orani_ornek": 1.0
+ },
+ "cal | gercek | vision": {
+  "n": 780,
+  "kisa_kenar_5_50_95": [
+   720.0,
+   1536.0,
+   2976.0
+  ],
+  "mp_ortanca": 3.15,
+  "kisa_lt512": 0.0,
+  "uzanti": {
+   ".jpg": 780
+  },
+  "jpeg_kalite_ortanca": 92,
+  "jpeg_orani_ornek": 1.0
+ },
+ "cal | gercek | wikimedia": {
+  "n": 86,
+  "kisa_kenar_5_50_95": [
+   2298.0,
+   3024.0,
+   3456.0
+  ],
+  "mp_ortanca": 12.19,
+  "kisa_lt512": 0.0,
+  "uzanti": {
+   ".jpg": 86
+  },
+  "jpeg_kalite_ortanca": 95,
+  "jpeg_orani_ornek": 1.0
+ },
+ "cal | gercek | wikimedia_v5": {
+  "n": 263,
+  "kisa_kenar_5_50_95": [
+   2304.0,
+   3072.0,
+   4284.0
+  ],
+  "mp_ortanca": 12.53,
+  "kisa_lt512": 0.0,
+  "uzanti": {
+   ".jpg": 263
+  },
+  "jpeg_kalite_ortanca": 95,
+  "jpeg_orani_ornek": 1.0
+ },
+ "cal | yapay | ek_deg": {
+  "n": 286,
+  "kisa_kenar_5_50_95": [
+   1024.0,
+   1024.0,
+   1024.0
+  ],
+  "mp_ortanca": 1.05,
+  "kisa_lt512": 0.0,
+  "uzanti": {
+   ".png": 286
+  },
+  "jpeg_kalite_ortanca": null,
+  "jpeg_orani_ornek": 0.0
+ },
+ "cal | yapay | hf": {
+  "n": 1773,
+  "kisa_kenar_5_50_95": [
+   720.0,
+   1024.0,
+   2048.0
+  ],
+  "mp_ortanca": 1.05,
+  "kisa_lt512": 0.0,
+  "uzanti": {
+   ".jpg": 1229,
+   ".png": 529,
+   ".webp": 15
+  },
+  "jpeg_kalite_ortanca": 95,
+  "jpeg_orani_ornek": 0.63
+ },
+ "cal | yapay | mllm2026": {
+  "n": 1458,
+  "kisa_kenar_5_50_95": [
+   864.0,
+   864.0,
+   1086.0
+  ],
+  "mp_ortanca": 1.0,
+  "kisa_lt512": 0.0,
+  "uzanti": {
+   ".png": 1445,
+   ".jpg": 13
+  },
+  "jpeg_kalite_ortanca": null,
+  "jpeg_orani_ornek": 0.0
+ },
+ "cal | yapay | openfake": {
+  "n": 795,
+  "kisa_kenar_5_50_95": [
+   512.0,
+   768.0,
+   1024.0
+  ],
+  "mp_ortanca": 0.88,
+  "kisa_lt512": 0.045,
+  "uzanti": {
+   ".jpg": 795
+  },
+  "jpeg_kalite_ortanca": 95,
+  "jpeg_orani_ornek": 1.0
+ },
+ "cal | yapay | sim_tel": {
+  "n": 574,
+  "kisa_kenar_5_50_95": [
+   1670.0,
+   2048.0,
+   2335.0
+  ],
+  "mp_ortanca": 4.25,
+  "kisa_lt512": 0.0,
+  "uzanti": {
+   ".jpg": 574
+  },
+  "jpeg_kalite_ortanca": 87,
+  "jpeg_orani_ornek": 1.0
+ },
+ "cal | yapay | telefon": {
+  "n": 49,
+  "kisa_kenar_5_50_95": [
+   270.0,
+   351.0,
+   1792.0
+  ],
+  "mp_ortanca": 0.12,
+  "kisa_lt512": 0.51,
+  "uzanti": {
+   ".jpg": 49
+  },
+  "jpeg_kalite_ortanca": 75,
+  "jpeg_orani_ornek": 1.0
+ },
+ "train | gercek | hdrplus": {
+  "n": 1451,
+  "kisa_kenar_5_50_95": [
+   3024.0,
+   3036.0,
+   3120.0
+  ],
+  "mp_ortanca": 12.29,
+  "kisa_lt512": 0.0,
+  "uzanti": {
+   ".jpg": 1451
+  },
+  "jpeg_kalite_ortanca": 95,
+  "jpeg_orani_ornek": 1.0
+ },
+ "train | gercek | hf": {
+  "n": 1469,
+  "kisa_kenar_5_50_95": [
+   1535.0,
+   3024.0,
+   4609.0
+  ],
+  "mp_ortanca": 12.19,
+  "kisa_lt512": 0.0,
+  "uzanti": {
+   ".jpg": 1469
+  },
+  "jpeg_kalite_ortanca": 95,
+  "jpeg_orani_ornek": 1.0
+ },
+ "train | gercek | kilitli3": {
+  "n": 246,
+  "kisa_kenar_5_50_95": [
+   2316.0,
+   3672.0,
+   4284.0
+  ],
+  "mp_ortanca": 17.98,
+  "kisa_lt512": 0.0,
+  "uzanti": {
+   ".jpg": 238,
+   ".heic": 8
+  },
+  "jpeg_kalite_ortanca": 93,
+  "jpeg_orani_ornek": 0.96
+ },
+ "train | gercek | openfake": {
+  "n": 7206,
+  "kisa_kenar_5_50_95": [
+   133.0,
+   480.0,
+   1060.0
+  ],
+  "mp_ortanca": 0.32,
+  "kisa_lt512": 0.562,
+  "uzanti": {
+   ".jpg": 7206
+  },
+  "jpeg_kalite_ortanca": 95,
+  "jpeg_orani_ornek": 1.0
+ },
+ "train | gercek | vision": {
+  "n": 658,
+  "kisa_kenar_5_50_95": [
+   1836.0,
+   2448.0,
+   3480.0
+  ],
+  "mp_ortanca": 7.99,
+  "kisa_lt512": 0.0,
+  "uzanti": {
+   ".jpg": 658
+  },
+  "jpeg_kalite_ortanca": 96,
+  "jpeg_orani_ornek": 1.0
+ },
+ "train | gercek | wikimedia": {
+  "n": 224,
+  "kisa_kenar_5_50_95": [
+   2160.0,
+   3024.0,
+   4314.0
+  ],
+  "mp_ortanca": 12.19,
+  "kisa_lt512": 0.0,
+  "uzanti": {
+   ".jpg": 224
+  },
+  "jpeg_kalite_ortanca": 95,
+  "jpeg_orani_ornek": 1.0
+ },
+ "train | gercek | wikimedia_v5": {
+  "n": 593,
+  "kisa_kenar_5_50_95": [
+   2256.0,
+   3060.0,
+   3472.0
+  ],
+  "mp_ortanca": 12.48,
+  "kisa_lt512": 0.0,
+  "uzanti": {
+   ".jpg": 593
+  },
+  "jpeg_kalite_ortanca": 95,
+  "jpeg_orani_ornek": 1.0
+ },
+ "train | yapay | commfor": {
+  "n": 6563,
+  "kisa_kenar_5_50_95": [
+   512.0,
+   1024.0,
+   2048.0
+  ],
+  "mp_ortanca": 1.05,
+  "kisa_lt512": 0.0,
+  "uzanti": {
+   ".png": 5374,
+   ".jpg": 1189
+  },
+  "jpeg_kalite_ortanca": 75,
+  "jpeg_orani_ornek": 0.23
+ },
+ "train | yapay | hf": {
+  "n": 2280,
+  "kisa_kenar_5_50_95": [
+   512.0,
+   832.0,
+   1536.0
+  ],
+  "mp_ortanca": 1.04,
+  "kisa_lt512": 0.0,
+  "uzanti": {
+   ".png": 950,
+   ".jpg": 1289,
+   ".webp": 41
+  },
+  "jpeg_kalite_ortanca": 95,
+  "jpeg_orani_ornek": 0.6
+ },
+ "train | yapay | mllm2026": {
+  "n": 2873,
+  "kisa_kenar_5_50_95": [
+   864.0,
+   1024.0,
+   1185.0
+  ],
+  "mp_ortanca": 1.05,
+  "kisa_lt512": 0.0,
+  "uzanti": {
+   ".png": 2867,
+   ".jpg": 6
+  },
+  "jpeg_kalite_ortanca": null,
+  "jpeg_orani_ornek": 0.0
+ },
+ "train | yapay | openfake": {
+  "n": 7153,
+  "kisa_kenar_5_50_95": [
+   512.0,
+   768.0,
+   1024.0
+  ],
+  "mp_ortanca": 0.88,
+  "kisa_lt512": 0.042,
+  "uzanti": {
+   ".jpg": 7153
+  },
+  "jpeg_kalite_ortanca": 95,
+  "jpeg_orani_ornek": 1.0
+ },
+ "TOPLAM train | gercek": {
+  "n": 11847,
+  "kisa_kenar_5_25_50_75_95": [
+   150.0,
+   429.0,
+   720.0,
+   3024.0,
+   3858.0
+  ],
+  "kisa_lt512": 0.342,
+  "kisa_ge768": 0.48
+ },
+ "TOPLAM train | yapay": {
+  "n": 18869,
+  "kisa_kenar_5_25_50_75_95": [
+   512.0,
+   768.0,
+   1024.0,
+   1024.0,
+   2048.0
+  ],
+  "kisa_lt512": 0.016,
+  "kisa_ge768": 0.827
+ },
+ "TOPLAM cal | gercek": {
+  "n": 2349,
+  "kisa_kenar_5_25_50_75_95": [
+   180.0,
+   634.0,
+   1536.0,
+   2704.0,
+   3072.0
+  ],
+  "kisa_lt512": 0.201,
+  "kisa_ge768": 0.668
+ },
+ "TOPLAM cal | yapay": {
+  "n": 4935,
+  "kisa_kenar_5_25_50_75_95": [
+   600.0,
+   864.0,
+   1024.0,
+   1024.0,
+   2048.0
+  ],
+  "kisa_lt512": 0.012,
+  "kisa_ge768": 0.923
+ },
+ "EGITIM_ONBELLEK | gercek": {
+  "n": 7794,
+  "kisa_kenar_5_50_95": [
+   549.6500000000001,
+   768.0,
+   768.0
+  ],
+  "kisa_kenar_768_orani": 0.73
+ },
+ "EGITIM_ONBELLEK | yapay": {
+  "n": 18567,
+  "kisa_kenar_5_50_95": [
+   512.0,
+   768.0,
+   768.0
+  ],
+  "kisa_kenar_768_orani": 0.84
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "model": "v5_b8_ema_w_r336",
+ "dosyalar": [
+  "results/models/v5_v5_b8_ema_w_r336_best.pt"
+ ],
+ "cozunurluk": 336,
+ "arch": "vit_large_patch14_clip_336.openai",
+ "parca": 336,
+ "deger_kisa_kenar": 672,
+ "agirlik_bicimi": "v5_fark ya da tam state_dict (src.v5_coz.v5_model ikisini de okur)",
+ "birlestirme": "tek model",
+ "esik": 0.18,
+ "bant_alt": 0.24000000000000002,
+ "bant_ust": 0.28500000000000003,
+ "bant_yok": false,
+ "kural": "puan >= esik -> yapay (9 parça ortalaması)",
+ "sabitlenme": "2026-12-12T07:34:23",
+ "not": "protokol_v5 §7 + ek1: bütün adaylar bitip seçim yapıldıktan sonra donduruldu; sonra değiştirilmez"
+}

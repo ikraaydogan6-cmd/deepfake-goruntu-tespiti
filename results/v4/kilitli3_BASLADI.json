@@ -1,0 +1,10 @@
+{
+ "zaman": "2026-12-07T12:57:54",
+ "model_sha256": {
+  "v4_l14_l4": "6a63f988d928d09326fd063806b260c6b5a7a7f77672f309435336aead936047",
+  "mevcut": "57b6e0b4015918fe177622c7bcaa856ca633c64e0be314fd8c79ecbd49763330",
+  "v4_l14_l4_tel2": "37121fd968d9960e55a7da6e49c6140275bbd377d291f5bd5e1b8a3379e98aa3"
+ },
+ "n": 354,
+ "not": "Kilitli test 3 başlatıldı (tek seferlik). Yeniden çalıştırma."
+}

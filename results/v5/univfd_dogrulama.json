@@ -1,0 +1,107 @@
+{
+ "not": "UnivFD resmî fc_weights; logit > 0 (sigmoid > 0,5) = yapay. GenImage: 300'er, sabit tohum.",
+ "resmi_centercrop224": {
+  "genimage": {
+   "BigGAN": {
+    "auc": 0.8967111111111111,
+    "dengeli_0.5": 0.8033333333333333,
+    "yakalama_0.5": 0.9133333333333333,
+    "ort_logit": 5.2157745361328125
+   },
+   "ADM": {
+    "auc": 0.73525,
+    "dengeli_0.5": 0.6616666666666666,
+    "yakalama_0.5": 0.63,
+    "ort_logit": 1.7937008142471313
+   },
+   "stable_diffusion_v_1_5": {
+    "auc": 0.64755,
+    "dengeli_0.5": 0.605,
+    "yakalama_0.5": 0.5166666666666667,
+    "ort_logit": 0.14531895518302917
+   },
+   "Midjourney": {
+    "auc": 0.6220611111111112,
+    "dengeli_0.5": 0.5783333333333334,
+    "yakalama_0.5": 0.4633333333333333,
+    "ort_logit": -0.30643004179000854
+   }
+  },
+  "genimage_Nature": {
+   "gercek_dogru_0.5": 0.6933333333333334,
+   "ort_logit": -1.7768058776855469
+  },
+  "v4_kal_400_400": {
+   "auc": 0.46160625,
+   "gercek_dogru_0.5": 0.6075,
+   "yakalama_0.5": 0.2925,
+   "ort_logit_gercek": -1.645801067352295,
+   "ort_logit_yapay": -1.9226510524749756
+  }
+ },
+ "resize224_centercrop": {
+  "genimage": {
+   "BigGAN": {
+    "auc": 0.9456444444444444,
+    "dengeli_0.5": 0.8866666666666667,
+    "yakalama_0.5": 0.9266666666666666,
+    "ort_logit": 6.112104415893555
+   },
+   "ADM": {
+    "auc": 0.863588888888889,
+    "dengeli_0.5": 0.7833333333333333,
+    "yakalama_0.5": 0.72,
+    "ort_logit": 2.851248025894165
+   },
+   "stable_diffusion_v_1_5": {
+    "auc": 0.5476388888888889,
+    "dengeli_0.5": 0.5283333333333333,
+    "yakalama_0.5": 0.21,
+    "ort_logit": -2.504636526107788
+   },
+   "Midjourney": {
+    "auc": 0.3374111111111111,
+    "dengeli_0.5": 0.46166666666666667,
+    "yakalama_0.5": 0.07666666666666666,
+    "ort_logit": -5.2427263259887695
+   }
+  },
+  "genimage_Nature": {
+   "gercek_dogru_0.5": 0.8466666666666667,
+   "ort_logit": -3.10830020904541
+  },
+  "v4_kal_400_400": {
+   "auc": 0.46221875,
+   "gercek_dogru_0.5": 0.9575,
+   "yakalama_0.5": 0.03,
+   "ort_logit_gercek": -6.0438551902771,
+   "ort_logit_yapay": -6.488930702209473
+  }
+ },
+ "ayni_ornek": {
+  "v4A_esik_0.0814": {
+   "auc": 0.9325375000000001,
+   "gercek_dogru": 0.725,
+   "yakalama": 0.9525,
+   "dengeli": 0.83875
+  },
+  "univfd_bizim_onislem_0.5": {
+   "auc": 0.3130125,
+   "gercek_dogru": 0.85,
+   "yakalama": 0.06,
+   "dengeli": 0.45499999999999996
+  },
+  "univfd_resmi_centercrop224_0.5": {
+   "auc": 0.46160625,
+   "gercek_dogru": 0.6075,
+   "yakalama": 0.2925,
+   "dengeli": 0.45
+  },
+  "univfd_resize224_centercrop_0.5": {
+   "auc": 0.46221875,
+   "gercek_dogru": 0.9575,
+   "yakalama": 0.03,
+   "dengeli": 0.49375
+  }
+ }
+}

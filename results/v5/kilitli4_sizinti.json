@@ -1,0 +1,1730 @@
+{
+ "yapay": 76,
+ "gercek": 122,
+ "esik": "dHash<=10 ya da pHash<=10 ya da 32x32 korelasyon>=0,90 (kırpım/ayna dahil)",
+ "yapay_gercek_eslesme": [
+  {
+   "yapay": "yapay/chatgpt/file_0000000015588210bcfae95ab4777a3c.png",
+   "en_yakin_gercek": "gercek/klasor_b/20261208_130937.jpg",
+   "d": 25,
+   "p": 24,
+   "kor": 0.906
+  },
+  {
+   "yapay": "yapay/gemini/1797106123604.jpg",
+   "en_yakin_gercek": "gercek/klasor_a/20260919_090907.jpg",
+   "d": 24,
+   "p": 20,
+   "kor": 0.947
+  },
+  {
+   "yapay": "yapay/gemini/1797106244965.jpg",
+   "en_yakin_gercek": "gercek/klasor_b/20260814_221816.jpg",
+   "d": 8,
+   "p": 22,
+   "kor": 0.561
+  }
+ ],
+ "yapay_yapay_eslesme": [],
+ "gomulu_kucuk_resim_sayisi": 52,
+ "gomulu_gercek_eslesme": [
+  {
+   "yapay": "yapay/gemini/1797106123604.jpg",
+   "en_yakin_gercek": "gercek/klasor_a/20260919_090907.jpg",
+   "d": 22,
+   "p": 20,
+   "kor": 0.946
+  },
+  {
+   "yapay": "yapay/gemini/1797106244965.jpg",
+   "en_yakin_gercek": "gercek/klasor_b/20260814_221816.jpg",
+   "d": 9,
+   "p": 22,
+   "kor": 0.56
+  }
+ ],
+ "yapay_gercek_en_yakin_5": [
+  {
+   "yapay": "yapay/gemini/1797106123604.jpg",
+   "en_yakin_gercek": "gercek/klasor_a/20260919_090907.jpg",
+   "d": 24,
+   "p": 20,
+   "kor": 0.947
+  },
+  {
+   "yapay": "yapay/chatgpt/file_0000000015588210bcfae95ab4777a3c.png",
+   "en_yakin_gercek": "gercek/klasor_b/20261208_130937.jpg",
+   "d": 25,
+   "p": 24,
+   "kor": 0.906
+  },
+  {
+   "yapay": "yapay/gemini/Gemini_Generated_Image_urk4yzurk4yzurk4.jpeg",
+   "en_yakin_gercek": "gercek/klasor_a/20260909_121856.jpg",
+   "d": 20,
+   "p": 22,
+   "kor": 0.893
+  },
+  {
+   "yapay": "yapay/gemini/Gemini_Generated_Image_t9d28ct9d28ct9d2.jpeg",
+   "en_yakin_gercek": "gercek/klasor_b/20260813_150712.jpg",
+   "d": 20,
+   "p": 20,
+   "kor": 0.889
+  },
+  {
+   "yapay": "yapay/gemini/1797002902407.jpg",
+   "en_yakin_gercek": "gercek/klasor_a/20260919_090907.jpg",
+   "d": 26,
+   "p": 20,
+   "kor": 0.869
+  }
+ ],
+ "yapay_yapay_en_yakin_5": [
+  {
+   "a": "yapay/chatgpt/file_0000000015588210bcfae95ab4777a3c.png",
+   "b": "yapay/gemini/1797106123604.jpg",
+   "d": 26,
+   "p": 28,
+   "kor": 0.898
+  },
+  {
+   "a": "yapay/gemini/1797106123604.jpg",
+   "b": "yapay/gemini/Gemini_Generated_Image_t9d28ct9d28ct9d2.jpeg",
+   "d": 24,
+   "p": 20,
+   "kor": 0.869
+  },
+  {
+   "a": "yapay/gemini/1797106123604.jpg",
+   "b": "yapay/gemini/1797106306902.jpg",
+   "d": 26,
+   "p": 24,
+   "kor": 0.854
+  },
+  {
+   "a": "yapay/gemini/1797106306902.jpg",
+   "b": "yapay/gemini/Gemini_Generated_Image_eksq5eeksq5eeksq.jpeg",
+   "d": 27,
+   "p": 20,
+   "kor": 0.849
+  },
+  {
+   "a": "yapay/gemini/1797106306902.jpg",
+   "b": "yapay/gemini/Gemini_Generated_Image_t9d28ct9d28ct9d2.jpeg",
+   "d": 18,
+   "p": 22,
+   "kor": 0.841
+  }
+ ],
+ "yapay_gercek_dagilim": {
+  "min_d": 8,
+  "min_p": 14,
+  "max_kor": 0.947
+ },
+ "yapay_yapay_dagilim": {
+  "min_d": 11,
+  "min_p": 14,
+  "max_kor": 0.898
+ },
+ "c2pa_ozet": {
+  "claim_uretici": {
+   "OpenAI Media Service APIdicon": 6,
+   "Google C2PA Core Generator Library": 70
+  },
+  "kaynak_turleri": {
+   "trainedalgorithmicmedia": 24,
+   "algorithmicallyenhancedjparameters,compositewithtrainedalgorithmicmedia,trainedalgorithmicmedia": 52
+  },
+  "manifest_sayisi": {
+   "1": 6,
+   "5": 52,
+   "2": 18
+  },
+  "inputTo": 0,
+  "parentOf": 70,
+  "componentOf": 0,
+  "digitalCapture": 0,
+  "composite": 52,
+  "c2pa_thumbnail": 0,
+  "ingredient_dis_baglanti": 0
+ },
+ "c2pa_dosya": {
+  "yapay/chatgpt/file_00000000118081f4b96765c75125add9.png": {
+   "claim_uretici": [
+    "OpenAI Media Service APIdicon"
+   ],
+   "kaynak_turleri": [
+    "trainedalgorithmicmedia"
+   ],
+   "manifest_sayisi": 1,
+   "ingredient_baglantilari": 0,
+   "ingredient_dis_baglanti": 0,
+   "inputTo": false,
+   "parentOf": false,
+   "componentOf": false,
+   "digitalCapture": false,
+   "composite": false,
+   "c2pa_thumbnail": false,
+   "gomulu_jpeg_ofsetleri": []
+  },
+  "yapay/chatgpt/file_0000000015588210bcfae95ab4777a3c.png": {
+   "claim_uretici": [
+    "OpenAI Media Service APIdicon"
+   ],
+   "kaynak_turleri": [
+    "trainedalgorithmicmedia"
+   ],
+   "manifest_sayisi": 1,
+   "ingredient_baglantilari": 0,
+   "ingredient_dis_baglanti": 0,
+   "inputTo": false,
+   "parentOf": false,
+   "componentOf": false,
+   "digitalCapture": false,
+   "composite": false,
+   "c2pa_thumbnail": false,
+   "gomulu_jpeg_ofsetleri": []
+  },
+  "yapay/chatgpt/file_0000000076d881f4af2f6ddfee8e7c6d.png": {
+   "claim_uretici": [
+    "OpenAI Media Service APIdicon"
+   ],
+   "kaynak_turleri": [
+    "trainedalgorithmicmedia"
+   ],
+   "manifest_sayisi": 1,
+   "ingredient_baglantilari": 0,
+   "ingredient_dis_baglanti": 0,
+   "inputTo": false,
+   "parentOf": false,
+   "componentOf": false,
+   "digitalCapture": false,
+   "composite": false,
+   "c2pa_thumbnail": false,
+   "gomulu_jpeg_ofsetleri": []
+  },
+  "yapay/chatgpt/Kırmızı Çiçekli Beyaz Pasta.png": {
+   "claim_uretici": [
+    "OpenAI Media Service APIdicon"
+   ],
+   "kaynak_turleri": [
+    "trainedalgorithmicmedia"
+   ],
+   "manifest_sayisi": 1,
+   "ingredient_baglantilari": 0,
+   "ingredient_dis_baglanti": 0,
+   "inputTo": false,
+   "parentOf": false,
+   "componentOf": false,
+   "digitalCapture": false,
+   "composite": false,
+   "c2pa_thumbnail": false,
+   "gomulu_jpeg_ofsetleri": []
+  },
+  "yapay/chatgpt/Sıcak Çay ve Çiçekli Fincanlar.png": {
+   "claim_uretici": [
+    "OpenAI Media Service APIdicon"
+   ],
+   "kaynak_turleri": [
+    "trainedalgorithmicmedia"
+   ],
+   "manifest_sayisi": 1,
+   "ingredient_baglantilari": 0,
+   "ingredient_dis_baglanti": 0,
+   "inputTo": false,
+   "parentOf": false,
+   "componentOf": false,
+   "digitalCapture": false,
+   "composite": false,
+   "c2pa_thumbnail": false,
+   "gomulu_jpeg_ofsetleri": []
+  },
+  "yapay/chatgpt/Tavada Altın Benekli Gözleme.png": {
+   "claim_uretici": [
+    "OpenAI Media Service APIdicon"
+   ],
+   "kaynak_turleri": [
+    "trainedalgorithmicmedia"
+   ],
+   "manifest_sayisi": 1,
+   "ingredient_baglantilari": 0,
+   "ingredient_dis_baglanti": 0,
+   "inputTo": false,
+   "parentOf": false,
+   "componentOf": false,
+   "digitalCapture": false,
+   "composite": false,
+   "c2pa_thumbnail": false,
+   "gomulu_jpeg_ofsetleri": []
+  },
+  "yapay/gemini/1796852241426.jpg": {
+   "claim_uretici": [
+    "Google C2PA Core Generator Library"
+   ],
+   "kaynak_turleri": [
+    "algorithmicallyenhancedjparameters",
+    "compositewithtrainedalgorithmicmedia",
+    "trainedalgorithmicmedia"
+   ],
+   "manifest_sayisi": 5,
+   "ingredient_baglantilari": 22,
+   "ingredient_dis_baglanti": 0,
+   "inputTo": false,
+   "parentOf": true,
+   "componentOf": false,
+   "digitalCapture": false,
+   "composite": true,
+   "c2pa_thumbnail": false,
+   "gomulu_jpeg_ofsetleri": [
+    336
+   ]
+  },
+  "yapay/gemini/1796852284466.jpg": {
+   "claim_uretici": [
+    "Google C2PA Core Generator Library"
+   ],
+   "kaynak_turleri": [
+    "algorithmicallyenhancedjparameters",
+    "compositewithtrainedalgorithmicmedia",
+    "trainedalgorithmicmedia"
+   ],
+   "manifest_sayisi": 5,
+   "ingredient_baglantilari": 22,
+   "ingredient_dis_baglanti": 0,
+   "inputTo": false,
+   "parentOf": true,
+   "componentOf": false,
+   "digitalCapture": false,
+   "composite": true,
+   "c2pa_thumbnail": false,
+   "gomulu_jpeg_ofsetleri": [
+    336
+   ]
+  },
+  "yapay/gemini/1796852325792.jpg": {
+   "claim_uretici": [
+    "Google C2PA Core Generator Library"
+   ],
+   "kaynak_turleri": [
+    "algorithmicallyenhancedjparameters",
+    "compositewithtrainedalgorithmicmedia",
+    "trainedalgorithmicmedia"
+   ],
+   "manifest_sayisi": 5,
+   "ingredient_baglantilari": 22,
+   "ingredient_dis_baglanti": 0,
+   "inputTo": false,
+   "parentOf": true,
+   "componentOf": false,
+   "digitalCapture": false,
+   "composite": true,
+   "c2pa_thumbnail": false,
+   "gomulu_jpeg_ofsetleri": [
+    336
+   ]
+  },
+  "yapay/gemini/1796852527872.jpg": {
+   "claim_uretici": [
+    "Google C2PA Core Generator Library"
+   ],
+   "kaynak_turleri": [
+    "algorithmicallyenhancedjparameters",
+    "compositewithtrainedalgorithmicmedia",
+    "trainedalgorithmicmedia"
+   ],
+   "manifest_sayisi": 5,
+   "ingredient_baglantilari": 22,
+   "ingredient_dis_baglanti": 0,
+   "inputTo": false,
+   "parentOf": true,
+   "componentOf": false,
+   "digitalCapture": false,
+   "composite": true,
+   "c2pa_thumbnail": false,
+   "gomulu_jpeg_ofsetleri": [
+    336
+   ]
+  },
+  "yapay/gemini/1796852590439.jpg": {
+   "claim_uretici": [
+    "Google C2PA Core Generator Library"
+   ],
+   "kaynak_turleri": [
+    "algorithmicallyenhancedjparameters",
+    "compositewithtrainedalgorithmicmedia",
+    "trainedalgorithmicmedia"
+   ],
+   "manifest_sayisi": 5,
+   "ingredient_baglantilari": 22,
+   "ingredient_dis_baglanti": 0,
+   "inputTo": false,
+   "parentOf": true,
+   "componentOf": false,
+   "digitalCapture": false,
+   "composite": true,
+   "c2pa_thumbnail": false,
+   "gomulu_jpeg_ofsetleri": [
+    336
+   ]
+  },
+  "yapay/gemini/1796852634945.jpg": {
+   "claim_uretici": [
+    "Google C2PA Core Generator Library"
+   ],
+   "kaynak_turleri": [
+    "algorithmicallyenhancedjparameters",
+    "compositewithtrainedalgorithmicmedia",
+    "trainedalgorithmicmedia"
+   ],
+   "manifest_sayisi": 5,
+   "ingredient_baglantilari": 22,
+   "ingredient_dis_baglanti": 0,
+   "inputTo": false,
+   "parentOf": true,
+   "componentOf": false,
+   "digitalCapture": false,
+   "composite": true,
+   "c2pa_thumbnail": false,
+   "gomulu_jpeg_ofsetleri": [
+    336
+   ]
+  },
+  "yapay/gemini/1796852697939.jpg": {
+   "claim_uretici": [
+    "Google C2PA Core Generator Library"
+   ],
+   "kaynak_turleri": [
+    "algorithmicallyenhancedjparameters",
+    "compositewithtrainedalgorithmicmedia",
+    "trainedalgorithmicmedia"
+   ],
+   "manifest_sayisi": 5,
+   "ingredient_baglantilari": 22,
+   "ingredient_dis_baglanti": 0,
+   "inputTo": false,
+   "parentOf": true,
+   "componentOf": false,
+   "digitalCapture": false,
+   "composite": true,
+   "c2pa_thumbnail": false,
+   "gomulu_jpeg_ofsetleri": [
+    336
+   ]
+  },
+  "yapay/gemini/1796852751617.jpg": {
+   "claim_uretici": [
+    "Google C2PA Core Generator Library"
+   ],
+   "kaynak_turleri": [
+    "algorithmicallyenhancedjparameters",
+    "compositewithtrainedalgorithmicmedia",
+    "trainedalgorithmicmedia"
+   ],
+   "manifest_sayisi": 5,
+   "ingredient_baglantilari": 22,
+   "ingredient_dis_baglanti": 0,
+   "inputTo": false,
+   "parentOf": true,
+   "componentOf": false,
+   "digitalCapture": false,
+   "composite": true,
+   "c2pa_thumbnail": false,
+   "gomulu_jpeg_ofsetleri": [
+    336
+   ]
+  },
+  "yapay/gemini/1796852790683.jpg": {
+   "claim_uretici": [
+    "Google C2PA Core Generator Library"
+   ],
+   "kaynak_turleri": [
+    "algorithmicallyenhancedjparameters",
+    "compositewithtrainedalgorithmicmedia",
+    "trainedalgorithmicmedia"
+   ],
+   "manifest_sayisi": 5,
+   "ingredient_baglantilari": 22,
+   "ingredient_dis_baglanti": 0,
+   "inputTo": false,
+   "parentOf": true,
+   "componentOf": false,
+   "digitalCapture": false,
+   "composite": true,
+   "c2pa_thumbnail": false,
+   "gomulu_jpeg_ofsetleri": [
+    336
+   ]
+  },
+  "yapay/gemini/1796852831348.jpg": {
+   "claim_uretici": [
+    "Google C2PA Core Generator Library"
+   ],
+   "kaynak_turleri": [
+    "algorithmicallyenhancedjparameters",
+    "compositewithtrainedalgorithmicmedia",
+    "trainedalgorithmicmedia"
+   ],
+   "manifest_sayisi": 5,
+   "ingredient_baglantilari": 22,
+   "ingredient_dis_baglanti": 0,
+   "inputTo": false,
+   "parentOf": true,
+   "componentOf": false,
+   "digitalCapture": false,
+   "composite": true,
+   "c2pa_thumbnail": false,
+   "gomulu_jpeg_ofsetleri": [
+    336
+   ]
+  },
+  "yapay/gemini/1796852866752.jpg": {
+   "claim_uretici": [
+    "Google C2PA Core Generator Library"
+   ],
+   "kaynak_turleri": [
+    "algorithmicallyenhancedjparameters",
+    "compositewithtrainedalgorithmicmedia",
+    "trainedalgorithmicmedia"
+   ],
+   "manifest_sayisi": 5,
+   "ingredient_baglantilari": 22,
+   "ingredient_dis_baglanti": 0,
+   "inputTo": false,
+   "parentOf": true,
+   "componentOf": false,
+   "digitalCapture": false,
+   "composite": true,
+   "c2pa_thumbnail": false,
+   "gomulu_jpeg_ofsetleri": [
+    336
+   ]
+  },
+  "yapay/gemini/1796852911672.jpg": {
+   "claim_uretici": [
+    "Google C2PA Core Generator Library"
+   ],
+   "kaynak_turleri": [
+    "algorithmicallyenhancedjparameters",
+    "compositewithtrainedalgorithmicmedia",
+    "trainedalgorithmicmedia"
+   ],
+   "manifest_sayisi": 5,
+   "ingredient_baglantilari": 22,
+   "ingredient_dis_baglanti": 0,
+   "inputTo": false,
+   "parentOf": true,
+   "componentOf": false,
+   "digitalCapture": false,
+   "composite": true,
+   "c2pa_thumbnail": false,
+   "gomulu_jpeg_ofsetleri": [
+    336
+   ]
+  },
+  "yapay/gemini/1796852949468.jpg": {
+   "claim_uretici": [
+    "Google C2PA Core Generator Library"
+   ],
+   "kaynak_turleri": [
+    "algorithmicallyenhancedjparameters",
+    "compositewithtrainedalgorithmicmedia",
+    "trainedalgorithmicmedia"
+   ],
+   "manifest_sayisi": 5,
+   "ingredient_baglantilari": 22,
+   "ingredient_dis_baglanti": 0,
+   "inputTo": false,
+   "parentOf": true,
+   "componentOf": false,
+   "digitalCapture": false,
+   "composite": true,
+   "c2pa_thumbnail": false,
+   "gomulu_jpeg_ofsetleri": [
+    336
+   ]
+  },
+  "yapay/gemini/1796853007057.jpg": {
+   "claim_uretici": [
+    "Google C2PA Core Generator Library"
+   ],
+   "kaynak_turleri": [
+    "algorithmicallyenhancedjparameters",
+    "compositewithtrainedalgorithmicmedia",
+    "trainedalgorithmicmedia"
+   ],
+   "manifest_sayisi": 5,
+   "ingredient_baglantilari": 22,
+   "ingredient_dis_baglanti": 0,
+   "inputTo": false,
+   "parentOf": true,
+   "componentOf": false,
+   "digitalCapture": false,
+   "composite": true,
+   "c2pa_thumbnail": false,
+   "gomulu_jpeg_ofsetleri": [
+    336
+   ]
+  },
+  "yapay/gemini/1796853049554.jpg": {
+   "claim_uretici": [
+    "Google C2PA Core Generator Library"
+   ],
+   "kaynak_turleri": [
+    "algorithmicallyenhancedjparameters",
+    "compositewithtrainedalgorithmicmedia",
+    "trainedalgorithmicmedia"
+   ],
+   "manifest_sayisi": 5,
+   "ingredient_baglantilari": 22,
+   "ingredient_dis_baglanti": 0,
+   "inputTo": false,
+   "parentOf": true,
+   "componentOf": false,
+   "digitalCapture": false,
+   "composite": true,
+   "c2pa_thumbnail": false,
+   "gomulu_jpeg_ofsetleri": [
+    336
+   ]
+  },
+  "yapay/gemini/1796853106084.jpg": {
+   "claim_uretici": [
+    "Google C2PA Core Generator Library"
+   ],
+   "kaynak_turleri": [
+    "algorithmicallyenhancedjparameters",
+    "compositewithtrainedalgorithmicmedia",
+    "trainedalgorithmicmedia"
+   ],
+   "manifest_sayisi": 5,
+   "ingredient_baglantilari": 22,
+   "ingredient_dis_baglanti": 0,
+   "inputTo": false,
+   "parentOf": true,
+   "componentOf": false,
+   "digitalCapture": false,
+   "composite": true,
+   "c2pa_thumbnail": false,
+   "gomulu_jpeg_ofsetleri": [
+    336
+   ]
+  },
+  "yapay/gemini/1796853143658.jpg": {
+   "claim_uretici": [
+    "Google C2PA Core Generator Library"
+   ],
+   "kaynak_turleri": [
+    "algorithmicallyenhancedjparameters",
+    "compositewithtrainedalgorithmicmedia",
+    "trainedalgorithmicmedia"
+   ],
+   "manifest_sayisi": 5,
+   "ingredient_baglantilari": 22,
+   "ingredient_dis_baglanti": 0,
+   "inputTo": false,
+   "parentOf": true,
+   "componentOf": false,
+   "digitalCapture": false,
+   "composite": true,
+   "c2pa_thumbnail": false,
+   "gomulu_jpeg_ofsetleri": [
+    336
+   ]
+  },
+  "yapay/gemini/1796853182526.jpg": {
+   "claim_uretici": [
+    "Google C2PA Core Generator Library"
+   ],
+   "kaynak_turleri": [
+    "algorithmicallyenhancedjparameters",
+    "compositewithtrainedalgorithmicmedia",
+    "trainedalgorithmicmedia"
+   ],
+   "manifest_sayisi": 5,
+   "ingredient_baglantilari": 22,
+   "ingredient_dis_baglanti": 0,
+   "inputTo": false,
+   "parentOf": true,
+   "componentOf": false,
+   "digitalCapture": false,
+   "composite": true,
+   "c2pa_thumbnail": false,
+   "gomulu_jpeg_ofsetleri": [
+    336
+   ]
+  },
+  "yapay/gemini/1797000973227.jpg": {
+   "claim_uretici": [
+    "Google C2PA Core Generator Library"
+   ],
+   "kaynak_turleri": [
+    "algorithmicallyenhancedjparameters",
+    "compositewithtrainedalgorithmicmedia",
+    "trainedalgorithmicmedia"
+   ],
+   "manifest_sayisi": 5,
+   "ingredient_baglantilari": 22,
+   "ingredient_dis_baglanti": 0,
+   "inputTo": false,
+   "parentOf": true,
+   "componentOf": false,
+   "digitalCapture": false,
+   "composite": true,
+   "c2pa_thumbnail": false,
+   "gomulu_jpeg_ofsetleri": [
+    336
+   ]
+  },
+  "yapay/gemini/1797001030395.jpg": {
+   "claim_uretici": [
+    "Google C2PA Core Generator Library"
+   ],
+   "kaynak_turleri": [
+    "algorithmicallyenhancedjparameters",
+    "compositewithtrainedalgorithmicmedia",
+    "trainedalgorithmicmedia"
+   ],
+   "manifest_sayisi": 5,
+   "ingredient_baglantilari": 22,
+   "ingredient_dis_baglanti": 0,
+   "inputTo": false,
+   "parentOf": true,
+   "componentOf": false,
+   "digitalCapture": false,
+   "composite": true,
+   "c2pa_thumbnail": false,
+   "gomulu_jpeg_ofsetleri": [
+    336
+   ]
+  },
+  "yapay/gemini/1797001089434.jpg": {
+   "claim_uretici": [
+    "Google C2PA Core Generator Library"
+   ],
+   "kaynak_turleri": [
+    "algorithmicallyenhancedjparameters",
+    "compositewithtrainedalgorithmicmedia",
+    "trainedalgorithmicmedia"
+   ],
+   "manifest_sayisi": 5,
+   "ingredient_baglantilari": 22,
+   "ingredient_dis_baglanti": 0,
+   "inputTo": false,
+   "parentOf": true,
+   "componentOf": false,
+   "digitalCapture": false,
+   "composite": true,
+   "c2pa_thumbnail": false,
+   "gomulu_jpeg_ofsetleri": [
+    336
+   ]
+  },
+  "yapay/gemini/1797001139543.jpg": {
+   "claim_uretici": [
+    "Google C2PA Core Generator Library"
+   ],
+   "kaynak_turleri": [
+    "algorithmicallyenhancedjparameters",
+    "compositewithtrainedalgorithmicmedia",
+    "trainedalgorithmicmedia"
+   ],
+   "manifest_sayisi": 5,
+   "ingredient_baglantilari": 22,
+   "ingredient_dis_baglanti": 0,
+   "inputTo": false,
+   "parentOf": true,
+   "componentOf": false,
+   "digitalCapture": false,
+   "composite": true,
+   "c2pa_thumbnail": false,
+   "gomulu_jpeg_ofsetleri": [
+    336
+   ]
+  },
+  "yapay/gemini/1797001177348.jpg": {
+   "claim_uretici": [
+    "Google C2PA Core Generator Library"
+   ],
+   "kaynak_turleri": [
+    "algorithmicallyenhancedjparameters",
+    "compositewithtrainedalgorithmicmedia",
+    "trainedalgorithmicmedia"
+   ],
+   "manifest_sayisi": 5,
+   "ingredient_baglantilari": 22,
+   "ingredient_dis_baglanti": 0,
+   "inputTo": false,
+   "parentOf": true,
+   "componentOf": false,
+   "digitalCapture": false,
+   "composite": true,
+   "c2pa_thumbnail": false,
+   "gomulu_jpeg_ofsetleri": [
+    336
+   ]
+  },
+  "yapay/gemini/1797001221186.jpg": {
+   "claim_uretici": [
+    "Google C2PA Core Generator Library"
+   ],
+   "kaynak_turleri": [
+    "algorithmicallyenhancedjparameters",
+    "compositewithtrainedalgorithmicmedia",
+    "trainedalgorithmicmedia"
+   ],
+   "manifest_sayisi": 5,
+   "ingredient_baglantilari": 22,
+   "ingredient_dis_baglanti": 0,
+   "inputTo": false,
+   "parentOf": true,
+   "componentOf": false,
+   "digitalCapture": false,
+   "composite": true,
+   "c2pa_thumbnail": false,
+   "gomulu_jpeg_ofsetleri": [
+    336
+   ]
+  },
+  "yapay/gemini/1797002842932.jpg": {
+   "claim_uretici": [
+    "Google C2PA Core Generator Library"
+   ],
+   "kaynak_turleri": [
+    "algorithmicallyenhancedjparameters",
+    "compositewithtrainedalgorithmicmedia",
+    "trainedalgorithmicmedia"
+   ],
+   "manifest_sayisi": 5,
+   "ingredient_baglantilari": 22,
+   "ingredient_dis_baglanti": 0,
+   "inputTo": false,
+   "parentOf": true,
+   "componentOf": false,
+   "digitalCapture": false,
+   "composite": true,
+   "c2pa_thumbnail": false,
+   "gomulu_jpeg_ofsetleri": [
+    336
+   ]
+  },
+  "yapay/gemini/1797002902407.jpg": {
+   "claim_uretici": [
+    "Google C2PA Core Generator Library"
+   ],
+   "kaynak_turleri": [
+    "algorithmicallyenhancedjparameters",
+    "compositewithtrainedalgorithmicmedia",
+    "trainedalgorithmicmedia"
+   ],
+   "manifest_sayisi": 5,
+   "ingredient_baglantilari": 22,
+   "ingredient_dis_baglanti": 0,
+   "inputTo": false,
+   "parentOf": true,
+   "componentOf": false,
+   "digitalCapture": false,
+   "composite": true,
+   "c2pa_thumbnail": false,
+   "gomulu_jpeg_ofsetleri": [
+    336
+   ]
+  },
+  "yapay/gemini/1797002938854.jpg": {
+   "claim_uretici": [
+    "Google C2PA Core Generator Library"
+   ],
+   "kaynak_turleri": [
+    "algorithmicallyenhancedjparameters",
+    "compositewithtrainedalgorithmicmedia",
+    "trainedalgorithmicmedia"
+   ],
+   "manifest_sayisi": 5,
+   "ingredient_baglantilari": 22,
+   "ingredient_dis_baglanti": 0,
+   "inputTo": false,
+   "parentOf": true,
+   "componentOf": false,
+   "digitalCapture": false,
+   "composite": true,
+   "c2pa_thumbnail": false,
+   "gomulu_jpeg_ofsetleri": [
+    336
+   ]
+  },
+  "yapay/gemini/1797002972532.jpg": {
+   "claim_uretici": [
+    "Google C2PA Core Generator Library"
+   ],
+   "kaynak_turleri": [
+    "algorithmicallyenhancedjparameters",
+    "compositewithtrainedalgorithmicmedia",
+    "trainedalgorithmicmedia"
+   ],
+   "manifest_sayisi": 5,
+   "ingredient_baglantilari": 22,
+   "ingredient_dis_baglanti": 0,
+   "inputTo": false,
+   "parentOf": true,
+   "componentOf": false,
+   "digitalCapture": false,
+   "composite": true,
+   "c2pa_thumbnail": false,
+   "gomulu_jpeg_ofsetleri": [
+    336
+   ]
+  },
+  "yapay/gemini/1797003021379.jpg": {
+   "claim_uretici": [
+    "Google C2PA Core Generator Library"
+   ],
+   "kaynak_turleri": [
+    "algorithmicallyenhancedjparameters",
+    "compositewithtrainedalgorithmicmedia",
+    "trainedalgorithmicmedia"
+   ],
+   "manifest_sayisi": 5,
+   "ingredient_baglantilari": 22,
+   "ingredient_dis_baglanti": 0,
+   "inputTo": false,
+   "parentOf": true,
+   "componentOf": false,
+   "digitalCapture": false,
+   "composite": true,
+   "c2pa_thumbnail": false,
+   "gomulu_jpeg_ofsetleri": [
+    336
+   ]
+  },
+  "yapay/gemini/1797003066704.jpg": {
+   "claim_uretici": [
+    "Google C2PA Core Generator Library"
+   ],
+   "kaynak_turleri": [
+    "algorithmicallyenhancedjparameters",
+    "compositewithtrainedalgorithmicmedia",
+    "trainedalgorithmicmedia"
+   ],
+   "manifest_sayisi": 5,
+   "ingredient_baglantilari": 22,
+   "ingredient_dis_baglanti": 0,
+   "inputTo": false,
+   "parentOf": true,
+   "componentOf": false,
+   "digitalCapture": false,
+   "composite": true,
+   "c2pa_thumbnail": false,
+   "gomulu_jpeg_ofsetleri": [
+    336
+   ]
+  },
+  "yapay/gemini/1797003108248.jpg": {
+   "claim_uretici": [
+    "Google C2PA Core Generator Library"
+   ],
+   "kaynak_turleri": [
+    "algorithmicallyenhancedjparameters",
+    "compositewithtrainedalgorithmicmedia",
+    "trainedalgorithmicmedia"
+   ],
+   "manifest_sayisi": 5,
+   "ingredient_baglantilari": 22,
+   "ingredient_dis_baglanti": 0,
+   "inputTo": false,
+   "parentOf": true,
+   "componentOf": false,
+   "digitalCapture": false,
+   "composite": true,
+   "c2pa_thumbnail": false,
+   "gomulu_jpeg_ofsetleri": [
+    336
+   ]
+  },
+  "yapay/gemini/1797003142091.jpg": {
+   "claim_uretici": [
+    "Google C2PA Core Generator Library"
+   ],
+   "kaynak_turleri": [
+    "algorithmicallyenhancedjparameters",
+    "compositewithtrainedalgorithmicmedia",
+    "trainedalgorithmicmedia"
+   ],
+   "manifest_sayisi": 5,
+   "ingredient_baglantilari": 22,
+   "ingredient_dis_baglanti": 0,
+   "inputTo": false,
+   "parentOf": true,
+   "componentOf": false,
+   "digitalCapture": false,
+   "composite": true,
+   "c2pa_thumbnail": false,
+   "gomulu_jpeg_ofsetleri": [
+    336
+   ]
+  },
+  "yapay/gemini/1797003175895.jpg": {
+   "claim_uretici": [
+    "Google C2PA Core Generator Library"
+   ],
+   "kaynak_turleri": [
+    "algorithmicallyenhancedjparameters",
+    "compositewithtrainedalgorithmicmedia",
+    "trainedalgorithmicmedia"
+   ],
+   "manifest_sayisi": 5,
+   "ingredient_baglantilari": 22,
+   "ingredient_dis_baglanti": 0,
+   "inputTo": false,
+   "parentOf": true,
+   "componentOf": false,
+   "digitalCapture": false,
+   "composite": true,
+   "c2pa_thumbnail": false,
+   "gomulu_jpeg_ofsetleri": [
+    336
+   ]
+  },
+  "yapay/gemini/1797003212970.jpg": {
+   "claim_uretici": [
+    "Google C2PA Core Generator Library"
+   ],
+   "kaynak_turleri": [
+    "algorithmicallyenhancedjparameters",
+    "compositewithtrainedalgorithmicmedia",
+    "trainedalgorithmicmedia"
+   ],
+   "manifest_sayisi": 5,
+   "ingredient_baglantilari": 22,
+   "ingredient_dis_baglanti": 0,
+   "inputTo": false,
+   "parentOf": true,
+   "componentOf": false,
+   "digitalCapture": false,
+   "composite": true,
+   "c2pa_thumbnail": false,
+   "gomulu_jpeg_ofsetleri": [
+    336
+   ]
+  },
+  "yapay/gemini/1797003253273.jpg": {
+   "claim_uretici": [
+    "Google C2PA Core Generator Library"
+   ],
+   "kaynak_turleri": [
+    "algorithmicallyenhancedjparameters",
+    "compositewithtrainedalgorithmicmedia",
+    "trainedalgorithmicmedia"
+   ],
+   "manifest_sayisi": 5,
+   "ingredient_baglantilari": 22,
+   "ingredient_dis_baglanti": 0,
+   "inputTo": false,
+   "parentOf": true,
+   "componentOf": false,
+   "digitalCapture": false,
+   "composite": true,
+   "c2pa_thumbnail": false,
+   "gomulu_jpeg_ofsetleri": [
+    336
+   ]
+  },
+  "yapay/gemini/1797105607549.jpg": {
+   "claim_uretici": [
+    "Google C2PA Core Generator Library"
+   ],
+   "kaynak_turleri": [
+    "algorithmicallyenhancedjparameters",
+    "compositewithtrainedalgorithmicmedia",
+    "trainedalgorithmicmedia"
+   ],
+   "manifest_sayisi": 5,
+   "ingredient_baglantilari": 22,
+   "ingredient_dis_baglanti": 0,
+   "inputTo": false,
+   "parentOf": true,
+   "componentOf": false,
+   "digitalCapture": false,
+   "composite": true,
+   "c2pa_thumbnail": false,
+   "gomulu_jpeg_ofsetleri": [
+    336
+   ]
+  },
+  "yapay/gemini/1797105646726.jpg": {
+   "claim_uretici": [
+    "Google C2PA Core Generator Library"
+   ],
+   "kaynak_turleri": [
+    "algorithmicallyenhancedjparameters",
+    "compositewithtrainedalgorithmicmedia",
+    "trainedalgorithmicmedia"
+   ],
+   "manifest_sayisi": 5,
+   "ingredient_baglantilari": 22,
+   "ingredient_dis_baglanti": 0,
+   "inputTo": false,
+   "parentOf": true,
+   "componentOf": false,
+   "digitalCapture": false,
+   "composite": true,
+   "c2pa_thumbnail": false,
+   "gomulu_jpeg_ofsetleri": [
+    336
+   ]
+  },
+  "yapay/gemini/1797105710442.jpg": {
+   "claim_uretici": [
+    "Google C2PA Core Generator Library"
+   ],
+   "kaynak_turleri": [
+    "algorithmicallyenhancedjparameters",
+    "compositewithtrainedalgorithmicmedia",
+    "trainedalgorithmicmedia"
+   ],
+   "manifest_sayisi": 5,
+   "ingredient_baglantilari": 22,
+   "ingredient_dis_baglanti": 0,
+   "inputTo": false,
+   "parentOf": true,
+   "componentOf": false,
+   "digitalCapture": false,
+   "composite": true,
+   "c2pa_thumbnail": false,
+   "gomulu_jpeg_ofsetleri": [
+    336
+   ]
+  },
+  "yapay/gemini/1797105762137.jpg": {
+   "claim_uretici": [
+    "Google C2PA Core Generator Library"
+   ],
+   "kaynak_turleri": [
+    "algorithmicallyenhancedjparameters",
+    "compositewithtrainedalgorithmicmedia",
+    "trainedalgorithmicmedia"
+   ],
+   "manifest_sayisi": 5,
+   "ingredient_baglantilari": 22,
+   "ingredient_dis_baglanti": 0,
+   "inputTo": false,
+   "parentOf": true,
+   "componentOf": false,
+   "digitalCapture": false,
+   "composite": true,
+   "c2pa_thumbnail": false,
+   "gomulu_jpeg_ofsetleri": [
+    336
+   ]
+  },
+  "yapay/gemini/1797105799957.jpg": {
+   "claim_uretici": [
+    "Google C2PA Core Generator Library"
+   ],
+   "kaynak_turleri": [
+    "algorithmicallyenhancedjparameters",
+    "compositewithtrainedalgorithmicmedia",
+    "trainedalgorithmicmedia"
+   ],
+   "manifest_sayisi": 5,
+   "ingredient_baglantilari": 22,
+   "ingredient_dis_baglanti": 0,
+   "inputTo": false,
+   "parentOf": true,
+   "componentOf": false,
+   "digitalCapture": false,
+   "composite": true,
+   "c2pa_thumbnail": false,
+   "gomulu_jpeg_ofsetleri": [
+    336
+   ]
+  },
+  "yapay/gemini/1797105930054.jpg": {
+   "claim_uretici": [
+    "Google C2PA Core Generator Library"
+   ],
+   "kaynak_turleri": [
+    "algorithmicallyenhancedjparameters",
+    "compositewithtrainedalgorithmicmedia",
+    "trainedalgorithmicmedia"
+   ],
+   "manifest_sayisi": 5,
+   "ingredient_baglantilari": 22,
+   "ingredient_dis_baglanti": 0,
+   "inputTo": false,
+   "parentOf": true,
+   "componentOf": false,
+   "digitalCapture": false,
+   "composite": true,
+   "c2pa_thumbnail": false,
+   "gomulu_jpeg_ofsetleri": [
+    336
+   ]
+  },
+  "yapay/gemini/1797105965366.jpg": {
+   "claim_uretici": [
+    "Google C2PA Core Generator Library"
+   ],
+   "kaynak_turleri": [
+    "algorithmicallyenhancedjparameters",
+    "compositewithtrainedalgorithmicmedia",
+    "trainedalgorithmicmedia"
+   ],
+   "manifest_sayisi": 5,
+   "ingredient_baglantilari": 22,
+   "ingredient_dis_baglanti": 0,
+   "inputTo": false,
+   "parentOf": true,
+   "componentOf": false,
+   "digitalCapture": false,
+   "composite": true,
+   "c2pa_thumbnail": false,
+   "gomulu_jpeg_ofsetleri": [
+    336
+   ]
+  },
+  "yapay/gemini/1797106029018.jpg": {
+   "claim_uretici": [
+    "Google C2PA Core Generator Library"
+   ],
+   "kaynak_turleri": [
+    "algorithmicallyenhancedjparameters",
+    "compositewithtrainedalgorithmicmedia",
+    "trainedalgorithmicmedia"
+   ],
+   "manifest_sayisi": 5,
+   "ingredient_baglantilari": 22,
+   "ingredient_dis_baglanti": 0,
+   "inputTo": false,
+   "parentOf": true,
+   "componentOf": false,
+   "digitalCapture": false,
+   "composite": true,
+   "c2pa_thumbnail": false,
+   "gomulu_jpeg_ofsetleri": [
+    336
+   ]
+  },
+  "yapay/gemini/1797106064674.jpg": {
+   "claim_uretici": [
+    "Google C2PA Core Generator Library"
+   ],
+   "kaynak_turleri": [
+    "algorithmicallyenhancedjparameters",
+    "compositewithtrainedalgorithmicmedia",
+    "trainedalgorithmicmedia"
+   ],
+   "manifest_sayisi": 5,
+   "ingredient_baglantilari": 22,
+   "ingredient_dis_baglanti": 0,
+   "inputTo": false,
+   "parentOf": true,
+   "componentOf": false,
+   "digitalCapture": false,
+   "composite": true,
+   "c2pa_thumbnail": false,
+   "gomulu_jpeg_ofsetleri": [
+    336
+   ]
+  },
+  "yapay/gemini/1797106123604.jpg": {
+   "claim_uretici": [
+    "Google C2PA Core Generator Library"
+   ],
+   "kaynak_turleri": [
+    "algorithmicallyenhancedjparameters",
+    "compositewithtrainedalgorithmicmedia",
+    "trainedalgorithmicmedia"
+   ],
+   "manifest_sayisi": 5,
+   "ingredient_baglantilari": 22,
+   "ingredient_dis_baglanti": 0,
+   "inputTo": false,
+   "parentOf": true,
+   "componentOf": false,
+   "digitalCapture": false,
+   "composite": true,
+   "c2pa_thumbnail": false,
+   "gomulu_jpeg_ofsetleri": [
+    336
+   ]
+  },
+  "yapay/gemini/1797106193580.jpg": {
+   "claim_uretici": [
+    "Google C2PA Core Generator Library"
+   ],
+   "kaynak_turleri": [
+    "algorithmicallyenhancedjparameters",
+    "compositewithtrainedalgorithmicmedia",
+    "trainedalgorithmicmedia"
+   ],
+   "manifest_sayisi": 5,
+   "ingredient_baglantilari": 22,
+   "ingredient_dis_baglanti": 0,
+   "inputTo": false,
+   "parentOf": true,
+   "componentOf": false,
+   "digitalCapture": false,
+   "composite": true,
+   "c2pa_thumbnail": false,
+   "gomulu_jpeg_ofsetleri": [
+    336
+   ]
+  },
+  "yapay/gemini/1797106244965.jpg": {
+   "claim_uretici": [
+    "Google C2PA Core Generator Library"
+   ],
+   "kaynak_turleri": [
+    "algorithmicallyenhancedjparameters",
+    "compositewithtrainedalgorithmicmedia",
+    "trainedalgorithmicmedia"
+   ],
+   "manifest_sayisi": 5,
+   "ingredient_baglantilari": 22,
+   "ingredient_dis_baglanti": 0,
+   "inputTo": false,
+   "parentOf": true,
+   "componentOf": false,
+   "digitalCapture": false,
+   "composite": true,
+   "c2pa_thumbnail": false,
+   "gomulu_jpeg_ofsetleri": [
+    336
+   ]
+  },
+  "yapay/gemini/1797106306902.jpg": {
+   "claim_uretici": [
+    "Google C2PA Core Generator Library"
+   ],
+   "kaynak_turleri": [
+    "algorithmicallyenhancedjparameters",
+    "compositewithtrainedalgorithmicmedia",
+    "trainedalgorithmicmedia"
+   ],
+   "manifest_sayisi": 5,
+   "ingredient_baglantilari": 22,
+   "ingredient_dis_baglanti": 0,
+   "inputTo": false,
+   "parentOf": true,
+   "componentOf": false,
+   "digitalCapture": false,
+   "composite": true,
+   "c2pa_thumbnail": false,
+   "gomulu_jpeg_ofsetleri": [
+    336
+   ]
+  },
+  "yapay/gemini/1797106345020.jpg": {
+   "claim_uretici": [
+    "Google C2PA Core Generator Library"
+   ],
+   "kaynak_turleri": [
+    "algorithmicallyenhancedjparameters",
+    "compositewithtrainedalgorithmicmedia",
+    "trainedalgorithmicmedia"
+   ],
+   "manifest_sayisi": 5,
+   "ingredient_baglantilari": 22,
+   "ingredient_dis_baglanti": 0,
+   "inputTo": false,
+   "parentOf": true,
+   "componentOf": false,
+   "digitalCapture": false,
+   "composite": true,
+   "c2pa_thumbnail": false,
+   "gomulu_jpeg_ofsetleri": [
+    336
+   ]
+  },
+  "yapay/gemini/1797106382382.jpg": {
+   "claim_uretici": [
+    "Google C2PA Core Generator Library"
+   ],
+   "kaynak_turleri": [
+    "algorithmicallyenhancedjparameters",
+    "compositewithtrainedalgorithmicmedia",
+    "trainedalgorithmicmedia"
+   ],
+   "manifest_sayisi": 5,
+   "ingredient_baglantilari": 22,
+   "ingredient_dis_baglanti": 0,
+   "inputTo": false,
+   "parentOf": true,
+   "componentOf": false,
+   "digitalCapture": false,
+   "composite": true,
+   "c2pa_thumbnail": false,
+   "gomulu_jpeg_ofsetleri": [
+    336
+   ]
+  },
+  "yapay/gemini/1797106419861.jpg": {
+   "claim_uretici": [
+    "Google C2PA Core Generator Library"
+   ],
+   "kaynak_turleri": [
+    "algorithmicallyenhancedjparameters",
+    "compositewithtrainedalgorithmicmedia",
+    "trainedalgorithmicmedia"
+   ],
+   "manifest_sayisi": 5,
+   "ingredient_baglantilari": 22,
+   "ingredient_dis_baglanti": 0,
+   "inputTo": false,
+   "parentOf": true,
+   "componentOf": false,
+   "digitalCapture": false,
+   "composite": true,
+   "c2pa_thumbnail": false,
+   "gomulu_jpeg_ofsetleri": [
+    336
+   ]
+  },
+  "yapay/gemini/1797106503992.jpg": {
+   "claim_uretici": [
+    "Google C2PA Core Generator Library"
+   ],
+   "kaynak_turleri": [
+    "algorithmicallyenhancedjparameters",
+    "compositewithtrainedalgorithmicmedia",
+    "trainedalgorithmicmedia"
+   ],
+   "manifest_sayisi": 5,
+   "ingredient_baglantilari": 22,
+   "ingredient_dis_baglanti": 0,
+   "inputTo": false,
+   "parentOf": true,
+   "componentOf": false,
+   "digitalCapture": false,
+   "composite": true,
+   "c2pa_thumbnail": false,
+   "gomulu_jpeg_ofsetleri": [
+    336
+   ]
+  },
+  "yapay/gemini/Gemini_Generated_Image_1inwhj1inwhj1inw.jpeg": {
+   "claim_uretici": [
+    "Google C2PA Core Generator Library"
+   ],
+   "kaynak_turleri": [
+    "trainedalgorithmicmedia"
+   ],
+   "manifest_sayisi": 2,
+   "ingredient_baglantilari": 2,
+   "ingredient_dis_baglanti": 0,
+   "inputTo": false,
+   "parentOf": true,
+   "componentOf": false,
+   "digitalCapture": false,
+   "composite": false,
+   "c2pa_thumbnail": false,
+   "gomulu_jpeg_ofsetleri": []
+  },
+  "yapay/gemini/Gemini_Generated_Image_1qvkou1qvkou1qvk.jpeg": {
+   "claim_uretici": [
+    "Google C2PA Core Generator Library"
+   ],
+   "kaynak_turleri": [
+    "trainedalgorithmicmedia"
+   ],
+   "manifest_sayisi": 2,
+   "ingredient_baglantilari": 2,
+   "ingredient_dis_baglanti": 0,
+   "inputTo": false,
+   "parentOf": true,
+   "componentOf": false,
+   "digitalCapture": false,
+   "composite": false,
+   "c2pa_thumbnail": false,
+   "gomulu_jpeg_ofsetleri": []
+  },
+  "yapay/gemini/Gemini_Generated_Image_5t9gmt5t9gmt5t9g.jpeg": {
+   "claim_uretici": [
+    "Google C2PA Core Generator Library"
+   ],
+   "kaynak_turleri": [
+    "trainedalgorithmicmedia"
+   ],
+   "manifest_sayisi": 2,
+   "ingredient_baglantilari": 2,
+   "ingredient_dis_baglanti": 0,
+   "inputTo": false,
+   "parentOf": true,
+   "componentOf": false,
+   "digitalCapture": false,
+   "composite": false,
+   "c2pa_thumbnail": false,
+   "gomulu_jpeg_ofsetleri": []
+  },
+  "yapay/gemini/Gemini_Generated_Image_7t0gre7t0gre7t0g.jpeg": {
+   "claim_uretici": [
+    "Google C2PA Core Generator Library"
+   ],
+   "kaynak_turleri": [
+    "trainedalgorithmicmedia"
+   ],
+   "manifest_sayisi": 2,
+   "ingredient_baglantilari": 2,
+   "ingredient_dis_baglanti": 0,
+   "inputTo": false,
+   "parentOf": true,
+   "componentOf": false,
+   "digitalCapture": false,
+   "composite": false,
+   "c2pa_thumbnail": false,
+   "gomulu_jpeg_ofsetleri": []
+  },
+  "yapay/gemini/Gemini_Generated_Image_9cy2p19cy2p19cy2.jpeg": {
+   "claim_uretici": [
+    "Google C2PA Core Generator Library"
+   ],
+   "kaynak_turleri": [
+    "trainedalgorithmicmedia"
+   ],
+   "manifest_sayisi": 2,
+   "ingredient_baglantilari": 2,
+   "ingredient_dis_baglanti": 0,
+   "inputTo": false,
+   "parentOf": true,
+   "componentOf": false,
+   "digitalCapture": false,
+   "composite": false,
+   "c2pa_thumbnail": false,
+   "gomulu_jpeg_ofsetleri": []
+  },
+  "yapay/gemini/Gemini_Generated_Image_bz3krxbz3krxbz3k.jpeg": {
+   "claim_uretici": [
+    "Google C2PA Core Generator Library"
+   ],
+   "kaynak_turleri": [
+    "trainedalgorithmicmedia"
+   ],
+   "manifest_sayisi": 2,
+   "ingredient_baglantilari": 2,
+   "ingredient_dis_baglanti": 0,
+   "inputTo": false,
+   "parentOf": true,
+   "componentOf": false,
+   "digitalCapture": false,
+   "composite": false,
+   "c2pa_thumbnail": false,
+   "gomulu_jpeg_ofsetleri": []
+  },
+  "yapay/gemini/Gemini_Generated_Image_eksq5eeksq5eeksq.jpeg": {
+   "claim_uretici": [
+    "Google C2PA Core Generator Library"
+   ],
+   "kaynak_turleri": [
+    "trainedalgorithmicmedia"
+   ],
+   "manifest_sayisi": 2,
+   "ingredient_baglantilari": 2,
+   "ingredient_dis_baglanti": 0,
+   "inputTo": false,
+   "parentOf": true,
+   "componentOf": false,
+   "digitalCapture": false,
+   "composite": false,
+   "c2pa_thumbnail": false,
+   "gomulu_jpeg_ofsetleri": []
+  },
+  "yapay/gemini/Gemini_Generated_Image_hdyp74hdyp74hdyp.jpeg": {
+   "claim_uretici": [
+    "Google C2PA Core Generator Library"
+   ],
+   "kaynak_turleri": [
+    "trainedalgorithmicmedia"
+   ],
+   "manifest_sayisi": 2,
+   "ingredient_baglantilari": 2,
+   "ingredient_dis_baglanti": 0,
+   "inputTo": false,
+   "parentOf": true,
+   "componentOf": false,
+   "digitalCapture": false,
+   "composite": false,
+   "c2pa_thumbnail": false,
+   "gomulu_jpeg_ofsetleri": []
+  },
+  "yapay/gemini/Gemini_Generated_Image_lad4rolad4rolad4.jpeg": {
+   "claim_uretici": [
+    "Google C2PA Core Generator Library"
+   ],
+   "kaynak_turleri": [
+    "trainedalgorithmicmedia"
+   ],
+   "manifest_sayisi": 2,
+   "ingredient_baglantilari": 2,
+   "ingredient_dis_baglanti": 0,
+   "inputTo": false,
+   "parentOf": true,
+   "componentOf": false,
+   "digitalCapture": false,
+   "composite": false,
+   "c2pa_thumbnail": false,
+   "gomulu_jpeg_ofsetleri": []
+  },
+  "yapay/gemini/Gemini_Generated_Image_orlpz4orlpz4orlp.jpeg": {
+   "claim_uretici": [
+    "Google C2PA Core Generator Library"
+   ],
+   "kaynak_turleri": [
+    "trainedalgorithmicmedia"
+   ],
+   "manifest_sayisi": 2,
+   "ingredient_baglantilari": 2,
+   "ingredient_dis_baglanti": 0,
+   "inputTo": false,
+   "parentOf": true,
+   "componentOf": false,
+   "digitalCapture": false,
+   "composite": false,
+   "c2pa_thumbnail": false,
+   "gomulu_jpeg_ofsetleri": []
+  },
+  "yapay/gemini/Gemini_Generated_Image_soi0ynsoi0ynsoi0.jpeg": {
+   "claim_uretici": [
+    "Google C2PA Core Generator Library"
+   ],
+   "kaynak_turleri": [
+    "trainedalgorithmicmedia"
+   ],
+   "manifest_sayisi": 2,
+   "ingredient_baglantilari": 2,
+   "ingredient_dis_baglanti": 0,
+   "inputTo": false,
+   "parentOf": true,
+   "componentOf": false,
+   "digitalCapture": false,
+   "composite": false,
+   "c2pa_thumbnail": false,
+   "gomulu_jpeg_ofsetleri": []
+  },
+  "yapay/gemini/Gemini_Generated_Image_t9d28ct9d28ct9d2.jpeg": {
+   "claim_uretici": [
+    "Google C2PA Core Generator Library"
+   ],
+   "kaynak_turleri": [
+    "trainedalgorithmicmedia"
+   ],
+   "manifest_sayisi": 2,
+   "ingredient_baglantilari": 2,
+   "ingredient_dis_baglanti": 0,
+   "inputTo": false,
+   "parentOf": true,
+   "componentOf": false,
+   "digitalCapture": false,
+   "composite": false,
+   "c2pa_thumbnail": false,
+   "gomulu_jpeg_ofsetleri": []
+  },
+  "yapay/gemini/Gemini_Generated_Image_thnxhfthnxhfthnx.jpeg": {
+   "claim_uretici": [
+    "Google C2PA Core Generator Library"
+   ],
+   "kaynak_turleri": [
+    "trainedalgorithmicmedia"
+   ],
+   "manifest_sayisi": 2,
+   "ingredient_baglantilari": 2,
+   "ingredient_dis_baglanti": 0,
+   "inputTo": false,
+   "parentOf": true,
+   "componentOf": false,
+   "digitalCapture": false,
+   "composite": false,
+   "c2pa_thumbnail": false,
+   "gomulu_jpeg_ofsetleri": []
+  },
+  "yapay/gemini/Gemini_Generated_Image_tqtzittqtzittqtz.jpeg": {
+   "claim_uretici": [
+    "Google C2PA Core Generator Library"
+   ],
+   "kaynak_turleri": [
+    "trainedalgorithmicmedia"
+   ],
+   "manifest_sayisi": 2,
+   "ingredient_baglantilari": 2,
+   "ingredient_dis_baglanti": 0,
+   "inputTo": false,
+   "parentOf": true,
+   "componentOf": false,
+   "digitalCapture": false,
+   "composite": false,
+   "c2pa_thumbnail": false,
+   "gomulu_jpeg_ofsetleri": []
+  },
+  "yapay/gemini/Gemini_Generated_Image_urk4yzurk4yzurk4.jpeg": {
+   "claim_uretici": [
+    "Google C2PA Core Generator Library"
+   ],
+   "kaynak_turleri": [
+    "trainedalgorithmicmedia"
+   ],
+   "manifest_sayisi": 2,
+   "ingredient_baglantilari": 2,
+   "ingredient_dis_baglanti": 0,
+   "inputTo": false,
+   "parentOf": true,
+   "componentOf": false,
+   "digitalCapture": false,
+   "composite": false,
+   "c2pa_thumbnail": false,
+   "gomulu_jpeg_ofsetleri": []
+  },
+  "yapay/gemini/Gemini_Generated_Image_vzijogvzijogvzij.jpeg": {
+   "claim_uretici": [
+    "Google C2PA Core Generator Library"
+   ],
+   "kaynak_turleri": [
+    "trainedalgorithmicmedia"
+   ],
+   "manifest_sayisi": 2,
+   "ingredient_baglantilari": 2,
+   "ingredient_dis_baglanti": 0,
+   "inputTo": false,
+   "parentOf": true,
+   "componentOf": false,
+   "digitalCapture": false,
+   "composite": false,
+   "c2pa_thumbnail": false,
+   "gomulu_jpeg_ofsetleri": []
+  },
+  "yapay/gemini/Gemini_Generated_Image_wtfml6wtfml6wtfm.jpeg": {
+   "claim_uretici": [
+    "Google C2PA Core Generator Library"
+   ],
+   "kaynak_turleri": [
+    "trainedalgorithmicmedia"
+   ],
+   "manifest_sayisi": 2,
+   "ingredient_baglantilari": 2,
+   "ingredient_dis_baglanti": 0,
+   "inputTo": false,
+   "parentOf": true,
+   "componentOf": false,
+   "digitalCapture": false,
+   "composite": false,
+   "c2pa_thumbnail": false,
+   "gomulu_jpeg_ofsetleri": []
+  },
+  "yapay/gemini/Gemini_Generated_Image_yn2u2zyn2u2zyn2u.jpeg": {
+   "claim_uretici": [
+    "Google C2PA Core Generator Library"
+   ],
+   "kaynak_turleri": [
+    "trainedalgorithmicmedia"
+   ],
+   "manifest_sayisi": 2,
+   "ingredient_baglantilari": 2,
+   "ingredient_dis_baglanti": 0,
+   "inputTo": false,
+   "parentOf": true,
+   "componentOf": false,
+   "digitalCapture": false,
+   "composite": false,
+   "c2pa_thumbnail": false,
+   "gomulu_jpeg_ofsetleri": []
+  }
+ }
+}

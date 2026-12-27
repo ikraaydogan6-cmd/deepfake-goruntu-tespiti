@@ -1,0 +1,144 @@
+{
+ "train_gercek": {
+  "n": 11008,
+  "kisa_kenar_yuzdelik_5_25_50_75_95": [
+   150.0,
+   420.0,
+   667.0,
+   2448.0,
+   3648.0
+  ],
+  "mp_ortanca": 0.64,
+  "kisa_kenar_ge_768_orani": 0.441,
+  "kisa_kenar_lt_512_orani": 0.368,
+  "uzanti": {
+   ".jpg": 11008
+  }
+ },
+ "train_yapay": {
+  "n": 13873,
+  "kisa_kenar_yuzdelik_5_25_50_75_95": [
+   512.0,
+   768.0,
+   896.0,
+   1024.0,
+   1664.0
+  ],
+  "mp_ortanca": 1.05,
+  "kisa_kenar_ge_768_orani": 0.807,
+  "kisa_kenar_lt_512_orani": 0.022,
+  "uzanti": {
+   ".jpg": 9040,
+   ".png": 4792,
+   ".webp": 41
+  }
+ },
+ "cal_gercek": {
+  "n": 1872,
+  "kisa_kenar_yuzdelik_5_25_50_75_95": [
+   165.0,
+   508.0,
+   960.0,
+   2448.0,
+   3060.0
+  ],
+  "mp_ortanca": 1.23,
+  "kisa_kenar_ge_768_orani": 0.583,
+  "kisa_kenar_lt_512_orani": 0.252,
+  "uzanti": {
+   ".jpg": 1872
+  }
+ },
+ "cal_yapay": {
+  "n": 3785,
+  "kisa_kenar_yuzdelik_5_25_50_75_95": [
+   512.0,
+   832.0,
+   1015.0,
+   1024.0,
+   1536.0
+  ],
+  "mp_ortanca": 1.05,
+  "kisa_kenar_ge_768_orani": 0.899,
+  "kisa_kenar_lt_512_orani": 0.016,
+  "uzanti": {
+   ".jpg": 2086,
+   ".png": 1684,
+   ".webp": 15
+  }
+ },
+ "kaynak_kisa_kenar_ortanca": {
+  "cal | gerçek | hdrplus": [
+   149,
+   2464
+  ],
+  "cal | gerçek | openfake": [
+   801,
+   468
+  ],
+  "cal | gerçek | telefon": [
+   54,
+   3060
+  ],
+  "cal | gerçek | vision": [
+   780,
+   1536
+  ],
+  "cal | gerçek | wikimedia": [
+   88,
+   3024
+  ],
+  "cal | yapay | hf": [
+   1773,
+   1024
+  ],
+  "cal | yapay | mllm2026": [
+   1168,
+   864
+  ],
+  "cal | yapay | openfake": [
+   795,
+   768
+  ],
+  "cal | yapay | telefon": [
+   49,
+   351
+  ],
+  "train | gerçek | hdrplus": [
+   1451,
+   3036
+  ],
+  "train | gerçek | hf": [
+   1469,
+   3024
+  ],
+  "train | gerçek | openfake": [
+   7206,
+   480
+  ],
+  "train | gerçek | vision": [
+   658,
+   2448
+  ],
+  "train | gerçek | wikimedia": [
+   224,
+   3024
+  ],
+  "train | yapay | commfor": [
+   3286,
+   1024
+  ],
+  "train | yapay | hf": [
+   2280,
+   832
+  ],
+  "train | yapay | mllm2026": [
+   1154,
+   1024
+  ],
+  "train | yapay | openfake": [
+   7153,
+   768
+  ]
+ }
+}

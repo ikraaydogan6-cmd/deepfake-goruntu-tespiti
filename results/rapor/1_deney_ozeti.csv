@@ -1,0 +1,9 @@
+﻿No;Aşama;Model;Eğitim verisi;CIFAKE testi doğruluk %;CIFAKE testi AUC;OpenFake val doğruluk %;OpenFake testi dengeli doğruluk %;OpenFake testi AUC;GenImage dengeli doğruluk %;GenImage AUC;Telefon (54+23) dengeli doğruluk %;Telefon (54+23) AUC;Kilitli test (51+51) dengeli doğruluk %;Kilitli test (51+51) AUC;Not
+1;1;Basit CNN (32 px);CIFAKE;97,42;0,9969;;;;;;;;;;Başlangıç modeli
+2;1;EfficientNet-B0 (128 px);CIFAKE;98,07;0,9980;;;;;;;;;;Önceden eğitilmiş
+3;1;ResNet-18 (128 px);CIFAKE;98,45;0,9985;;;;;;;;;;CIFAKE testinde en yüksek
+4;1;ResNet-18 + renk artırma (128 px);CIFAKE;98,28;0,9985;;59,41;0,6243;55,49;0,5890;43,12;0,4666;44,12;0,4594;"İlk demo; kilitli testte ikincil analiz"
+5;2;ResNet-18 (256→224 px);OpenFake;;;85,01;85,15;0,9302;45,45;0,4945;52,05;0,6453;;;Yüksek çözünürlüklü veriyle ilk model
+6;2;CLIP ViT-B/16 linear probe;OpenFake;;;85,36;86,59;0,9409;48,39;0,4957;70,65;0,8494;61,76;0,6940;"Kodlayıcı donmuş; kilitli testte ikincil analiz"
+7;2;Parça-512 ResNet-18 (9 parça);OpenFake;;;92,36;91,87;0,9758;52,04;0,5231;64,81;0,7126;;;"Kısa kenar 512; küçükler büyütüldü"
+8;2;ResNet-18 + rastgele küçültme (9 parça) †;OpenFake (kısa kenar ≥ 448 px);;;90,88;91,04;0,9699;57,69;0,6590;61,11;0,9485;58,82;0,9312;"Yalnızca val ve önceden yazılan kuralla seçildi; kilitli testte ana sonuç († test sonuçlarını gördükten sonra yapılan deneme)"

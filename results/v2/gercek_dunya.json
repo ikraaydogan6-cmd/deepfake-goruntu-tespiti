@@ -1,0 +1,758 @@
+{
+  "cifake": {
+    "test_openfake": {
+      "n": 3555,
+      "accuracy": 0.6087201125175808,
+      "real_acc": 0.4700255102040816,
+      "fake_acc": 0.7181680926019124,
+      "roc_auc": 0.6243429870690098,
+      "balanced_acc": 0.594096801402997,
+      "per_generator": {
+        "openfake_fake": 0.7181680926019124,
+        "openfake_real": 0.4700255102040816
+      },
+      "per_generator_n": {
+        "openfake_fake": [
+          1427,
+          1987
+        ],
+        "openfake_real": [
+          737,
+          1568
+        ]
+      }
+    },
+    "test_genimage": {
+      "n": 23328,
+      "accuracy": 0.6078103566529492,
+      "real_acc": 0.4492107069320522,
+      "fake_acc": 0.6606285714285715,
+      "roc_auc": 0.5890247426218257,
+      "balanced_acc": 0.5549196391803118,
+      "per_generator": {
+        "ADM": 0.4944,
+        "BigGAN": 0.4912,
+        "Midjourney": 0.672,
+        "VQDM": 0.5216,
+        "gercek": 0.4492107069320522,
+        "glide": 0.6256,
+        "stable_diffusion_v_1_5": 0.9172,
+        "wukong": 0.9024
+      },
+      "per_generator_n": {
+        "ADM": [
+          1236,
+          2500
+        ],
+        "BigGAN": [
+          1228,
+          2500
+        ],
+        "Midjourney": [
+          1680,
+          2500
+        ],
+        "VQDM": [
+          1304,
+          2500
+        ],
+        "gercek": [
+          2618,
+          5828
+        ],
+        "glide": [
+          1564,
+          2500
+        ],
+        "stable_diffusion_v_1_5": [
+          2293,
+          2500
+        ],
+        "wukong": [
+          2256,
+          2500
+        ]
+      }
+    },
+    "test_phone": {
+      "n": 77,
+      "accuracy": 0.3246753246753247,
+      "real_acc": 0.16666666666666666,
+      "fake_acc": 0.6956521739130435,
+      "roc_auc": 0.46658615136876,
+      "balanced_acc": 0.43115942028985504,
+      "per_generator": {
+        "chatgpt": 0.0,
+        "dalle3": 0.68,
+        "gemini": 0.6956521739130435,
+        "gercek": 0.16666666666666666
+      },
+      "per_generator_n": {
+        "chatgpt": [
+          0,
+          1
+        ],
+        "dalle3": [
+          17,
+          25
+        ],
+        "gemini": [
+          16,
+          23
+        ],
+        "gercek": [
+          9,
+          54
+        ]
+      }
+    }
+  },
+  "v2_resnet18": {
+    "test_openfake": {
+      "n": 3555,
+      "accuracy": 0.8542897327707454,
+      "real_acc": 0.8278061224489796,
+      "fake_acc": 0.8751887267237041,
+      "roc_auc": 0.9301845927097563,
+      "balanced_acc": 0.8514974245863418,
+      "per_generator": {
+        "openfake_fake": 0.8751887267237041,
+        "openfake_real": 0.8278061224489796
+      },
+      "per_generator_n": {
+        "openfake_fake": [
+          1739,
+          1987
+        ],
+        "openfake_real": [
+          1298,
+          1568
+        ]
+      }
+    },
+    "test_genimage": {
+      "n": 23328,
+      "accuracy": 0.5823045267489712,
+      "real_acc": 0.19921070693205217,
+      "fake_acc": 0.7098857142857142,
+      "roc_auc": 0.49454152858123346,
+      "balanced_acc": 0.4545482106088832,
+      "per_generator": {
+        "ADM": 0.5928,
+        "BigGAN": 0.354,
+        "Midjourney": 0.892,
+        "VQDM": 0.5508,
+        "gercek": 0.19921070693205217,
+        "glide": 0.7452,
+        "stable_diffusion_v_1_5": 0.9244,
+        "wukong": 0.91
+      },
+      "per_generator_n": {
+        "ADM": [
+          1482,
+          2500
+        ],
+        "BigGAN": [
+          885,
+          2500
+        ],
+        "Midjourney": [
+          2230,
+          2500
+        ],
+        "VQDM": [
+          1377,
+          2500
+        ],
+        "gercek": [
+          1161,
+          5828
+        ],
+        "glide": [
+          1863,
+          2500
+        ],
+        "stable_diffusion_v_1_5": [
+          2311,
+          2500
+        ],
+        "wukong": [
+          2275,
+          2500
+        ]
+      }
+    },
+    "test_phone": {
+      "n": 77,
+      "accuracy": 0.4675324675324675,
+      "real_acc": 0.3888888888888889,
+      "fake_acc": 0.6521739130434783,
+      "roc_auc": 0.645330112721417,
+      "balanced_acc": 0.5205314009661836,
+      "per_generator": {
+        "chatgpt": 1.0,
+        "dalle3": 0.76,
+        "gemini": 0.6521739130434783,
+        "gercek": 0.3888888888888889
+      },
+      "per_generator_n": {
+        "chatgpt": [
+          1,
+          1
+        ],
+        "dalle3": [
+          19,
+          25
+        ],
+        "gemini": [
+          15,
+          23
+        ],
+        "gercek": [
+          21,
+          54
+        ]
+      }
+    }
+  },
+  "clip_b16": {
+    "test_openfake": {
+      "n": 3555,
+      "accuracy": 0.8646976090014065,
+      "real_acc": 0.8762755102040817,
+      "fake_acc": 0.8555611474584801,
+      "roc_auc": 0.9409307822273348,
+      "balanced_acc": 0.8659183288312808,
+      "per_generator": {
+        "openfake_fake": 0.8555611474584801,
+        "openfake_real": 0.8762755102040817
+      },
+      "per_generator_n": {
+        "openfake_fake": [
+          1700,
+          1987
+        ],
+        "openfake_real": [
+          1374,
+          1568
+        ]
+      }
+    },
+    "test_genimage": {
+      "n": 23328,
+      "accuracy": 0.5547839506172839,
+      "real_acc": 0.3421413864104324,
+      "fake_acc": 0.6256,
+      "roc_auc": 0.49569681831552115,
+      "balanced_acc": 0.48387069320521625,
+      "per_generator": {
+        "ADM": 0.4208,
+        "BigGAN": 0.32,
+        "Midjourney": 0.8628,
+        "VQDM": 0.3244,
+        "gercek": 0.3421413864104324,
+        "glide": 0.8312,
+        "stable_diffusion_v_1_5": 0.8532,
+        "wukong": 0.7668
+      },
+      "per_generator_n": {
+        "ADM": [
+          1052,
+          2500
+        ],
+        "BigGAN": [
+          800,
+          2500
+        ],
+        "Midjourney": [
+          2157,
+          2500
+        ],
+        "VQDM": [
+          811,
+          2500
+        ],
+        "gercek": [
+          1994,
+          5828
+        ],
+        "glide": [
+          2078,
+          2500
+        ],
+        "stable_diffusion_v_1_5": [
+          2133,
+          2500
+        ],
+        "wukong": [
+          1917,
+          2500
+        ]
+      }
+    },
+    "test_phone": {
+      "n": 77,
+      "accuracy": 0.6233766233766234,
+      "real_acc": 0.5,
+      "fake_acc": 0.9130434782608695,
+      "roc_auc": 0.8494363929146538,
+      "balanced_acc": 0.7065217391304348,
+      "per_generator": {
+        "chatgpt": 1.0,
+        "dalle3": 0.56,
+        "gemini": 0.9130434782608695,
+        "gercek": 0.5
+      },
+      "per_generator_n": {
+        "chatgpt": [
+          1,
+          1
+        ],
+        "dalle3": [
+          14,
+          25
+        ],
+        "gemini": [
+          21,
+          23
+        ],
+        "gercek": [
+          27,
+          54
+        ]
+      }
+    }
+  },
+  "patch512_9": {
+    "test_openfake": {
+      "n": 3555,
+      "accuracy": 0.9218002812939522,
+      "real_acc": 0.892219387755102,
+      "fake_acc": 0.9451434323100151,
+      "roc_auc": 0.9758015750336371,
+      "balanced_acc": 0.9186814100325585,
+      "per_generator": {
+        "openfake_fake": 0.9451434323100151,
+        "openfake_real": 0.892219387755102
+      },
+      "per_generator_n": {
+        "openfake_fake": [
+          1878,
+          1987
+        ],
+        "openfake_real": [
+          1399,
+          1568
+        ]
+      }
+    },
+    "test_genimage": {
+      "n": 23328,
+      "accuracy": 0.5045010288065843,
+      "real_acc": 0.5521619766643788,
+      "fake_acc": 0.4886285714285714,
+      "roc_auc": 0.523119452887538,
+      "balanced_acc": 0.5203952740464751,
+      "per_generator": {
+        "ADM": 0.1344,
+        "BigGAN": 0.0204,
+        "Midjourney": 0.8988,
+        "VQDM": 0.0964,
+        "gercek": 0.5521619766643788,
+        "glide": 0.5076,
+        "stable_diffusion_v_1_5": 0.9296,
+        "wukong": 0.8332
+      },
+      "per_generator_n": {
+        "ADM": [
+          336,
+          2500
+        ],
+        "BigGAN": [
+          51,
+          2500
+        ],
+        "Midjourney": [
+          2247,
+          2500
+        ],
+        "VQDM": [
+          241,
+          2500
+        ],
+        "gercek": [
+          3218,
+          5828
+        ],
+        "glide": [
+          1269,
+          2500
+        ],
+        "stable_diffusion_v_1_5": [
+          2324,
+          2500
+        ],
+        "wukong": [
+          2083,
+          2500
+        ]
+      }
+    },
+    "test_phone": {
+      "n": 77,
+      "accuracy": 0.5064935064935064,
+      "real_acc": 0.2962962962962963,
+      "fake_acc": 1.0,
+      "roc_auc": 0.71256038647343,
+      "balanced_acc": 0.6481481481481481,
+      "per_generator": {
+        "chatgpt": 1.0,
+        "dalle3": 0.0,
+        "gemini": 1.0,
+        "gercek": 0.2962962962962963
+      },
+      "per_generator_n": {
+        "chatgpt": [
+          1,
+          1
+        ],
+        "dalle3": [
+          0,
+          25
+        ],
+        "gemini": [
+          23,
+          23
+        ],
+        "gercek": [
+          16,
+          54
+        ]
+      }
+    }
+  },
+  "patch512_1": {
+    "test_openfake": {
+      "n": 3555,
+      "accuracy": 0.90014064697609,
+      "real_acc": 0.8654336734693877,
+      "fake_acc": 0.9275289380976346,
+      "roc_auc": 0.9632159418875754,
+      "balanced_acc": 0.8964813057835112,
+      "per_generator": {
+        "openfake_fake": 0.9275289380976346,
+        "openfake_real": 0.8654336734693877
+      },
+      "per_generator_n": {
+        "openfake_fake": [
+          1843,
+          1987
+        ],
+        "openfake_real": [
+          1357,
+          1568
+        ]
+      }
+    },
+    "test_genimage": {
+      "n": 23328,
+      "accuracy": 0.510116598079561,
+      "real_acc": 0.6007206588881263,
+      "fake_acc": 0.4799428571428571,
+      "roc_auc": 0.533974463182665,
+      "balanced_acc": 0.5403317580154917,
+      "per_generator": {
+        "ADM": 0.1516,
+        "BigGAN": 0.032,
+        "Midjourney": 0.9028,
+        "VQDM": 0.1164,
+        "gercek": 0.6007206588881263,
+        "glide": 0.4752,
+        "stable_diffusion_v_1_5": 0.8788,
+        "wukong": 0.8028
+      },
+      "per_generator_n": {
+        "ADM": [
+          379,
+          2500
+        ],
+        "BigGAN": [
+          80,
+          2500
+        ],
+        "Midjourney": [
+          2257,
+          2500
+        ],
+        "VQDM": [
+          291,
+          2500
+        ],
+        "gercek": [
+          3501,
+          5828
+        ],
+        "glide": [
+          1188,
+          2500
+        ],
+        "stable_diffusion_v_1_5": [
+          2197,
+          2500
+        ],
+        "wukong": [
+          2007,
+          2500
+        ]
+      }
+    },
+    "test_phone": {
+      "n": 77,
+      "accuracy": 0.4675324675324675,
+      "real_acc": 0.2777777777777778,
+      "fake_acc": 0.9130434782608695,
+      "roc_auc": 0.8043478260869565,
+      "balanced_acc": 0.5954106280193237,
+      "per_generator": {
+        "chatgpt": 1.0,
+        "dalle3": 0.04,
+        "gemini": 0.9130434782608695,
+        "gercek": 0.2777777777777778
+      },
+      "per_generator_n": {
+        "chatgpt": [
+          1,
+          1
+        ],
+        "dalle3": [
+          1,
+          25
+        ],
+        "gemini": [
+          21,
+          23
+        ],
+        "gercek": [
+          15,
+          54
+        ]
+      }
+    }
+  },
+  "patchscale_9": {
+    "test_openfake": {
+      "n": 3555,
+      "accuracy": 0.9122362869198313,
+      "real_acc": 0.8947704081632653,
+      "fake_acc": 0.926019124308002,
+      "roc_auc": 0.9698820393784084,
+      "balanced_acc": 0.9103947662356336,
+      "per_generator": {
+        "openfake_fake": 0.926019124308002,
+        "openfake_real": 0.8947704081632653
+      },
+      "per_generator_n": {
+        "openfake_fake": [
+          1840,
+          1987
+        ],
+        "openfake_real": [
+          1403,
+          1568
+        ]
+      }
+    },
+    "test_genimage": {
+      "n": 23328,
+      "accuracy": 0.6594650205761317,
+      "real_acc": 0.41197666437886066,
+      "fake_acc": 0.7418857142857143,
+      "roc_auc": 0.6589977791940386,
+      "balanced_acc": 0.5769311893322875,
+      "per_generator": {
+        "ADM": 0.5852,
+        "BigGAN": 0.6064,
+        "Midjourney": 0.9016,
+        "VQDM": 0.5856,
+        "gercek": 0.41197666437886066,
+        "glide": 0.6724,
+        "stable_diffusion_v_1_5": 0.9504,
+        "wukong": 0.8916
+      },
+      "per_generator_n": {
+        "ADM": [
+          1463,
+          2500
+        ],
+        "BigGAN": [
+          1516,
+          2500
+        ],
+        "Midjourney": [
+          2254,
+          2500
+        ],
+        "VQDM": [
+          1464,
+          2500
+        ],
+        "gercek": [
+          2401,
+          5828
+        ],
+        "glide": [
+          1681,
+          2500
+        ],
+        "stable_diffusion_v_1_5": [
+          2376,
+          2500
+        ],
+        "wukong": [
+          2229,
+          2500
+        ]
+      }
+    },
+    "test_phone": {
+      "n": 77,
+      "accuracy": 0.45454545454545453,
+      "real_acc": 0.2222222222222222,
+      "fake_acc": 1.0,
+      "roc_auc": 0.9484702093397746,
+      "balanced_acc": 0.6111111111111112,
+      "per_generator": {
+        "chatgpt": 1.0,
+        "dalle3": 0.44,
+        "gemini": 1.0,
+        "gercek": 0.2222222222222222
+      },
+      "per_generator_n": {
+        "chatgpt": [
+          1,
+          1
+        ],
+        "dalle3": [
+          11,
+          25
+        ],
+        "gemini": [
+          23,
+          23
+        ],
+        "gercek": [
+          12,
+          54
+        ]
+      }
+    }
+  },
+  "patchscale_1": {
+    "test_openfake": {
+      "n": 3555,
+      "accuracy": 0.8748241912798875,
+      "real_acc": 0.8647959183673469,
+      "fake_acc": 0.8827377956718672,
+      "roc_auc": 0.9460575372574798,
+      "balanced_acc": 0.8737668570196071,
+      "per_generator": {
+        "openfake_fake": 0.8827377956718672,
+        "openfake_real": 0.8647959183673469
+      },
+      "per_generator_n": {
+        "openfake_fake": [
+          1754,
+          1987
+        ],
+        "openfake_real": [
+          1356,
+          1568
+        ]
+      }
+    },
+    "test_genimage": {
+      "n": 23328,
+      "accuracy": 0.6568072702331962,
+      "real_acc": 0.41969800960878517,
+      "fake_acc": 0.7357714285714285,
+      "roc_auc": 0.6635619962741446,
+      "balanced_acc": 0.5777347190901069,
+      "per_generator": {
+        "ADM": 0.5852,
+        "BigGAN": 0.6064,
+        "Midjourney": 0.9004,
+        "VQDM": 0.5856,
+        "gercek": 0.41969800960878517,
+        "glide": 0.6724,
+        "stable_diffusion_v_1_5": 0.9264,
+        "wukong": 0.874
+      },
+      "per_generator_n": {
+        "ADM": [
+          1463,
+          2500
+        ],
+        "BigGAN": [
+          1516,
+          2500
+        ],
+        "Midjourney": [
+          2251,
+          2500
+        ],
+        "VQDM": [
+          1464,
+          2500
+        ],
+        "gercek": [
+          2446,
+          5828
+        ],
+        "glide": [
+          1681,
+          2500
+        ],
+        "stable_diffusion_v_1_5": [
+          2316,
+          2500
+        ],
+        "wukong": [
+          2185,
+          2500
+        ]
+      }
+    },
+    "test_phone": {
+      "n": 77,
+      "accuracy": 0.6753246753246753,
+      "real_acc": 0.5555555555555556,
+      "fake_acc": 0.9565217391304348,
+      "roc_auc": 0.8349436392914654,
+      "balanced_acc": 0.7560386473429952,
+      "per_generator": {
+        "chatgpt": 1.0,
+        "dalle3": 0.44,
+        "gemini": 0.9565217391304348,
+        "gercek": 0.5555555555555556
+      },
+      "per_generator_n": {
+        "chatgpt": [
+          1,
+          1
+        ],
+        "dalle3": [
+          11,
+          25
+        ],
+        "gemini": [
+          22,
+          23
+        ],
+        "gercek": [
+          30,
+          54
+        ]
+      }
+    }
+  }
+}

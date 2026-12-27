@@ -1,0 +1,383 @@
+{
+ "ad": "v4_l14_l4",
+ "not": "A: v3 tarifinin aynısı, v4 verisi",
+ "args": {
+  "name": "v4_l14_l4",
+  "arch": "vit_large_patch14_clip_224.openai",
+  "epochs": 4,
+  "bs": 48,
+  "lr": 3e-05,
+  "wd": 0.05,
+  "workers": 3,
+  "train_last": 4,
+  "head_lr_mult": 20.0,
+  "oversample": "",
+  "seed": 42,
+  "ck_steps": 300,
+  "note": "A: v3 tarifinin aynısı, v4 verisi"
+ },
+ "egitim_n": 13910,
+ "egitim_gruplari": [
+  "cf_Dalle2",
+  "cf_Dalle3",
+  "cf_FLUX-dev",
+  "cf_FLUX-schnell",
+  "cf_Firefly_Image2",
+  "cf_Firefly_Image3",
+  "cf_IdeogramV1",
+  "cf_IdeogramV2",
+  "cf_Imagen3",
+  "cf_MidjourneyV5_2",
+  "cf_MidjourneyV6_1",
+  "hdrplus",
+  "hf_anima-preview",
+  "hf_anima-preview2",
+  "hf_animagine-xl-3.0",
+  "hf_animagine-xl-3.1",
+  "hf_animagine-xl-4.0",
+  "hf_chroma",
+  "hf_cyberrealistic-pony-v14.0",
+  "hf_cyberrealistic-pony-v14.1",
+  "hf_cyberrealistic-pony-v15.0",
+  "hf_cyberrealistic-pony-v16.0",
+  "hf_cyberrealistic-xl-v9.0",
+  "hf_dalle-3",
+  "hf_docci",
+  "hf_flux-1.1-pro",
+  "hf_flux-amateursnapshotphotos",
+  "hf_flux-mvc5000",
+  "hf_flux-realism",
+  "hf_flux.1-dev",
+  "hf_flux.1-schnell",
+  "hf_flux.2-dev",
+  "hf_flux.2-klein-4b",
+  "hf_flux.2-klein-base-4b",
+  "hf_gpt-image-1",
+  "hf_grok-2-image-1212",
+  "hf_hidream-i1-full",
+  "hf_ideogram-3.0",
+  "hf_imagen-3.0-002",
+  "hf_imagen-4.0",
+  "hf_kolors-v1.0",
+  "hf_midjourney-6",
+  "hf_mystic",
+  "hf_nano-banana-2",
+  "hf_novaanimexl_ilv140",
+  "hf_one-obsession-17-red-sdxl",
+  "hf_pexels",
+  "hf_playground-v2.5-1024px-aesthetic",
+  "hf_qwen-image",
+  "hf_realistic_vision_v5.1_novae",
+  "hf_sd-1.5",
+  "hf_sd-1.5-dreamshaper",
+  "hf_sd-1.5-epicdream",
+  "hf_sd-2.1",
+  "hf_sd-3.5",
+  "hf_sd-turbo",
+  "hf_sd-xl-v1.0-vae-fix",
+  "hf_sdxl",
+  "hf_sdxl-1.0",
+  "hf_sdxl-epic-realism",
+  "hf_sdxl-juggernaut",
+  "hf_sdxl-realvis-v5",
+  "hf_sdxl-touchofrealism",
+  "hf_sdxl-turbo",
+  "hf_seedream-v4.0",
+  "hf_seedream-v4.5",
+  "hf_stable-diffusion-v1-4",
+  "hf_stable-diffusion-v1-5",
+  "hf_stable-diffusion-xl-base-1.0",
+  "hf_studio-ghibli-wan2.1-t2v-14b-v1.0",
+  "hf_tiny-random-sana",
+  "hf_wan-video-2.2",
+  "mllm_GPT_Image_2_Structure",
+  "mllm_GPT_Image_2_Texture",
+  "mllm_Nano_Banana_2_Structure",
+  "mllm_Nano_Banana_2_Texture",
+  "openfake_fake",
+  "openfake_real",
+  "vision",
+  "wiki_phone"
+ ],
+ "en_iyi_epoch": 1,
+ "kalibrasyon": {
+  "ana": 0.9413884724603259,
+  "dengeli_caprazsiz": 0.9417963474265054,
+  "esik": 0.0813845444470644,
+  "gercek_kaynak_dogru": {
+   "vision": 0.991919191919192,
+   "wikimedia": 0.8985507246376813,
+   "galaxy_a17": 0.9074074074074074,
+   "hdrplus_cal": 0.9542136003337505
+  },
+  "yapay_grup_yakalama": {
+   "openfake": 0.9911949685534591,
+   "guncel_aile": 0.8670676235424436,
+   "gorulmemis": 0.9784472992396062
+  },
+  "bantlar": {
+   "alt": 0.12595523178577425,
+   "ust": 0.16398181796073913,
+   "bant_yok": false
+  },
+  "auc_gercek_vs_yapay": 0.9917381354078796,
+  "cihaz_gercek_dogru": {
+   "vision | VISION Huawei P9": 1.0,
+   "vision | VISION Apple iPhone5c": 0.9444444444444444,
+   "vision | VISION Lenovo P70A": 1.0,
+   "vision | VISION Samsung GalaxyS3": 1.0,
+   "vision | VISION Apple iPad2": 1.0,
+   "vision | VISION Apple iPhone6Plus": 1.0,
+   "vision | VISION Apple iPadMini": 1.0,
+   "vision | VISION Huawei P8": 1.0,
+   "vision | VISION Huawei Honor5c": 1.0,
+   "vision | VISION Huawei Ascend": 1.0,
+   "vision | VISION Samsung GalaxyTabA": 0.9666666666666667,
+   "wikimedia | Xiaomi 2210129SG": 0.5,
+   "wikimedia | HUAWEI MYA-U29": 1.0,
+   "wikimedia | OnePlus OnePlus 10 Pro 5G": 1.0,
+   "wikimedia | motorola moto g84 5G": 1.0,
+   "wikimedia | HONOR CLK-LX3": 1.0,
+   "wikimedia | samsung SM-A725F": 1.0,
+   "wikimedia | OPPO OPPO A54": 1.0,
+   "wikimedia | Xiaomi Xiaomi 15T": 1.0,
+   "wikimedia | motorola moto e(7)": 0.8333333333333334,
+   "wikimedia | samsung SM-N970F": 1.0,
+   "wikimedia | HUAWEI ELS-AN00": 0.5,
+   "wikimedia | samsung SM-A315G": 1.0,
+   "wikimedia | realme realme C30s": 1.0,
+   "wikimedia | OPPO Realme 2": 1.0,
+   "wikimedia | vivo vivo V30": 1.0,
+   "wikimedia | Google Pixel 8": 0.5,
+   "wikimedia | motorola moto g pro": 1.0,
+   "wikimedia | motorola motorola one macro": 1.0,
+   "wikimedia | samsung SM-A202F": 0.5,
+   "wikimedia | Xiaomi Redmi Note 14 Pro+ 5G": 1.0,
+   "wikimedia | motorola moto g(6) play": 1.0,
+   "wikimedia | OnePlus OnePlus Nord CE 2": 1.0,
+   "wikimedia | Apple iPhone XS": 1.0,
+   "wikimedia | Xiaomi POCO C85": 1.0,
+   "wikimedia | vivo vivo X300 Pro": 0.0,
+   "wikimedia | samsung SM-A530F": 1.0,
+   "wikimedia | motorola moto g82 5G": 1.0,
+   "wikimedia | Google Pixel 4a (5G)": 1.0,
+   "wikimedia | OPPO realme 2": 1.0,
+   "wikimedia | OnePlus OnePlus 11R 5G": 1.0,
+   "wikimedia | Xiaomi M2007J17C": 1.0,
+   "wikimedia | HONOR MTN-NX3": 0.5,
+   "wikimedia | motorola moto g power": 1.0,
+   "wikimedia | OnePlus KB2000": 1.0,
+   "wikimedia | Apple iPhone 8 Plus": 1.0,
+   "wikimedia | realme realme C21-Y": 1.0,
+   "wikimedia | OPPO OPPO R9s": 1.0,
+   "wikimedia | Apple iPhone 14": 1.0,
+   "wikimedia | HMD Nokia 6.2": 1.0,
+   "wikimedia | vivo vivo 1901": 1.0,
+   "wikimedia | Apple iPhone 11 Pro Max": 0.0,
+   "wikimedia | HONOR CRT-LX3": 1.0,
+   "wikimedia | vivo V2050": 1.0,
+   "wikimedia | motorola moto g(8) play": 1.0,
+   "wikimedia | vivo vivo 1902": 1.0,
+   "wikimedia | vivo vivo X100": 1.0,
+   "galaxy_a17 | Samsung Galaxy A17": 0.9074074074074074,
+   "hdrplus_cal | Google Nexus 5": 0.9509803921568627,
+   "hdrplus_cal | Google Nexus 5X": 0.9574468085106383
+  },
+  "uretici_yakalama": {
+   "openfake | openfake": 0.9911949685534591,
+   "guncel_aile | telefon_gemini_chatgpt": 0.6666666666666666,
+   "guncel_aile | hf_gpt-image-2": 0.9545454545454546,
+   "guncel_aile | hf_nano-banana-pro": 1.0,
+   "guncel_aile | mllm_Nano_Banana_2": 0.8040540540540541,
+   "guncel_aile | mllm_GPT_Image_2": 0.9100719424460432,
+   "gorulmemis | hf_z-image-turbo": 0.9623430962343096,
+   "gorulmemis | hf_gpt-image-1.5": 0.9953703703703703,
+   "gorulmemis | hf_illustrious": 1.0,
+   "gorulmemis | hf_flux.2-klein-9b": 0.7877906976744186,
+   "gorulmemis | hf_ernie-image": 1.0,
+   "gorulmemis | hf_veo-3": 1.0,
+   "gorulmemis | hf_recraft-v3": 0.9375,
+   "gorulmemis | hf_recraft-v2": 1.0,
+   "gorulmemis | hf_midjourney-7": 0.991869918699187,
+   "gorulmemis | hf_seedream-v5.0": 1.0,
+   "gorulmemis | hf_wan-video-2.5": 1.0,
+   "gorulmemis | hf_ernie-image-turbo": 0.967741935483871,
+   "gorulmemis | hf_sora-2": 0.96,
+   "gorulmemis | hf_aurora-20-1-25": 1.0,
+   "gorulmemis | hf_lumina-17-2-25": 1.0,
+   "gorulmemis | hf_ideogram-2.0": 1.0,
+   "gorulmemis | hf_frames-23-1-25": 1.0,
+   "gorulmemis | hf_halfmoon-4-4-25": 1.0,
+   "gorulmemis | mllm_Qwen_Image_2.1": 0.9764309764309764,
+   "gorulmemis | mllm_FLUX.2": 0.98989898989899
+  },
+  "ayri_gruplar": {
+   "dalle3": {
+    "n": 25,
+    "yakalama": 1.0
+   },
+   "vision_cal_fb": {
+    "n": 195,
+    "gercek_dogru": 0.9794871794871794
+   },
+   "vision_cal_wa": {
+    "n": 195,
+    "gercek_dogru": 0.9846153846153847
+   }
+  }
+ },
+ "gecmis": [
+  {
+   "epoch": 1,
+   "loss": 0.42361014194554525,
+   "ana": 0.9413884724603259,
+   "esik": 0.0813845444470644,
+   "gercek": {
+    "vision": 0.991919191919192,
+    "wikimedia": 0.8985507246376813,
+    "galaxy_a17": 0.9074074074074074,
+    "hdrplus_cal": 0.9542136003337505
+   },
+   "yapay": {
+    "openfake": 0.9911949685534591,
+    "guncel_aile": 0.8670676235424436,
+    "gorulmemis": 0.9784472992396062
+   },
+   "auc": 0.9917381354078796,
+   "bantlar": {
+    "alt": 0.12595523178577425,
+    "ust": 0.16398181796073913,
+    "bant_yok": false
+   },
+   "ayri": {
+    "dalle3": {
+     "n": 25,
+     "yakalama": 1.0
+    },
+    "vision_cal_fb": {
+     "n": 195,
+     "gercek_dogru": 0.9794871794871794
+    },
+    "vision_cal_wa": {
+     "n": 195,
+     "gercek_dogru": 0.9846153846153847
+    }
+   },
+   "sure_dk": 17.48702596028646
+  },
+  {
+   "epoch": 2,
+   "loss": 0.2519569988378604,
+   "ana": 0.9100225798287804,
+   "esik": 0.37,
+   "gercek": {
+    "vision": 0.997979797979798,
+    "wikimedia": 0.9420289855072465,
+    "galaxy_a17": 0.9444444444444444,
+    "hdrplus_cal": 1.0
+   },
+   "yapay": {
+    "openfake": 0.979874213836478,
+    "guncel_aile": 0.692848620366606,
+    "gorulmemis": 0.9546121929706443
+   },
+   "auc": 0.9845690005311339,
+   "bantlar": {
+    "alt": 0.29494196981191634,
+    "ust": 0.46398400247097016,
+    "bant_yok": false
+   },
+   "ayri": {
+    "dalle3": {
+     "n": 25,
+     "yakalama": 1.0
+    },
+    "vision_cal_fb": {
+     "n": 195,
+     "gercek_dogru": 0.9897435897435898
+    },
+    "vision_cal_wa": {
+     "n": 195,
+     "gercek_dogru": 0.9897435897435898
+    }
+   },
+   "sure_dk": 15.51509290933609
+  },
+  {
+   "epoch": 3,
+   "loss": 0.16907411887210547,
+   "ana": 0.9139885652556587,
+   "esik": 0.185,
+   "gercek": {
+    "vision": 0.990909090909091,
+    "wikimedia": 0.9094202898550725,
+    "galaxy_a17": 0.9074074074074074,
+    "hdrplus_cal": 0.9950980392156863
+   },
+   "yapay": {
+    "openfake": 0.989937106918239,
+    "guncel_aile": 0.7266064789446085,
+    "gorulmemis": 0.9690713058003311
+   },
+   "auc": 0.9819398881494674,
+   "bantlar": {
+    "alt": 0.17,
+    "ust": 0.34599378407001496,
+    "bant_yok": false
+   },
+   "ayri": {
+    "dalle3": {
+     "n": 25,
+     "yakalama": 1.0
+    },
+    "vision_cal_fb": {
+     "n": 195,
+     "gercek_dogru": 0.9743589743589743
+    },
+    "vision_cal_wa": {
+     "n": 195,
+     "gercek_dogru": 0.9846153846153847
+    }
+   },
+   "sure_dk": 15.311478749910991
+  },
+  {
+   "epoch": 4,
+   "loss": 0.12938837402187622,
+   "ana": 0.924610966882812,
+   "esik": 0.20078065291047095,
+   "gercek": {
+    "vision": 0.991919191919192,
+    "wikimedia": 0.9202898550724639,
+    "galaxy_a17": 0.8888888888888888,
+    "hdrplus_cal": 0.9795577805590321
+   },
+   "yapay": {
+    "openfake": 0.9911949685534591,
+    "guncel_aile": 0.740100548553786,
+    "gorulmemis": 0.9718775672242096
+   },
+   "auc": 0.9826127878276626,
+   "bantlar": {
+    "alt": 0.20500000000000002,
+    "ust": 0.41779378056526184,
+    "bant_yok": false
+   },
+   "ayri": {
+    "dalle3": {
+     "n": 25,
+     "yakalama": 1.0
+    },
+    "vision_cal_fb": {
+     "n": 195,
+     "gercek_dogru": 0.9794871794871794
+    },
+    "vision_cal_wa": {
+     "n": 195,
+     "gercek_dogru": 0.9846153846153847
+    }
+   },
+   "sure_dk": 16.21744291385015
+  }
+ ]
+}

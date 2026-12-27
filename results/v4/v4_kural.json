@@ -1,0 +1,8 @@
+{
+ "model": "v4_l14_l4",
+ "dosya": "results/models/v4_v4_l14_l4_best.pt",
+ "esik": 0.0813845444470644,
+ "bant_alt": 0.12595523178577425,
+ "bant_ust": 0.16398181796073913,
+ "bant_yok": false
+}

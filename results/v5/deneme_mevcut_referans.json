@@ -1,0 +1,859 @@
+{
+ "ad": "mevcut_referans",
+ "kalibrasyon": {
+  "ana": 0.8480347971193196,
+  "esik": 0.18,
+  "hedef_marji": -0.11945739795460009,
+  "R_lo": 0.8333196317716638,
+  "C_lo": 0.8627499624669754,
+  "lopo_gercek": {
+   "M_ort": 0.7836517786908795,
+   "cihaz": {
+    "Samsung Galaxy A17": 0.8518518518518519,
+    "Xiaomi 2210129SG": 0.8571428571428571,
+    "OnePlus 10 Pro 5G": 0.7777777777777778,
+    "motorola moto g84 5G": 1.0,
+    "Xiaomi 15T": 0.8571428571428571,
+    "realme C30s": 0.8333333333333334,
+    "vivo V30": 0.7777777777777778,
+    "Google Pixel 8": 0.875,
+    "Xiaomi Redmi Note 14 Pro+ 5G": 1.0,
+    "Xiaomi POCO C85": 1.0,
+    "vivo X300 Pro": 0.0,
+    "motorola moto g82 5G": 0.8888888888888888,
+    "Apple iPhone 14": 1.0,
+    "vivo X100": 1.0,
+    "vivo V2310": 1.0,
+    "Google Pixel 7 Pro": 1.0,
+    "Google Pixel 6 Pro": 0.5,
+    "Xiaomi 22041216G": 0.8333333333333334,
+    "Google Pixel 9 Pro": 0.8333333333333334,
+    "Xiaomi 15T Pro": 0.6,
+    "OPPO A80 5G": 0.8333333333333334,
+    "Apple iPhone 15": 0.6666666666666666,
+    "Google Pixel 10 Pro XL": 0.6666666666666666,
+    "Google Pixel 9a": 1.0,
+    "Samsung Galaxy S24 FE": 1.0,
+    "Xiaomi 2201116PG": 1.0,
+    "OnePlus 11R 5G": 0.8333333333333334,
+    "realme 9i": 1.0,
+    "Xiaomi POCO X7 Pro": 0.8333333333333334,
+    "Google Pixel 10 Pro": 0.6,
+    "Xiaomi Redmi Note 12S": 0.11363636363636363,
+    "Xiaomi Redmi Note 13 Pro": 0.0,
+    "Xiaomi Redmi Note 13 Pro 5G": 0.8279569892473119
+   }
+  },
+  "lopo_yakalama": {
+   "GC_ort": 0.722416670358317,
+   "uretici": {
+    "telefon_gemini_chatgpt": 0.7083333333333333,
+    "hf_gpt-image-1.5": 0.9953703703703703,
+    "hf_gpt-image-2": 0.9545454545454546,
+    "hf_nano-banana-pro": 1.0,
+    "mllm_NB2_Hybrid": 0.43243243243243246,
+    "mllm_GPT2_Hybrid": 0.5,
+    "sim_tel_nb2": 0.42905405405405406,
+    "sim_tel_gpt2": 0.48201438848920863,
+    "kilitli2_telefon_gemini": 1.0
+   }
+  },
+  "modern_gercek": 0.7893909889755442,
+  "guncel_yakalama": 0.7305426020453999,
+  "telefon_kaydi_yakalama": {
+   "gercek_24": 0.7083333333333333,
+   "sim_nb2": 0.43918918918918914,
+   "sim_gpt2": 0.5,
+   "kilitli2_52": 1.0
+  },
+  "gorulmemis_yakalama": 0.9669062222481853,
+  "openfake_yakalama": 0.9962264150943396,
+  "eski_gercek": {
+   "hdrplus": 1.0,
+   "vision": 0.9151515151515153,
+   "eski_telefon": 0.808312719027005
+  },
+  "auc": 0.9251399521505572,
+  "bantlar": {
+   "alt": 0.11,
+   "ust": 0.4825,
+   "bant_yok": false
+  },
+  "ayri": {
+   "openfake_val_real": {
+    "n": 801,
+    "gercek_dogru": 0.5418227215980025
+   },
+   "dalle3": {
+    "n": 25,
+    "yakalama": 1.0
+   },
+   "vision_cal_wa": {
+    "n": 195,
+    "gercek_dogru": 0.9128205128205128
+   },
+   "vision_cal_fb": {
+    "n": 195,
+    "gercek_dogru": 0.9128205128205128
+   },
+   "mllm_Qwen_kal_gorulmus": {
+    "n": 297,
+    "yakalama": 0.8215488215488216
+   },
+   "sim_tel_gercek": {
+    "n": 60,
+    "gercek_dogru": 0.8
+   },
+   "ek_bitmind_nano_banana": {
+    "n": 286,
+    "yakalama": 0.993006993006993
+   }
+  },
+  "cihaz_gercek": {
+   "Samsung Galaxy A17": 0.8518518518518519,
+   "Xiaomi 2210129SG": 0.8571428571428571,
+   "OnePlus 10 Pro 5G": 0.7777777777777778,
+   "motorola moto g84 5G": 1.0,
+   "Xiaomi 15T": 0.8571428571428571,
+   "realme C30s": 0.8333333333333334,
+   "vivo V30": 0.7777777777777778,
+   "Google Pixel 8": 0.875,
+   "Xiaomi Redmi Note 14 Pro+ 5G": 1.0,
+   "Xiaomi POCO C85": 1.0,
+   "vivo X300 Pro": 0.0,
+   "motorola moto g82 5G": 0.8888888888888888,
+   "Apple iPhone 14": 1.0,
+   "vivo X100": 1.0,
+   "vivo V2310": 1.0,
+   "Google Pixel 7 Pro": 1.0,
+   "Google Pixel 6 Pro": 0.5,
+   "Xiaomi 22041216G": 0.8333333333333334,
+   "Google Pixel 9 Pro": 0.8333333333333334,
+   "Xiaomi 15T Pro": 0.6,
+   "OPPO A80 5G": 0.8333333333333334,
+   "Apple iPhone 15": 0.8333333333333334,
+   "Google Pixel 10 Pro XL": 0.6666666666666666,
+   "Google Pixel 9a": 1.0,
+   "Samsung Galaxy S24 FE": 1.0,
+   "Xiaomi 2201116PG": 1.0,
+   "OnePlus 11R 5G": 0.8333333333333334,
+   "realme 9i": 1.0,
+   "Xiaomi POCO X7 Pro": 0.8333333333333334,
+   "Google Pixel 10 Pro": 0.6,
+   "Xiaomi Redmi Note 12S": 0.13636363636363635,
+   "Xiaomi Redmi Note 13 Pro": 0.0,
+   "Xiaomi Redmi Note 13 Pro 5G": 0.8279569892473119,
+   "hdrplus | Google Nexus 5": 1.0,
+   "hdrplus | Google Nexus 5X": 1.0,
+   "vision | VISION Huawei P9": 0.8,
+   "vision | VISION Apple iPhone5c": 0.9,
+   "vision | VISION Lenovo P70A": 0.8,
+   "vision | VISION Samsung GalaxyS3": 0.9,
+   "vision | VISION Apple iPad2": 0.9666666666666667,
+   "vision | VISION Apple iPhone6Plus": 1.0,
+   "vision | VISION Apple iPadMini": 1.0,
+   "vision | VISION Huawei P8": 0.8666666666666667,
+   "vision | VISION Huawei Honor5c": 0.9,
+   "vision | VISION Huawei Ascend": 0.9666666666666667,
+   "vision | VISION Samsung GalaxyTabA": 0.9666666666666667,
+   "eski_telefon | HUAWEI MYA-U29": 1.0,
+   "eski_telefon | HONOR CLK-LX3": 1.0,
+   "eski_telefon | OPPO A54": 1.0,
+   "eski_telefon | motorola moto e(7)": 0.9090909090909091,
+   "eski_telefon | motorola moto g pro": 1.0,
+   "eski_telefon | Samsung SM-A202F": 0.5,
+   "eski_telefon | motorola moto g(6) play": 1.0,
+   "eski_telefon | OnePlus Nord CE 2": 0.8333333333333334,
+   "eski_telefon | Samsung SM-A530F": 1.0,
+   "eski_telefon | Xiaomi M2007J17C": 0.6666666666666666,
+   "eski_telefon | HONOR MTN-NX3": 0.875,
+   "eski_telefon | realme C21-Y": 1.0,
+   "eski_telefon | Apple iPhone 11 Pro Max": 0.5,
+   "eski_telefon | HONOR CRT-LX3": 1.0,
+   "eski_telefon | vivo V2050": 0.5714285714285714,
+   "eski_telefon | motorola moto g(8) play": 0.2857142857142857,
+   "eski_telefon | OPPO A55": 0.8333333333333334,
+   "eski_telefon | Xiaomi Redmi A5": 0.6666666666666666,
+   "eski_telefon | motorola moto g04s": 1.0,
+   "eski_telefon | OPPO A53s 5G": 0.6,
+   "eski_telefon | Xiaomi Redmi Note 8": 0.7333333333333333
+  },
+  "uretici_yakalama": {
+   "GC | telefon_gemini_chatgpt": 0.7083333333333333,
+   "GC | hf_gpt-image-1.5": 0.9953703703703703,
+   "GC | hf_gpt-image-2": 0.9545454545454546,
+   "GC | hf_nano-banana-pro": 1.0,
+   "GC | mllm_NB2_Hybrid": 0.45945945945945943,
+   "GC | mllm_GPT2_Hybrid": 0.5179856115107914,
+   "GC | sim_tel_nb2": 0.43918918918918914,
+   "GC | sim_tel_gpt2": 0.5,
+   "GC | kilitli2_telefon_gemini": 1.0,
+   "U | hf_z-image-turbo": 0.9728033472803347,
+   "U | hf_illustrious": 1.0,
+   "U | hf_flux.2-klein-9b": 0.7848837209302326,
+   "U | hf_ernie-image": 1.0,
+   "U | hf_veo-3": 1.0,
+   "U | hf_recraft-v3": 0.78125,
+   "U | hf_recraft-v2": 1.0,
+   "U | hf_midjourney-7": 0.967479674796748,
+   "U | hf_seedream-v5.0": 1.0,
+   "U | hf_wan-video-2.5": 1.0,
+   "U | hf_ernie-image-turbo": 0.967741935483871,
+   "U | hf_sora-2": 1.0,
+   "U | hf_aurora-20-1-25": 1.0,
+   "U | hf_lumina-17-2-25": 1.0,
+   "U | hf_ideogram-2.0": 1.0,
+   "U | hf_frames-23-1-25": 1.0,
+   "U | hf_halfmoon-4-4-25": 1.0,
+   "U | mllm_FLUX.2": 0.93015332197615,
+   "OF | openfake": 0.9962264150943396
+  },
+  "birim_sayisi": {
+   "M": 33,
+   "O": {
+    "hdrplus": 2,
+    "vision": 11,
+    "eski_telefon": 21
+   },
+   "GC": 9,
+   "U": 18
+  },
+  "odunlesim_egrisi_RM_CGC": {
+   "0.0005": [
+    0.026,
+    1.0
+   ],
+   "0.0175": [
+    0.327,
+    0.966
+   ],
+   "0.0375": [
+    0.461,
+    0.901
+   ],
+   "0.0575": [
+    0.544,
+    0.87
+   ],
+   "0.0775": [
+    0.587,
+    0.848
+   ],
+   "0.0975": [
+    0.627,
+    0.814
+   ],
+   "0.1175": [
+    0.677,
+    0.785
+   ],
+   "0.1375": [
+    0.712,
+    0.771
+   ],
+   "0.1575": [
+    0.741,
+    0.749
+   ],
+   "0.1775": [
+    0.778,
+    0.731
+   ],
+   "0.1975": [
+    0.806,
+    0.719
+   ],
+   "0.2175": [
+    0.832,
+    0.702
+   ],
+   "0.2375": [
+    0.844,
+    0.695
+   ],
+   "0.2575": [
+    0.87,
+    0.68
+   ],
+   "0.2775": [
+    0.887,
+    0.654
+   ],
+   "0.2975": [
+    0.889,
+    0.634
+   ],
+   "0.3175": [
+    0.896,
+    0.617
+   ],
+   "0.3375": [
+    0.916,
+    0.6
+   ],
+   "0.3575": [
+    0.922,
+    0.584
+   ],
+   "0.3775": [
+    0.923,
+    0.569
+   ],
+   "0.3975": [
+    0.932,
+    0.559
+   ],
+   "0.4175": [
+    0.938,
+    0.549
+   ],
+   "0.4375": [
+    0.938,
+    0.544
+   ],
+   "0.4575": [
+    0.939,
+    0.523
+   ],
+   "0.4775": [
+    0.945,
+    0.512
+   ],
+   "0.4975": [
+    0.953,
+    0.496
+   ],
+   "0.5175": [
+    0.955,
+    0.487
+   ],
+   "0.5375": [
+    0.955,
+    0.476
+   ],
+   "0.5575": [
+    0.958,
+    0.459
+   ],
+   "0.5775": [
+    0.959,
+    0.441
+   ],
+   "0.5975": [
+    0.959,
+    0.433
+   ],
+   "0.6175": [
+    0.965,
+    0.419
+   ],
+   "0.6375": [
+    0.965,
+    0.41
+   ],
+   "0.6575": [
+    0.971,
+    0.406
+   ],
+   "0.6775": [
+    0.976,
+    0.395
+   ],
+   "0.6975": [
+    0.976,
+    0.375
+   ],
+   "0.7175": [
+    0.976,
+    0.363
+   ],
+   "0.7375": [
+    0.976,
+    0.345
+   ],
+   "0.7575": [
+    0.976,
+    0.334
+   ],
+   "0.7775": [
+    0.976,
+    0.32
+   ],
+   "0.7975": [
+    0.976,
+    0.304
+   ],
+   "0.8175": [
+    0.981,
+    0.297
+   ],
+   "0.8375": [
+    0.987,
+    0.282
+   ],
+   "0.8575": [
+    0.992,
+    0.264
+   ],
+   "0.8775": [
+    0.997,
+    0.251
+   ],
+   "0.8975": [
+    0.997,
+    0.243
+   ],
+   "0.9175": [
+    0.997,
+    0.224
+   ],
+   "0.9375": [
+    1.0,
+    0.213
+   ],
+   "0.9575": [
+    1.0,
+    0.155
+   ],
+   "0.9775": [
+    1.0,
+    0.131
+   ],
+   "0.9975": [
+    1.0,
+    0.052
+   ]
+  },
+  "kendi_esiginde": {
+   "esik": 0.202,
+   "gunumuz_gercek_dosya": 0.7863436123348018
+  }
+ },
+ "kalibrasyon_k2gemini_oncesi": {
+  "ana": 0.8336016782944033,
+  "esik": 0.17,
+  "hedef_marji": -0.1457144317306187,
+  "R_lo": 0.8150461625451151,
+  "C_lo": 0.8521571940436916,
+  "lopo_gercek": {
+   "M_ort": 0.7587595688768709,
+   "cihaz": {
+    "Samsung Galaxy A17": 0.8333333333333334,
+    "Xiaomi 2210129SG": 0.8571428571428571,
+    "OnePlus 10 Pro 5G": 0.7777777777777778,
+    "motorola moto g84 5G": 1.0,
+    "Xiaomi 15T": 0.8571428571428571,
+    "realme C30s": 0.8333333333333334,
+    "vivo V30": 0.6666666666666666,
+    "Google Pixel 8": 0.875,
+    "Xiaomi Redmi Note 14 Pro+ 5G": 1.0,
+    "Xiaomi POCO C85": 0.875,
+    "vivo X300 Pro": 0.0,
+    "motorola moto g82 5G": 0.8888888888888888,
+    "Apple iPhone 14": 1.0,
+    "vivo X100": 1.0,
+    "vivo V2310": 1.0,
+    "Google Pixel 7 Pro": 1.0,
+    "Google Pixel 6 Pro": 0.5,
+    "Xiaomi 22041216G": 0.6666666666666666,
+    "Google Pixel 9 Pro": 0.6666666666666666,
+    "Xiaomi 15T Pro": 0.6,
+    "OPPO A80 5G": 0.8333333333333334,
+    "Apple iPhone 15": 0.6666666666666666,
+    "Google Pixel 10 Pro XL": 0.6666666666666666,
+    "Google Pixel 9a": 1.0,
+    "Samsung Galaxy S24 FE": 0.8,
+    "Xiaomi 2201116PG": 1.0,
+    "OnePlus 11R 5G": 0.8333333333333334,
+    "realme 9i": 1.0,
+    "Xiaomi POCO X7 Pro": 0.8333333333333334,
+    "Google Pixel 10 Pro": 0.6,
+    "Xiaomi Redmi Note 12S": 0.09090909090909091,
+    "Xiaomi Redmi Note 13 Pro": 0.0,
+    "Xiaomi Redmi Note 13 Pro 5G": 0.8172043010752689
+   }
+  },
+  "lopo_yakalama": {
+   "GC_ort": 0.6968604273010748,
+   "uretici": {
+    "telefon_gemini_chatgpt": 0.7083333333333333,
+    "hf_gpt-image-1.5": 0.9953703703703703,
+    "hf_gpt-image-2": 0.9545454545454546,
+    "hf_nano-banana-pro": 1.0,
+    "mllm_NB2_Hybrid": 0.45945945945945943,
+    "mllm_GPT2_Hybrid": 0.5179856115107914,
+    "sim_tel_nb2": 0.43918918918918914,
+    "sim_tel_gpt2": 0.5
+   }
+  },
+  "modern_gercek": 0.7644987791615359,
+  "guncel_yakalama": 0.7042855682693813,
+  "telefon_kaydi_yakalama": {
+   "gercek_24": 0.7083333333333333,
+   "sim_nb2": 0.45608108108108103,
+   "sim_gpt2": 0.5179856115107914
+  },
+  "gorulmemis_yakalama": 0.9694991963981145,
+  "openfake_yakalama": 0.9962264150943396,
+  "eski_gercek": {
+   "hdrplus": 1.0,
+   "vision": 0.902020202020202,
+   "eski_telefon": 0.7964079571222429
+  },
+  "auc": 0.9243876204402265,
+  "bantlar": {
+   "alt": 0.095,
+   "ust": 0.4825,
+   "bant_yok": false
+  },
+  "ayri": {
+   "openfake_val_real": {
+    "n": 801,
+    "gercek_dogru": 0.5305867665418227
+   },
+   "dalle3": {
+    "n": 25,
+    "yakalama": 1.0
+   },
+   "vision_cal_wa": {
+    "n": 195,
+    "gercek_dogru": 0.8974358974358975
+   },
+   "vision_cal_fb": {
+    "n": 195,
+    "gercek_dogru": 0.9128205128205128
+   },
+   "mllm_Qwen_kal_gorulmus": {
+    "n": 297,
+    "yakalama": 0.8282828282828283
+   },
+   "sim_tel_gercek": {
+    "n": 60,
+    "gercek_dogru": 0.8
+   },
+   "ek_bitmind_nano_banana": {
+    "n": 286,
+    "yakalama": 0.993006993006993
+   }
+  },
+  "cihaz_gercek": {
+   "Samsung Galaxy A17": 0.8333333333333334,
+   "Xiaomi 2210129SG": 0.8571428571428571,
+   "OnePlus 10 Pro 5G": 0.7777777777777778,
+   "motorola moto g84 5G": 1.0,
+   "Xiaomi 15T": 0.8571428571428571,
+   "realme C30s": 0.8333333333333334,
+   "vivo V30": 0.6666666666666666,
+   "Google Pixel 8": 0.875,
+   "Xiaomi Redmi Note 14 Pro+ 5G": 1.0,
+   "Xiaomi POCO C85": 0.875,
+   "vivo X300 Pro": 0.0,
+   "motorola moto g82 5G": 0.8888888888888888,
+   "Apple iPhone 14": 1.0,
+   "vivo X100": 1.0,
+   "vivo V2310": 1.0,
+   "Google Pixel 7 Pro": 1.0,
+   "Google Pixel 6 Pro": 0.5,
+   "Xiaomi 22041216G": 0.6666666666666666,
+   "Google Pixel 9 Pro": 0.8333333333333334,
+   "Xiaomi 15T Pro": 0.6,
+   "OPPO A80 5G": 0.8333333333333334,
+   "Apple iPhone 15": 0.6666666666666666,
+   "Google Pixel 10 Pro XL": 0.6666666666666666,
+   "Google Pixel 9a": 1.0,
+   "Samsung Galaxy S24 FE": 0.8,
+   "Xiaomi 2201116PG": 1.0,
+   "OnePlus 11R 5G": 0.8333333333333334,
+   "realme 9i": 1.0,
+   "Xiaomi POCO X7 Pro": 0.8333333333333334,
+   "Google Pixel 10 Pro": 0.6,
+   "Xiaomi Redmi Note 12S": 0.11363636363636363,
+   "Xiaomi Redmi Note 13 Pro": 0.0,
+   "Xiaomi Redmi Note 13 Pro 5G": 0.8172043010752689,
+   "hdrplus | Google Nexus 5": 1.0,
+   "hdrplus | Google Nexus 5X": 1.0,
+   "vision | VISION Huawei P9": 0.7666666666666667,
+   "vision | VISION Apple iPhone5c": 0.8888888888888888,
+   "vision | VISION Lenovo P70A": 0.8,
+   "vision | VISION Samsung GalaxyS3": 0.8666666666666667,
+   "vision | VISION Apple iPad2": 0.9333333333333333,
+   "vision | VISION Apple iPhone6Plus": 1.0,
+   "vision | VISION Apple iPadMini": 0.9666666666666667,
+   "vision | VISION Huawei P8": 0.8666666666666667,
+   "vision | VISION Huawei Honor5c": 0.9,
+   "vision | VISION Huawei Ascend": 0.9666666666666667,
+   "vision | VISION Samsung GalaxyTabA": 0.9666666666666667,
+   "eski_telefon | HUAWEI MYA-U29": 1.0,
+   "eski_telefon | HONOR CLK-LX3": 1.0,
+   "eski_telefon | OPPO A54": 1.0,
+   "eski_telefon | motorola moto e(7)": 0.9090909090909091,
+   "eski_telefon | motorola moto g pro": 1.0,
+   "eski_telefon | Samsung SM-A202F": 0.5,
+   "eski_telefon | motorola moto g(6) play": 1.0,
+   "eski_telefon | OnePlus Nord CE 2": 0.8333333333333334,
+   "eski_telefon | Samsung SM-A530F": 1.0,
+   "eski_telefon | Xiaomi M2007J17C": 0.6666666666666666,
+   "eski_telefon | HONOR MTN-NX3": 0.875,
+   "eski_telefon | realme C21-Y": 1.0,
+   "eski_telefon | Apple iPhone 11 Pro Max": 0.5,
+   "eski_telefon | HONOR CRT-LX3": 1.0,
+   "eski_telefon | vivo V2050": 0.5714285714285714,
+   "eski_telefon | motorola moto g(8) play": 0.2857142857142857,
+   "eski_telefon | OPPO A55": 0.8333333333333334,
+   "eski_telefon | Xiaomi Redmi A5": 0.6666666666666666,
+   "eski_telefon | motorola moto g04s": 0.75,
+   "eski_telefon | OPPO A53s 5G": 0.6,
+   "eski_telefon | Xiaomi Redmi Note 8": 0.7333333333333333
+  },
+  "uretici_yakalama": {
+   "GC | telefon_gemini_chatgpt": 0.7083333333333333,
+   "GC | hf_gpt-image-1.5": 0.9953703703703703,
+   "GC | hf_gpt-image-2": 0.9545454545454546,
+   "GC | hf_nano-banana-pro": 1.0,
+   "GC | mllm_NB2_Hybrid": 0.4695945945945946,
+   "GC | mllm_GPT2_Hybrid": 0.5323741007194245,
+   "GC | sim_tel_nb2": 0.45608108108108103,
+   "GC | sim_tel_gpt2": 0.5179856115107914,
+   "U | hf_z-image-turbo": 0.9748953974895398,
+   "U | hf_illustrious": 1.0,
+   "U | hf_flux.2-klein-9b": 0.7965116279069767,
+   "U | hf_ernie-image": 1.0,
+   "U | hf_veo-3": 1.0,
+   "U | hf_recraft-v3": 0.8125,
+   "U | hf_recraft-v2": 1.0,
+   "U | hf_midjourney-7": 0.967479674796748,
+   "U | hf_seedream-v5.0": 1.0,
+   "U | hf_wan-video-2.5": 1.0,
+   "U | hf_ernie-image-turbo": 0.967741935483871,
+   "U | hf_sora-2": 1.0,
+   "U | hf_aurora-20-1-25": 1.0,
+   "U | hf_lumina-17-2-25": 1.0,
+   "U | hf_ideogram-2.0": 1.0,
+   "U | hf_frames-23-1-25": 1.0,
+   "U | hf_halfmoon-4-4-25": 1.0,
+   "U | mllm_FLUX.2": 0.9318568994889267,
+   "OF | openfake": 0.9962264150943396
+  },
+  "birim_sayisi": {
+   "M": 33,
+   "O": {
+    "hdrplus": 2,
+    "vision": 11,
+    "eski_telefon": 21
+   },
+   "GC": 8,
+   "U": 18
+  },
+  "odunlesim_egrisi_RM_CGC": {
+   "0.0005": [
+    0.026,
+    1.0
+   ],
+   "0.0175": [
+    0.327,
+    0.962
+   ],
+   "0.0375": [
+    0.461,
+    0.888
+   ],
+   "0.0575": [
+    0.544,
+    0.854
+   ],
+   "0.0775": [
+    0.587,
+    0.829
+   ],
+   "0.0975": [
+    0.627,
+    0.791
+   ],
+   "0.1175": [
+    0.677,
+    0.758
+   ],
+   "0.1375": [
+    0.712,
+    0.742
+   ],
+   "0.1575": [
+    0.741,
+    0.718
+   ],
+   "0.1775": [
+    0.778,
+    0.698
+   ],
+   "0.1975": [
+    0.806,
+    0.684
+   ],
+   "0.2175": [
+    0.832,
+    0.665
+   ],
+   "0.2375": [
+    0.844,
+    0.657
+   ],
+   "0.2575": [
+    0.87,
+    0.64
+   ],
+   "0.2775": [
+    0.887,
+    0.611
+   ],
+   "0.2975": [
+    0.889,
+    0.59
+   ],
+   "0.3175": [
+    0.896,
+    0.574
+   ],
+   "0.3375": [
+    0.916,
+    0.555
+   ],
+   "0.3575": [
+    0.922,
+    0.536
+   ],
+   "0.3775": [
+    0.923,
+    0.522
+   ],
+   "0.3975": [
+    0.932,
+    0.513
+   ],
+   "0.4175": [
+    0.938,
+    0.502
+   ],
+   "0.4375": [
+    0.938,
+    0.496
+   ],
+   "0.4575": [
+    0.939,
+    0.476
+   ],
+   "0.4775": [
+    0.945,
+    0.468
+   ],
+   "0.4975": [
+    0.953,
+    0.45
+   ],
+   "0.5175": [
+    0.955,
+    0.444
+   ],
+   "0.5375": [
+    0.955,
+    0.436
+   ],
+   "0.5575": [
+    0.958,
+    0.427
+   ],
+   "0.5775": [
+    0.959,
+    0.409
+   ],
+   "0.5975": [
+    0.959,
+    0.406
+   ],
+   "0.6175": [
+    0.965,
+    0.389
+   ],
+   "0.6375": [
+    0.965,
+    0.38
+   ],
+   "0.6575": [
+    0.971,
+    0.375
+   ],
+   "0.6775": [
+    0.976,
+    0.366
+   ],
+   "0.6975": [
+    0.976,
+    0.345
+   ],
+   "0.7175": [
+    0.976,
+    0.337
+   ],
+   "0.7375": [
+    0.976,
+    0.331
+   ],
+   "0.7575": [
+    0.976,
+    0.318
+   ],
+   "0.7775": [
+    0.976,
+    0.309
+   ],
+   "0.7975": [
+    0.976,
+    0.297
+   ],
+   "0.8175": [
+    0.981,
+    0.293
+   ],
+   "0.8375": [
+    0.987,
+    0.282
+   ],
+   "0.8575": [
+    0.992,
+    0.266
+   ],
+   "0.8775": [
+    0.997,
+    0.253
+   ],
+   "0.8975": [
+    0.997,
+    0.246
+   ],
+   "0.9175": [
+    0.997,
+    0.235
+   ],
+   "0.9375": [
+    1.0,
+    0.227
+   ],
+   "0.9575": [
+    1.0,
+    0.165
+   ],
+   "0.9775": [
+    1.0,
+    0.14
+   ],
+   "0.9975": [
+    1.0,
+    0.056
+   ]
+  },
+  "kendi_esiginde": {
+   "esik": 0.202,
+   "gunumuz_gercek_dosya": 0.7863436123348018
+  }
+ },
+ "k2gemini_not": "protokol_v5_ek1 §2: kilitli 2'nin 52 Gemini görseli kalibrasyona eklendi; ölçüt bütün kalibrasyonda yeniden hesaplandı. Epoch seçimi eğitim sırasındaki kalibrasyonla yapıldı."
+}

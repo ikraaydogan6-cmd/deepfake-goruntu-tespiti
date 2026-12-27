@@ -1,0 +1,773 @@
+{
+  "frozen_at": "2026-11-30T13:36:34+03:00",
+  "user_approval": "Yeni modeli onaylıyorum, set tamam. (2026-11-30)",
+  "primary": "patchscale_9",
+  "secondary_predeclared": [
+    "cifake",
+    "clip_b16"
+  ],
+  "threshold": 0.5,
+  "n_boot": 10000,
+  "seed": 42,
+  "eval_crop": 299,
+  "patches": "3x3 = 9, olasılık ortalaması",
+  "weights": {
+    "patchscale_9": {
+      "file": "results/models/v2_resnet18.a1_in1k_patchscale_best.pt",
+      "sha256": "6060626efea31876b83ea8e92bbe7638432830d5a10084fa83ee0aab451ecd2e"
+    },
+    "cifake": {
+      "file": "results/models/resnet18.a1_in1k_color_best.pt",
+      "sha256": "d1f1d11f04423c551ed8b9cc9fe9e1337932cdb791742d6f6de0eb6e27416d1c"
+    },
+    "clip_b16": {
+      "file": "results/models/v2_clip_b16.npz",
+      "sha256": "b01cab8d4edf0b6acaa3e54276a2227ef1ea6ace327f7aca3eb7625fcb515d71"
+    }
+  },
+  "clip_backbone": {
+    "name": "vit_base_patch16_clip_224.openai",
+    "file": "pytorch_model.bin",
+    "sha256": "53b401837e5baa82115d3b6db60c6fff43cfd1a6412e48ed0193d54a69d2f993"
+  },
+  "code": {
+    "src/locked_eval.py": "cca19cfa6f009747535e78c1298321f8d9027b251462e7fcd1c5c87fd36be36d",
+    "src/patches.py": "cffe4d2f8419f2daf97036159159d35968fa397efc9775ad2a3812ec4ad275c2",
+    "src/data_v2.py": "cbca2e22c0a4ae675140b94fcbc013546fe2477bd32e3ad5c866989d92351f2c",
+    "src/evaluate_v2.py": "4ff231502664a6ed6790326088146d565923eacebceb06f3c07e7ab0128aa6b3",
+    "src/clip_probe.py": "24b638b86197c1f6abd4a89bebd3a70aca0a0202b512caab6f0a00ee07570760",
+    "src/prepare_v2.py": "e26f67016a0a380db7af132c533f11ef5acac34faaa2830457f2497c02101c13",
+    "src/models.py": "c0d469b7a15be0e56c80ed084cab3e6b9b11e399a085b31814ed67104da47381",
+    "src/train.py": "ac8d49eab04a5f75f7152566c886e96ded94fac0d2a599d930685b7c63c20646",
+    "src/config.py": "d82c5aa4ecba22eac88cd7b3a15e898700be0eabd7d1f116b7fa69422eae2e04"
+  },
+  "pairs_csv": {
+    "file": "results/v2/kilitli_eslesme.csv",
+    "sha256": "bab91f01f90faf2862e4178d2b42a228effde7cebfdc8695264eeb2f9567c8c0"
+  },
+  "versions": {
+    "python": "3.12.10",
+    "torch": "2.14.1+cu130",
+    "torchvision": "0.29.1+cu130",
+    "timm": "1.0.31",
+    "numpy": "2.5.4",
+    "pillow": "13.0.0",
+    "sklearn": "1.9.1"
+  },
+  "files": [
+    {
+      "pair": 0,
+      "file": "data/raw/kilitli/gercek/IMG_0620.jpg",
+      "label": 0,
+      "sha256": "6da1d66a76db12e645de81c3a7f602bfa7b4041203047307b93253bed170bc0c",
+      "group": "Apple iPhone 15"
+    },
+    {
+      "pair": 1,
+      "file": "data/raw/kilitli/gercek/IMG_0784.jpg",
+      "label": 0,
+      "sha256": "95b12f74c4aba6bd392a0a5360ad31911264ee1550e1835d901452ad528e392f",
+      "group": "Apple iPhone 15"
+    },
+    {
+      "pair": 2,
+      "file": "data/raw/kilitli/gercek/IMG_0786.jpg",
+      "label": 0,
+      "sha256": "d5c61102013da610406973fad30d6009ffe552decd394c4fcf550e3f50ae9e59",
+      "group": "Apple iPhone 15"
+    },
+    {
+      "pair": 3,
+      "file": "data/raw/kilitli/gercek/IMG_0810.jpg",
+      "label": 0,
+      "sha256": "49bcb3f63309dd1903a71b140a49ad643b597773357eb222dff7e1e4b97c2925",
+      "group": "Apple iPhone 15"
+    },
+    {
+      "pair": 4,
+      "file": "data/raw/kilitli/gercek/IMG_0928.jpg",
+      "label": 0,
+      "sha256": "ee23f6448a9032b00cd441e37106b349ff749704d39fb2ab3d2baf6ece410072",
+      "group": "Apple iPhone 15"
+    },
+    {
+      "pair": 5,
+      "file": "data/raw/kilitli/gercek/IMG_1017.jpg",
+      "label": 0,
+      "sha256": "e409bb1bd0e4605be104d5ae70f485c9cd2f52ca1e3cd51f582f05df516c373d",
+      "group": "Apple iPhone 15"
+    },
+    {
+      "pair": 6,
+      "file": "data/raw/kilitli/gercek/IMG_1265.jpg",
+      "label": 0,
+      "sha256": "7841a22859777f1ef4d9f98ae0cc3a55a607b1d16e0d444afd72f4ca21207c52",
+      "group": "Apple iPhone 15"
+    },
+    {
+      "pair": 7,
+      "file": "data/raw/kilitli/gercek/IMG_1814.jpg",
+      "label": 0,
+      "sha256": "ea1c4e3c0887c8cfde2926b03529989c89fbd26f796d58507cfd605d939b1ddd",
+      "group": "Apple iPhone 15"
+    },
+    {
+      "pair": 8,
+      "file": "data/raw/kilitli/gercek/IMG_1818.jpg",
+      "label": 0,
+      "sha256": "fd23f8f4a17a91217675de46101d92e6528b619f6c07aa3478f8291c8532dded",
+      "group": "Apple iPhone 15"
+    },
+    {
+      "pair": 9,
+      "file": "data/raw/kilitli/gercek/IMG_1823.jpg",
+      "label": 0,
+      "sha256": "2c33dbb00c20b8f4870f1ea92200958b5eb6dbe0d1b226ab7be0aefa934a0ba4",
+      "group": "Apple iPhone 15"
+    },
+    {
+      "pair": 10,
+      "file": "data/raw/kilitli/gercek/IMG_2136.jpg",
+      "label": 0,
+      "sha256": "d052a7e6553d72e76cc57021c07285c307082d9d849b6b9ff0197ae9f225c800",
+      "group": "Apple iPhone 15"
+    },
+    {
+      "pair": 11,
+      "file": "data/raw/kilitli/gercek/IMG_2181.jpg",
+      "label": 0,
+      "sha256": "5225580d4d59346fad70275f43fcba21c777ff41fde17086707701a6d67830e3",
+      "group": "Apple iPhone 15"
+    },
+    {
+      "pair": 12,
+      "file": "data/raw/kilitli/gercek/IMG_2374.jpg",
+      "label": 0,
+      "sha256": "173b2e9ed42f056129ef2b2ec1082144b32029cf29b88b301d61849861ff770b",
+      "group": "Apple iPhone 15"
+    },
+    {
+      "pair": 13,
+      "file": "data/raw/kilitli/gercek/IMG_2437.jpg",
+      "label": 0,
+      "sha256": "e4615647e1d59842f05a02bf5bd4e93d32bac3be2e93ea8b798e2b1e38656b9b",
+      "group": "Apple iPhone 15"
+    },
+    {
+      "pair": 14,
+      "file": "data/raw/kilitli/gercek/IMG_20240713_175730.jpg",
+      "label": 0,
+      "sha256": "490c91433ac20df145c7db8ae3247a45993d77042e5781bc060b59d2231c686d",
+      "group": "Xiaomi 23117RA68G"
+    },
+    {
+      "pair": 15,
+      "file": "data/raw/kilitli/gercek/IMG_20241012_121516.jpg",
+      "label": 0,
+      "sha256": "513b18f1ff6b2400b39044984523cbefaeaf7a42df807e701d60a43111d7076b",
+      "group": "Xiaomi 23117RA68G"
+    },
+    {
+      "pair": 16,
+      "file": "data/raw/kilitli/gercek/IMG_20241012_124349.jpg",
+      "label": 0,
+      "sha256": "f5b3aabf2f879eeaf1e6aecaf6a730067d3ae8188cc73e7eefe1c1954d5e3489",
+      "group": "Xiaomi 23117RA68G"
+    },
+    {
+      "pair": 17,
+      "file": "data/raw/kilitli/gercek/IMG_20241012_131919.jpg",
+      "label": 0,
+      "sha256": "c6afe19892f871395739eb199f03e08fcf2cc3ee6b0d7c4388c1728e84616941",
+      "group": "Xiaomi 23117RA68G"
+    },
+    {
+      "pair": 18,
+      "file": "data/raw/kilitli/gercek/IMG_20250518_180459.jpg",
+      "label": 0,
+      "sha256": "4fa709fe01e4eeb7b5c19dad235878f804872eb6ffb13fb78f299458bb0e1af5",
+      "group": "Xiaomi 23117RA68G"
+    },
+    {
+      "pair": 19,
+      "file": "data/raw/kilitli/gercek/IMG_20250525_164037.jpg",
+      "label": 0,
+      "sha256": "dfd65e5678e48007ab36b664988e08df245f1ec5a248d5e6476efb1249d8933a",
+      "group": "Xiaomi 23117RA68G"
+    },
+    {
+      "pair": 20,
+      "file": "data/raw/kilitli/gercek/IMG_20250527_195216.jpg",
+      "label": 0,
+      "sha256": "79ab4f8ad4af62caa6542791776bf59c289c1d0750174643b7f2555037092ba1",
+      "group": "Xiaomi 23117RA68G"
+    },
+    {
+      "pair": 21,
+      "file": "data/raw/kilitli/gercek/IMG_20250531_194204.jpg",
+      "label": 0,
+      "sha256": "001b990fa9a76258c40841bdbbb6f409b3bfafee9c65af0799662d27f00ba7e4",
+      "group": "Xiaomi 23117RA68G"
+    },
+    {
+      "pair": 22,
+      "file": "data/raw/kilitli/gercek/IMG_20250811_105158.jpg",
+      "label": 0,
+      "sha256": "1c1151971ff6e0e9e6be4e60d5e27b64e65642fe123410fe87d605a029bcc1b9",
+      "group": "Xiaomi Redmi Note 13 Pro"
+    },
+    {
+      "pair": 23,
+      "file": "data/raw/kilitli/gercek/IMG_20250811_123338.jpg",
+      "label": 0,
+      "sha256": "a4b8a926f02a11ef37581bb96b0d5c4c49340a116ed6ba4297ae5a860857e9b3",
+      "group": "Xiaomi Redmi Note 13 Pro"
+    },
+    {
+      "pair": 24,
+      "file": "data/raw/kilitli/gercek/IMG_20250811_124056.jpg",
+      "label": 0,
+      "sha256": "abc46fc5d6ca26054d3348bcf5879a2a735c3501752f506d724e935e73f01ea4",
+      "group": "Xiaomi Redmi Note 13 Pro"
+    },
+    {
+      "pair": 25,
+      "file": "data/raw/kilitli/gercek/IMG_20250811_133745.jpg",
+      "label": 0,
+      "sha256": "9b0fb004f17170901530f2bc293e313e574dd04418641d505b7b2bbcd2fc606e",
+      "group": "Xiaomi Redmi Note 13 Pro"
+    },
+    {
+      "pair": 26,
+      "file": "data/raw/kilitli/gercek/IMG_20250919_144737.jpg",
+      "label": 0,
+      "sha256": "4432e9de6e0010a7b984f9de1f7652a63c9f187b8e0c3d33597a201779697435",
+      "group": "Xiaomi Redmi Note 13 Pro"
+    },
+    {
+      "pair": 27,
+      "file": "data/raw/kilitli/gercek/IMG_20260514_123827.jpg",
+      "label": 0,
+      "sha256": "d4922aff7fc5ec63fdef5643064a6972601ae816933739c7b56eaff1b009ba36",
+      "group": "Xiaomi Redmi Note 13 Pro"
+    },
+    {
+      "pair": 28,
+      "file": "data/raw/kilitli/gercek/IMG_20260515_192400.jpg",
+      "label": 0,
+      "sha256": "54908fb3b58985376295d445abd20fe75859a0f9f48567b467a38563beaed533",
+      "group": "Xiaomi Redmi Note 13 Pro"
+    },
+    {
+      "pair": 29,
+      "file": "data/raw/kilitli/gercek/IMG_20260524_120034.jpg",
+      "label": 0,
+      "sha256": "8d9b4e96122a7cd94868109ba7f79768480d31ce2dee7cb4a9a99e5d7aa0d5bf",
+      "group": "Xiaomi Redmi Note 13 Pro"
+    },
+    {
+      "pair": 30,
+      "file": "data/raw/kilitli/gercek/IMG_20260524_132813.jpg",
+      "label": 0,
+      "sha256": "19c3fb2c594312cf0db953bb9f977240fb6c90b71945e062e5f14335c176bd42",
+      "group": "Xiaomi Redmi Note 13 Pro"
+    },
+    {
+      "pair": 31,
+      "file": "data/raw/kilitli/gercek/IMG_20260524_133226.jpg",
+      "label": 0,
+      "sha256": "4caae16942dbf6d3c945b18153c461744147f042db2643c1d0e152656c1e5810",
+      "group": "Xiaomi Redmi Note 13 Pro"
+    },
+    {
+      "pair": 32,
+      "file": "data/raw/kilitli/gercek/IMG_20260524_141912.jpg",
+      "label": 0,
+      "sha256": "33894d33e0c2d7f2b8e03416c8e388ca50f6d9abeaff74873291e10130fe0863",
+      "group": "Xiaomi Redmi Note 13 Pro"
+    },
+    {
+      "pair": 33,
+      "file": "data/raw/kilitli/gercek/IMG_20260525_172212.jpg",
+      "label": 0,
+      "sha256": "46bfd21df82522b8a8806ab06e3a49bf2c08b3bbb72b1b5cc579575e4f9bb0d3",
+      "group": "Xiaomi Redmi Note 13 Pro"
+    },
+    {
+      "pair": 34,
+      "file": "data/raw/kilitli/gercek/IMG_20260525_194443.jpg",
+      "label": 0,
+      "sha256": "e16d1bb8ceda84e383174c33bb9aa90b9f4d89bfb3472a8c61433d74beb5257a",
+      "group": "Xiaomi Redmi Note 13 Pro"
+    },
+    {
+      "pair": 35,
+      "file": "data/raw/kilitli/gercek/IMG_20260526_112026.jpg",
+      "label": 0,
+      "sha256": "7f7b93abfd46afd097a7d82aa1dfd1bfe8ab6961ed23c79aec73bbe33710235e",
+      "group": "Xiaomi Redmi Note 13 Pro"
+    },
+    {
+      "pair": 36,
+      "file": "data/raw/kilitli/gercek/IMG_20260526_140845.jpg",
+      "label": 0,
+      "sha256": "90f0adaa263f0452d908e293a490aeb320f1cf44a82ece7774eabec66abae2a6",
+      "group": "Xiaomi Redmi Note 13 Pro"
+    },
+    {
+      "pair": 37,
+      "file": "data/raw/kilitli/gercek/IMG_20260526_144037.jpg",
+      "label": 0,
+      "sha256": "81bc3259645a88d23def7d419f6cd6ea5144b5b9502904375413372b4c294d54",
+      "group": "Xiaomi Redmi Note 13 Pro"
+    },
+    {
+      "pair": 38,
+      "file": "data/raw/kilitli/gercek/IMG_20260527_111757.jpg",
+      "label": 0,
+      "sha256": "570a468c1414fb0915d5290ba9ff9caa3d00d86e711b822fe64e8b56045cde76",
+      "group": "Xiaomi Redmi Note 13 Pro"
+    },
+    {
+      "pair": 39,
+      "file": "data/raw/kilitli/gercek/IMG_20260527_195323.jpg",
+      "label": 0,
+      "sha256": "06ccea2735c947a258d3a533b1fb1a0d7bba1236f4c093d2ebe7c8f6123d5721",
+      "group": "Xiaomi Redmi Note 13 Pro"
+    },
+    {
+      "pair": 40,
+      "file": "data/raw/kilitli/gercek/IMG_20260529_124928.jpg",
+      "label": 0,
+      "sha256": "0d95535ea4bf86c6c5b46b6d0094a9a15930ce478091ae100913af2af17dcb6f",
+      "group": "Xiaomi Redmi Note 13 Pro"
+    },
+    {
+      "pair": 41,
+      "file": "data/raw/kilitli/gercek/IMG_20260530_101111.jpg",
+      "label": 0,
+      "sha256": "2b1fa5c4045b2f4b2e0ce50188f2cff79c98591d8ded9f0a19c9f3990b26ec01",
+      "group": "Xiaomi Redmi Note 13 Pro"
+    },
+    {
+      "pair": 42,
+      "file": "data/raw/kilitli/gercek/IMG_20260530_105610.jpg",
+      "label": 0,
+      "sha256": "e132a8c12874197806ecd9dd6e28ba0946ff17509c1c8997d837c3abc09b65fe",
+      "group": "Xiaomi Redmi Note 13 Pro"
+    },
+    {
+      "pair": 43,
+      "file": "data/raw/kilitli/gercek/IMG_20260530_144246.jpg",
+      "label": 0,
+      "sha256": "b0057dd01466f464cdc4401e84b67cbb28738afeda695234e23787c441dc722c",
+      "group": "Xiaomi Redmi Note 13 Pro"
+    },
+    {
+      "pair": 44,
+      "file": "data/raw/kilitli/gercek/IMG_20260711_164228.jpg",
+      "label": 0,
+      "sha256": "2b9d6e74e749ae99f676af4ebcacc895512d51dfd032a87076761ca941b3b7ab",
+      "group": "Xiaomi Redmi Note 13 Pro"
+    },
+    {
+      "pair": 45,
+      "file": "data/raw/kilitli/gercek/IMG_20260826_190056.jpg",
+      "label": 0,
+      "sha256": "0a0ea5553dcbad17a6742dba16db9a450633c41267ba9f859f4b7271bacf6d50",
+      "group": "Xiaomi Redmi Note 13 Pro"
+    },
+    {
+      "pair": 46,
+      "file": "data/raw/kilitli/gercek/IMG_20260827_203319.jpg",
+      "label": 0,
+      "sha256": "74edca11b1ac0d76279123e007cd44e3069c17173ea181b93af9bcd5badd1f2d",
+      "group": "Xiaomi Redmi Note 13 Pro"
+    },
+    {
+      "pair": 47,
+      "file": "data/raw/kilitli/gercek/IMG_20260829_182353.jpg",
+      "label": 0,
+      "sha256": "0dd4652c3a510ca00573e07e9f1add041085e54ca38df476d79d2ea502fb9aba",
+      "group": "Xiaomi Redmi Note 13 Pro"
+    },
+    {
+      "pair": 48,
+      "file": "data/raw/kilitli/gercek/IMG_20260829_191712.jpg",
+      "label": 0,
+      "sha256": "6d980db3dfd8ca48615ce2f58919b4fc30ab1151bb2ba02b3189bd21b6bdb964",
+      "group": "Xiaomi Redmi Note 13 Pro"
+    },
+    {
+      "pair": 49,
+      "file": "data/raw/kilitli/gercek/IMG_20260829_195035.jpg",
+      "label": 0,
+      "sha256": "7392661b94632a0ebf474337561a3131e068ba7cfadc0381a85c01da54759238",
+      "group": "Xiaomi Redmi Note 13 Pro"
+    },
+    {
+      "pair": 50,
+      "file": "data/raw/kilitli/gercek/IMG_20260913_182414.jpg",
+      "label": 0,
+      "sha256": "997c90422a1e5a7bcb7c0b3ddad420ce85a8832a5995c3d7402bd2f5e2cf7ada",
+      "group": "Xiaomi Redmi Note 13 Pro"
+    },
+    {
+      "pair": 0,
+      "file": "data/raw/kilitli/yapay/Gemini_Generated_Image_9a64519a64519a64.jpg",
+      "label": 1,
+      "sha256": "9eb17958e2f2813a220efa9ed65e86d60d1271365da41fc7ddc659825a01eaef",
+      "group": "inputTo yok"
+    },
+    {
+      "pair": 1,
+      "file": "data/raw/kilitli/yapay/Gemini_Generated_Image_8oss8i8oss8i8oss.jpg",
+      "label": 1,
+      "sha256": "773e7e1d6820075d2c0ae3fc6acb0d166611b238dd9b5dc163c33591dfc5eecc",
+      "group": "inputTo yok"
+    },
+    {
+      "pair": 2,
+      "file": "data/raw/kilitli/yapay/Gemini_Generated_Image_puktc3puktc3pukt.jpg",
+      "label": 1,
+      "sha256": "c9edf99a350ef0f1d029ceda7cbe99ee27c00bef32ffe00e50a615accd16cad5",
+      "group": "inputTo yok"
+    },
+    {
+      "pair": 3,
+      "file": "data/raw/kilitli/yapay/Gemini_Generated_Image_ojrhb3ojrhb3ojrh.jpg",
+      "label": 1,
+      "sha256": "6cfb4c36f7b9d69013cfe3d4934105397fea1a758ad4fc1d53de40a79876fd79",
+      "group": "inputTo yok"
+    },
+    {
+      "pair": 4,
+      "file": "data/raw/kilitli/yapay/Gemini_Generated_Image_b7nm9ub7nm9ub7nm.jpg",
+      "label": 1,
+      "sha256": "1f67b69512472022216f747df8a64850b8301d60fa62c5a9d31d54ec88eeda59",
+      "group": "inputTo yok"
+    },
+    {
+      "pair": 5,
+      "file": "data/raw/kilitli/yapay/Gemini_Generated_Image_l77wdpl77wdpl77w.jpg",
+      "label": 1,
+      "sha256": "106926ad77fb0e796e1cda469b231c3b03edc5e82e0f61369e96d458c8920bb0",
+      "group": "inputTo yok"
+    },
+    {
+      "pair": 6,
+      "file": "data/raw/kilitli/yapay/Gemini_Generated_Image_eoirmbeoirmbeoir.jpg",
+      "label": 1,
+      "sha256": "c8bcd6f0cfce612b6fdb59f76ef0ca1ff006e1c3e85d43cb06e7b46aa94c39e4",
+      "group": "inputTo yok"
+    },
+    {
+      "pair": 7,
+      "file": "data/raw/kilitli/yapay/Gemini_Generated_Image_j7od86j7od86j7od.jpg",
+      "label": 1,
+      "sha256": "16c07a2e2d753beb6f56d57da7287dde9d7c3110cfbe509a0060d8c3bc3d80e8",
+      "group": "inputTo yok"
+    },
+    {
+      "pair": 8,
+      "file": "data/raw/kilitli/yapay/Gemini_Generated_Image_v81d20v81d20v81d.jpg",
+      "label": 1,
+      "sha256": "b9097db0445be1972c326c1ec206d14c78f2e9e0d1eafc9542b1afcdf17e32e2",
+      "group": "inputTo yok"
+    },
+    {
+      "pair": 9,
+      "file": "data/raw/kilitli/yapay/Gemini_Generated_Image_2z6d7b2z6d7b2z6d.jpg",
+      "label": 1,
+      "sha256": "48f9b8dcc9668554f57eab3bcb32b3e7681ae9e4b9803c49cf6a8cb2e1392d0d",
+      "group": "inputTo yok"
+    },
+    {
+      "pair": 10,
+      "file": "data/raw/kilitli/yapay/Gemini_Generated_Image_3q8dmq3q8dmq3q8d.jpg",
+      "label": 1,
+      "sha256": "eb6b07c72b4b0a8190584078b1ca5d7db22bcc7ccd6eb61db5e82ea3bcd6a17d",
+      "group": "inputTo var"
+    },
+    {
+      "pair": 11,
+      "file": "data/raw/kilitli/yapay/Gemini_Generated_Image_iv48feiv48feiv48.jpg",
+      "label": 1,
+      "sha256": "6503b0323a323ae6b1324efc5f7de43dff4db513419778c4831197fa76e9e4b4",
+      "group": "inputTo yok"
+    },
+    {
+      "pair": 12,
+      "file": "data/raw/kilitli/yapay/Gemini_Generated_Image_1zeaqv1zeaqv1zea.jpg",
+      "label": 1,
+      "sha256": "519b78d851a6f614321faa4a6a7c7cb122dc55be0a07c7a8a22ef9ebf17d4638",
+      "group": "inputTo yok"
+    },
+    {
+      "pair": 13,
+      "file": "data/raw/kilitli/yapay/Gemini_Generated_Image_uw1ar5uw1ar5uw1a.jpg",
+      "label": 1,
+      "sha256": "66a0ba8d9b80a4f172731da34f39ffd7f11b5940dacb3eb1df7b1ab7265a5c42",
+      "group": "inputTo yok"
+    },
+    {
+      "pair": 14,
+      "file": "data/raw/kilitli/yapay/Gemini_Generated_Image_f5pre7f5pre7f5pr.jpg",
+      "label": 1,
+      "sha256": "df1c636e71e06190336442604f9f8149ffc83a7840fbe59e810cfa7db6ce33db",
+      "group": "inputTo yok"
+    },
+    {
+      "pair": 15,
+      "file": "data/raw/kilitli/yapay/Gemini_Generated_Image_d8s3l0d8s3l0d8s3.jpg",
+      "label": 1,
+      "sha256": "25277e3b122b0fed0c7a636ad6f75f0321669ae950b68297ad91af72d6318a1f",
+      "group": "inputTo yok"
+    },
+    {
+      "pair": 16,
+      "file": "data/raw/kilitli/yapay/Gemini_Generated_Image_v29hnkv29hnkv29h.jpg",
+      "label": 1,
+      "sha256": "ec9b519ec5326f34e30d880d38e5ce68c7e43128c6def4276dad004147096166",
+      "group": "inputTo yok"
+    },
+    {
+      "pair": 17,
+      "file": "data/raw/kilitli/yapay/Gemini_Generated_Image_ipfy15ipfy15ipfy.jpg",
+      "label": 1,
+      "sha256": "25d248bef01629f842947da86d8ffb8eccb6d45c338720c757d1f98ae4a16c80",
+      "group": "inputTo yok"
+    },
+    {
+      "pair": 18,
+      "file": "data/raw/kilitli/yapay/Gemini_Generated_Image_aa0c69aa0c69aa0c.jpg",
+      "label": 1,
+      "sha256": "9635763da934e6a01f0e9097c920f97e956816ca6d594cf860d6f280608f744e",
+      "group": "inputTo yok"
+    },
+    {
+      "pair": 19,
+      "file": "data/raw/kilitli/yapay/Gemini_Generated_Image_rm8j1orm8j1orm8j.jpg",
+      "label": 1,
+      "sha256": "6044b46ebfe937a8784958a8cdc61e2357114e56074efb0c88c70135b2143f2c",
+      "group": "inputTo yok"
+    },
+    {
+      "pair": 20,
+      "file": "data/raw/kilitli/yapay/Gemini_Generated_Image_2yfduj2yfduj2yfd.jpg",
+      "label": 1,
+      "sha256": "0a3948c87f0c168cfc900c755a95b359920d920ce1c9ee5a4c43cdbf92e261b6",
+      "group": "inputTo yok"
+    },
+    {
+      "pair": 21,
+      "file": "data/raw/kilitli/yapay/Gemini_Generated_Image_hrd354hrd354hrd3.jpg",
+      "label": 1,
+      "sha256": "1d35b1dbd755e6f41c841b97ff7b11c09a18434bb4eb0f6e1023957662735ab6",
+      "group": "inputTo var"
+    },
+    {
+      "pair": 22,
+      "file": "data/raw/kilitli/yapay/Gemini_Generated_Image_577eco577eco577e.jpg",
+      "label": 1,
+      "sha256": "6c6fb02aecc1e18858378cb30152dfe20bda159f60faf1576db8fdcd18061e8c",
+      "group": "inputTo yok"
+    },
+    {
+      "pair": 23,
+      "file": "data/raw/kilitli/yapay/Gemini_Generated_Image_pv7vgrpv7vgrpv7v.jpg",
+      "label": 1,
+      "sha256": "ef784012fa639848a307e4011556f06dbeda5410a9f797fa5b235cc8cafe51c8",
+      "group": "inputTo var"
+    },
+    {
+      "pair": 24,
+      "file": "data/raw/kilitli/yapay/Gemini_Generated_Image_l33uqcl33uqcl33u.jpg",
+      "label": 1,
+      "sha256": "1dcbc3ba2bc13763e0c1f5031c7931ca9ca7b0107c826f576f0c5e9e3b460009",
+      "group": "inputTo var"
+    },
+    {
+      "pair": 25,
+      "file": "data/raw/kilitli/yapay/Gemini_Generated_Image_1x6p8t1x6p8t1x6p.jpg",
+      "label": 1,
+      "sha256": "34e595927f4bd2d901d7dce281707ccec53f37502b87ecfbc1ee889ae851bd1e",
+      "group": "inputTo var"
+    },
+    {
+      "pair": 26,
+      "file": "data/raw/kilitli/yapay/Gemini_Generated_Image_jxa0jojxa0jojxa0.jpg",
+      "label": 1,
+      "sha256": "f7b45276d06dd175f0488e220090faec040b42d7f1f2cf80d41626516d3981de",
+      "group": "inputTo yok"
+    },
+    {
+      "pair": 27,
+      "file": "data/raw/kilitli/yapay/Gemini_Generated_Image_8srwkf8srwkf8srw.jpg",
+      "label": 1,
+      "sha256": "c1d4d2387c11e3c9bb2fc682b5eb399770add8cf80b588efe09b784b364a858a",
+      "group": "inputTo var"
+    },
+    {
+      "pair": 28,
+      "file": "data/raw/kilitli/yapay/Gemini_Generated_Image_dvzirjdvzirjdvzi.jpg",
+      "label": 1,
+      "sha256": "26a14cf689a87382456c3eb00855450d49f2dd58438d317b0851592a896edd00",
+      "group": "inputTo yok"
+    },
+    {
+      "pair": 29,
+      "file": "data/raw/kilitli/yapay/Gemini_Generated_Image_sjr2kdsjr2kdsjr2.jpg",
+      "label": 1,
+      "sha256": "f7e482c5a817b7b1a9950e9750b6525eca1adb70ec8b7d3445e4346fb4d216e5",
+      "group": "inputTo var"
+    },
+    {
+      "pair": 30,
+      "file": "data/raw/kilitli/yapay/Gemini_Generated_Image_v37vf7v37vf7v37v.jpg",
+      "label": 1,
+      "sha256": "791196d38e2b68be3b9aca110f786ee936dbfaa467c54c177e7d896ec8a0d95e",
+      "group": "inputTo yok"
+    },
+    {
+      "pair": 31,
+      "file": "data/raw/kilitli/yapay/Gemini_Generated_Image_1l472u1l472u1l47.jpg",
+      "label": 1,
+      "sha256": "77065565fde43302ef50c2095287b5d8365f4e49da35287bebb01921b5564bc5",
+      "group": "inputTo var"
+    },
+    {
+      "pair": 32,
+      "file": "data/raw/kilitli/yapay/Gemini_Generated_Image_8h6jhk8h6jhk8h6j.jpg",
+      "label": 1,
+      "sha256": "050a6941b7f79a33b2a49e01142b2d6b196c48f465ebda620f05a329044a2a7f",
+      "group": "inputTo yok"
+    },
+    {
+      "pair": 33,
+      "file": "data/raw/kilitli/yapay/Gemini_Generated_Image_irxnl5irxnl5irxn.jpg",
+      "label": 1,
+      "sha256": "ff98e1fa93fe179d925c50d63a2003f04c2b38116747b3d518473c5405c4469f",
+      "group": "inputTo var"
+    },
+    {
+      "pair": 34,
+      "file": "data/raw/kilitli/yapay/Gemini_Generated_Image_ue09amue09amue09.jpg",
+      "label": 1,
+      "sha256": "2e3121f5f793e7919a2d841733751c6d7762cb87d4d7350294ea1be6ecf02251",
+      "group": "inputTo var"
+    },
+    {
+      "pair": 35,
+      "file": "data/raw/kilitli/yapay/Gemini_Generated_Image_cvtrg6cvtrg6cvtr.jpg",
+      "label": 1,
+      "sha256": "e0cb08b87337e90f8164aeaa51900f1ac01fa8573c5008f8edaf33e886286c5f",
+      "group": "inputTo var"
+    },
+    {
+      "pair": 36,
+      "file": "data/raw/kilitli/yapay/Gemini_Generated_Image_q1hu08q1hu08q1hu.jpg",
+      "label": 1,
+      "sha256": "8655b92b7291ce385e614a2dbabcc5658f4d02bc6ffa9fd562503c1612fe5611",
+      "group": "inputTo var"
+    },
+    {
+      "pair": 37,
+      "file": "data/raw/kilitli/yapay/Gemini_Generated_Image_f7ccnif7ccnif7cc.jpg",
+      "label": 1,
+      "sha256": "0e5287dd5ba79693f99892b3cf5fe89915c47cf0780c3790df4be5850233dc96",
+      "group": "inputTo var"
+    },
+    {
+      "pair": 38,
+      "file": "data/raw/kilitli/yapay/Gemini_Generated_Image_ih4udfih4udfih4u.jpg",
+      "label": 1,
+      "sha256": "3bfe374cc204d63c39761d81a04c859f8ae64d640ca6227b6bd0875e88a50341",
+      "group": "inputTo var"
+    },
+    {
+      "pair": 39,
+      "file": "data/raw/kilitli/yapay/Gemini_Generated_Image_igtt8figtt8figtt.jpg",
+      "label": 1,
+      "sha256": "54bdd7b239db893e4050dbef94605becb66f131a01f07aec75c9c551dfa732c1",
+      "group": "inputTo var"
+    },
+    {
+      "pair": 40,
+      "file": "data/raw/kilitli/yapay/Gemini_Generated_Image_e0mkwwe0mkwwe0mk.jpg",
+      "label": 1,
+      "sha256": "631957f7770af5fced072d8c7d4b8e4d7ec8457da7c5dab46891f6502ba8fee9",
+      "group": "inputTo var"
+    },
+    {
+      "pair": 41,
+      "file": "data/raw/kilitli/yapay/Gemini_Generated_Image_jbxoaijbxoaijbxo.jpg",
+      "label": 1,
+      "sha256": "4c7a3401ed791f5d61e792f808dd50a633d0b8c11346a362968e1005620e63d8",
+      "group": "inputTo var"
+    },
+    {
+      "pair": 42,
+      "file": "data/raw/kilitli/yapay/Gemini_Generated_Image_rgyb5srgyb5srgyb.jpg",
+      "label": 1,
+      "sha256": "8a2a8a52da2cc023b5ec3dcfa368fae36d5ff251ba5c0f1f49d51784e93a82c9",
+      "group": "inputTo var"
+    },
+    {
+      "pair": 43,
+      "file": "data/raw/kilitli/yapay/Gemini_Generated_Image_bj6js0bj6js0bj6j.jpg",
+      "label": 1,
+      "sha256": "00200f0e5116650a58f8fa2cefd94581634231f439a4b32c478d1be940337491",
+      "group": "inputTo yok"
+    },
+    {
+      "pair": 44,
+      "file": "data/raw/kilitli/yapay/Gemini_Generated_Image_jinaf8jinaf8jina.jpg",
+      "label": 1,
+      "sha256": "e3e4615d31deaa5f395ad38c23aedfd93a5f98da340530fa83b7fdbc67bc2989",
+      "group": "inputTo yok"
+    },
+    {
+      "pair": 45,
+      "file": "data/raw/kilitli/yapay/Gemini_Generated_Image_eiue8reiue8reiue.jpg",
+      "label": 1,
+      "sha256": "9ce3c71e920ae65fa7403bcba2284c2c9ed5d886759bba7a8df9a0aa3bfe6aec",
+      "group": "inputTo yok"
+    },
+    {
+      "pair": 46,
+      "file": "data/raw/kilitli/yapay/Gemini_Generated_Image_t8bccwt8bccwt8bc.jpg",
+      "label": 1,
+      "sha256": "a97880c557cea0bf0e43ba35e5b261276fee7cfe19dfb214da880a750a4800da",
+      "group": "inputTo var"
+    },
+    {
+      "pair": 47,
+      "file": "data/raw/kilitli/yapay/Gemini_Generated_Image_maq72dmaq72dmaq7.jpg",
+      "label": 1,
+      "sha256": "89f51a3cfb7c4e98b07cdc638ff84faad55eb6c619e38abe3699587dd579a80f",
+      "group": "inputTo yok"
+    },
+    {
+      "pair": 48,
+      "file": "data/raw/kilitli/yapay/Gemini_Generated_Image_a75q27a75q27a75q.jpg",
+      "label": 1,
+      "sha256": "d04afcb4aa5314b551cd7e49c8facd6c47106261ccc55fda09240ed94f4d2225",
+      "group": "inputTo var"
+    },
+    {
+      "pair": 49,
+      "file": "data/raw/kilitli/yapay/Gemini_Generated_Image_nrsidknrsidknrsi.jpg",
+      "label": 1,
+      "sha256": "f1b3408911a912af1d7a0f600809ecc9d4cccd4f07ae28ff4a76c1203e334bee",
+      "group": "inputTo var"
+    },
+    {
+      "pair": 50,
+      "file": "data/raw/kilitli/yapay/Gemini_Generated_Image_ltebs3ltebs3lteb.jpg",
+      "label": 1,
+      "sha256": "458dadd75b3af99a984438c0a1bb9f7f74c31dd6f551d095fcce87fc8fefe730",
+      "group": "inputTo var"
+    }
+  ]
+}

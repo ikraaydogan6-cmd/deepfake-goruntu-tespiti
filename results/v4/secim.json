@@ -1,0 +1,54 @@
+{
+ "ana": {
+  "v4_l14_l4": 0.9413884724603259,
+  "v4_l14_l4_tel2": 0.9241265485261976
+ },
+ "siralama": [
+  "v4_l14_l4",
+  "v4_l14_l4_tel2"
+ ],
+ "boyut_kontrol_gecti": {
+  "v4_l14_l4": true
+ },
+ "secilen": "v4_l14_l4",
+ "uyari": "",
+ "kural": {
+  "model": "v4_l14_l4",
+  "dosya": "results/models/v4_v4_l14_l4_best.pt",
+  "esik": 0.0813845444470644,
+  "bant_alt": 0.12595523178577425,
+  "bant_ust": 0.16398181796073913,
+  "bant_yok": false
+ },
+ "mevcut_model_ana": 0.902796866342203,
+ "mevcut_model_sabit_esik": {
+  "0.20197141662240028": {
+   "dengeli": 0.9083600034006867,
+   "gercek": {
+    "vision": 0.9343434343434344,
+    "wikimedia": 0.8695652173913043,
+    "galaxy_a17": 0.9074074074074074,
+    "hdrplus_cal": 1.0
+   },
+   "yapay": {
+    "openfake": 0.9937106918238994,
+    "guncel_aile": 0.7155088705448418,
+    "gorulmemis": 0.9574534136787692
+   }
+  },
+  "0.455": {
+   "dengeli": 0.8823557848463777,
+   "gercek": {
+    "vision": 0.9959595959595959,
+    "wikimedia": 0.9456521739130435,
+    "galaxy_a17": 1.0,
+    "hdrplus_cal": 1.0
+   },
+   "yapay": {
+    "openfake": 0.969811320754717,
+    "guncel_aile": 0.513540764440045,
+    "gorulmemis": 0.8545737964790246
+   }
+  }
+ }
+}

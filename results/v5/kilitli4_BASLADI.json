@@ -1,0 +1,13 @@
+{
+ "zaman": "2026-12-13T00:18:36",
+ "model_sha256": {
+  "v5": [
+   "cc5725dc1278778cbc3e10bf0b00f83b1d99687abdbbfcc28e5112a7ceec4c3b"
+  ],
+  "v4A": [
+   "6a63f988d928d09326fd063806b260c6b5a7a7f77672f309435336aead936047"
+  ]
+ },
+ "n": 193,
+ "not": "Kilitli test 4 başlatıldı (tek seferlik). Yeniden çalıştırma."
+}

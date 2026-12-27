@@ -1,0 +1,125 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/bFtmMJysJDy71TsqJpTr34OjcTA</id>
+  <title>arXiv Query: search_query=&amp;id_list=2106.08254,2510.09263&amp;start=0&amp;max_results=10</title>
+  <updated>2026-12-12T21:32:28Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=&amp;start=0&amp;max_results=10&amp;id_list=2106.08254,2510.09263" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>2</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2106.08254v2</id>
+    <title>BEiT: BERT Pre-Training of Image Transformers</title>
+    <updated>2022-09-03T14:11:33Z</updated>
+    <link href="https://arxiv.org/abs/2106.08254v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2106.08254v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We introduce a self-supervised vision representation model BEiT, which stands for Bidirectional Encoder representation from Image Transformers. Following BERT developed in the natural language processing area, we propose a masked image modeling task to pretrain vision Transformers. Specifically, each image has two views in our pre-training, i.e, image patches (such as 16x16 pixels), and visual tokens (i.e., discrete tokens). We first "tokenize" the original image into visual tokens. Then we randomly mask some image patches and fed them into the backbone Transformer. The pre-training objective is to recover the original visual tokens based on the corrupted image patches. After pre-training BEiT, we directly fine-tune the model parameters on downstream tasks by appending task layers upon the pretrained encoder. Experimental results on image classification and semantic segmentation show that our model achieves competitive results with previous pre-training methods. For example, base-size BEiT achieves 83.2% top-1 accuracy on ImageNet-1K, significantly outperforming from-scratch DeiT training (81.8%) with the same setup. Moreover, large-size BEiT obtains 86.3% only using ImageNet-1K, even outperforming ViT-L with supervised pre-training on ImageNet-22K (85.2%). The code and pretrained models are available at https://aka.ms/beit.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-06-15T16:02:37Z</published>
+    <arxiv:comment>A Path to the BERT Moment of CV</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Hangbo Bao</name>
+    </author>
+    <author>
+      <name>Li Dong</name>
+    </author>
+    <author>
+      <name>Songhao Piao</name>
+    </author>
+    <author>
+      <name>Furu Wei</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2510.09263v1</id>
+    <title>SynthID-Image: Image watermarking at internet scale</title>
+    <updated>2025-10-10T11:03:31Z</updated>
+    <link href="https://arxiv.org/abs/2510.09263v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2510.09263v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We introduce SynthID-Image, a deep learning-based system for invisibly watermarking AI-generated imagery. This paper documents the technical desiderata, threat models, and practical challenges of deploying such a system at internet scale, addressing key requirements of effectiveness, fidelity, robustness, and security. SynthID-Image has been used to watermark over ten billion images and video frames across Google's services and its corresponding verification service is available to trusted testers. For completeness, we present an experimental evaluation of an external model variant, SynthID-O, which is available through partnerships. We benchmark SynthID-O against other post-hoc watermarking methods from the literature, demonstrating state-of-the-art performance in both visual quality and robustness to common image perturbations. While this work centers on visual media, the conclusions on deployment, constraints, and threat modeling generalize to other modalities, including audio. This paper provides a comprehensive documentation for the large-scale deployment of deep learning-based media provenance systems.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-10-10T11:03:31Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Sven Gowal</name>
+    </author>
+    <author>
+      <name>Rudy Bunel</name>
+    </author>
+    <author>
+      <name>Florian Stimberg</name>
+    </author>
+    <author>
+      <name>David Stutz</name>
+    </author>
+    <author>
+      <name>Guillermo Ortiz-Jimenez</name>
+    </author>
+    <author>
+      <name>Christina Kouridi</name>
+    </author>
+    <author>
+      <name>Mel Vecerik</name>
+    </author>
+    <author>
+      <name>Jamie Hayes</name>
+    </author>
+    <author>
+      <name>Sylvestre-Alvise Rebuffi</name>
+    </author>
+    <author>
+      <name>Paul Bernard</name>
+    </author>
+    <author>
+      <name>Chris Gamble</name>
+    </author>
+    <author>
+      <name>Miklós Z. Horváth</name>
+    </author>
+    <author>
+      <name>Fabian Kaczmarczyck</name>
+    </author>
+    <author>
+      <name>Alex Kaskasoli</name>
+    </author>
+    <author>
+      <name>Aleksandar Petrov</name>
+    </author>
+    <author>
+      <name>Ilia Shumailov</name>
+    </author>
+    <author>
+      <name>Meghana Thotakuri</name>
+    </author>
+    <author>
+      <name>Olivia Wiles</name>
+    </author>
+    <author>
+      <name>Jessica Yung</name>
+    </author>
+    <author>
+      <name>Zahra Ahmed</name>
+    </author>
+    <author>
+      <name>Victor Martin</name>
+    </author>
+    <author>
+      <name>Simon Rosen</name>
+    </author>
+    <author>
+      <name>Christopher Savčak</name>
+    </author>
+    <author>
+      <name>Armin Senoner</name>
+    </author>
+    <author>
+      <name>Nidhi Vyas</name>
+    </author>
+    <author>
+      <name>Pushmeet Kohli</name>
+    </author>
+  </entry>
+</feed>

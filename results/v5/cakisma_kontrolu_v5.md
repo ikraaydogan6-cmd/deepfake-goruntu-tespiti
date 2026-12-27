@@ -1,0 +1,199 @@
+# v5 kopya/çakışma kontrolü
+
+Model çalıştırılmadı. Betik: `python -m src.v5_cakisma`.
+
+- Yeni dosya: 7278; karşılaştırılan kilitli dosya (kilitli 1, kilitli 2 yapay, kilitli 4): 214
+- SHA-256 eşleşmesi (data/raw tamamı ve yeni setlerin kendi içi): 22
+- Kilitli setlerle algısal çakışma (dHash/pHash ≤ 6): 21
+- Yeni setlerin kendi içinde algısal kopya çifti: 138 (VISION aynı sahnenin WA/FB sürüm çiftleri ayrıca: 0, beklenen)
+- Manifestten çıkarılan dosya: 137 (`cakisma_haric_v5.txt`)
+
+## SHA-256
+
+- data\raw\commfor_commercial\Firefly_Image2\HFCF_Commercial_0_06343.jpg | data\raw\commfor_commercial\Firefly_Image2\HFCF_Commercial_0_06428.jpg | data/raw
+- data\raw\commfor_commercial\Firefly_Image2\HFCF_Commercial_0_06343.jpg | data\raw\commfor_commercial\Firefly_Image2\HFCF_Commercial_0_07173.jpg | data/raw
+- data\raw\commfor_commercial\Firefly_Image2\HFCF_Commercial_0_06604.jpg | data\raw\commfor_commercial\Firefly_Image2\HFCF_Commercial_0_06121.jpg | data/raw
+- data\raw\commfor_commercial\Firefly_Image2\HFCF_Commercial_1_00282.jpg | data\raw\commfor_commercial\Firefly_Image2\HFCF_Commercial_0_07235.jpg | data/raw
+- data\raw\commfor_commercial\Firefly_Image2\HFCF_Commercial_1_00344.jpg | data\raw\commfor_commercial\Firefly_Image2\HFCF_Commercial_0_06475.jpg | data/raw
+- data\raw\commfor_commercial\Firefly_Image2\HFCF_Commercial_1_00344.jpg | data\raw\commfor_commercial\Firefly_Image2\HFCF_Commercial_0_07008.jpg | data/raw
+- data\raw\commfor_commercial\Firefly_Image3\HFCF_Commercial_0_03227.jpg | data\raw\commfor_commercial\Firefly_Image3\HFCF_Commercial_0_03100.jpg | data/raw
+- data\raw\commfor_commercial\FLUX-dev\HFCF_Commercial_0_02135.png | data\raw\commfor_commercial\FLUX-dev\HFCF_Commercial_0_02980.png | data/raw
+- data\raw\commfor_commercial\FLUX-dev\HFCF_Commercial_0_02441.png | data\raw\commfor_commercial\FLUX-dev\HFCF_Commercial_0_02426.png | data/raw
+- data\raw\commfor_commercial\FLUX-dev\HFCF_Commercial_0_02719.png | data\raw\commfor_commercial\FLUX-dev\HFCF_Commercial_0_02079.png | yeni içi
+- data\raw\commfor_commercial\FLUX-dev\HFCF_Commercial_0_02802.png | data\raw\commfor_commercial\FLUX-dev\HFCF_Commercial_0_02135.png | yeni içi
+- data\raw\commfor_commercial\FLUX-dev\HFCF_Commercial_0_02802.png | data\raw\commfor_commercial\FLUX-dev\HFCF_Commercial_0_02980.png | data/raw
+- data\raw\commfor_commercial\FLUX-schnell\HFCF_Commercial_0_00524.png | data\raw\commfor_commercial\FLUX-schnell\HFCF_Commercial_0_00581.png | data/raw
+- data\raw\commfor_commercial\FLUX-schnell\HFCF_Commercial_0_00599.png | data\raw\commfor_commercial\FLUX-schnell\HFCF_Commercial_0_00221.png | yeni içi
+- data\raw\commfor_commercial\FLUX-schnell\HFCF_Commercial_0_00654.png | data\raw\commfor_commercial\FLUX-schnell\HFCF_Commercial_0_00221.png | yeni içi
+- data\raw\commfor_commercial\FLUX-schnell\HFCF_Commercial_0_00723.png | data\raw\commfor_commercial\FLUX-schnell\HFCF_Commercial_0_00893.png | data/raw
+- data\raw\commfor_commercial\FLUX-schnell\HFCF_Commercial_0_00723.png | data\raw\commfor_commercial\FLUX-schnell\HFCF_Commercial_0_00929.png | data/raw
+- data\raw\commfor_commercial\FLUX-schnell\HFCF_Commercial_0_00971.png | data\raw\commfor_commercial\FLUX-schnell\HFCF_Commercial_0_00524.png | yeni içi
+- data\raw\commfor_commercial\FLUX-schnell\HFCF_Commercial_0_00971.png | data\raw\commfor_commercial\FLUX-schnell\HFCF_Commercial_0_00581.png | data/raw
+- data\raw\commfor_commercial\Imagen3\HFCF_Commercial_1_01010.png | data\raw\commfor_commercial\Imagen3\HFCF_Commercial_1_00882.png | yeni içi
+- data\raw\commfor_commercial\Imagen3\HFCF_Commercial_1_01201.png | data\raw\commfor_commercial\Imagen3\HFCF_Commercial_1_01043.png | yeni içi
+- data\raw\commfor_commercial\MidjourneyV6_1\HFCF_Commercial_1_05995.png | data\raw\commfor_commercial\MidjourneyV6_1\HFCF_Commercial_1_06732.png | data/raw
+
+## Kilitli algısal
+
+- data\raw\wikimedia_v5\Apple_iPhone_12\0952d747bc52157f.jpg | data\raw\kilitli\yapay\Gemini_Generated_Image_ltebs3ltebs3lteb.jpg | 6 | 32
+- data\raw\wikimedia\realme_realme_12_Pro_5G\ebfb97974b320463.jpg | data\raw\kilitli\yapay\Gemini_Generated_Image_ltebs3ltebs3lteb.jpg | 5 | 28
+- data\raw\commfor_commercial\FLUX-schnell\HFCF_Commercial_0_00035.png | data\raw\kilitli\yapay\Gemini_Generated_Image_ltebs3ltebs3lteb.jpg | 2 | 26
+- data\raw\commfor_commercial\FLUX-schnell\HFCF_Commercial_0_00933.png | data\raw\kilitli\yapay\Gemini_Generated_Image_ltebs3ltebs3lteb.jpg | 5 | 26
+- data\raw\commfor_commercial\Imagen3\HFCF_Commercial_1_01398.png | data\raw\kilitli\yapay\Gemini_Generated_Image_ltebs3ltebs3lteb.jpg | 4 | 28
+- data\raw\commfor_commercial\MidjourneyV5_2\HFCF_Commercial_1_04031.png | data\raw\kilitli\yapay\Gemini_Generated_Image_ltebs3ltebs3lteb.jpg | 5 | 24
+- data\raw\commfor_commercial\MidjourneyV5_2\HFCF_Commercial_1_04260.png | data\raw\kilitli\yapay\Gemini_Generated_Image_ltebs3ltebs3lteb.jpg | 3 | 34
+- data\raw\commfor_commercial\MidjourneyV5_2\HFCF_Commercial_1_05092.png | data\raw\kilitli\yapay\Gemini_Generated_Image_ltebs3ltebs3lteb.jpg | 5 | 22
+- data\raw\ek_deg\bitmind_nano_banana\103.png | data\raw\kilitli\yapay\Gemini_Generated_Image_ltebs3ltebs3lteb.jpg | 5 | 32
+- data\raw\ek_deg\bitmind_nano_banana\115.png | data\raw\kilitli\yapay\Gemini_Generated_Image_ltebs3ltebs3lteb.jpg | 6 | 34
+- data\raw\ek_deg\bitmind_nano_banana\123.png | data\raw\kilitli\yapay\Gemini_Generated_Image_ltebs3ltebs3lteb.jpg | 4 | 24
+- data\raw\ek_deg\bitmind_nano_banana\14.png | data\raw\kilitli\yapay\Gemini_Generated_Image_ltebs3ltebs3lteb.jpg | 4 | 24
+- data\raw\ek_deg\bitmind_nano_banana\142.png | data\raw\kilitli\yapay\Gemini_Generated_Image_ltebs3ltebs3lteb.jpg | 6 | 26
+- data\raw\ek_deg\bitmind_nano_banana\179.png | data\raw\kilitli\yapay\Gemini_Generated_Image_ltebs3ltebs3lteb.jpg | 6 | 30
+- data\raw\ek_deg\bitmind_nano_banana\195.png | data\raw\kilitli\yapay\Gemini_Generated_Image_ltebs3ltebs3lteb.jpg | 6 | 30
+- data\raw\ek_deg\bitmind_nano_banana\216.png | data\raw\kilitli\yapay\Gemini_Generated_Image_ltebs3ltebs3lteb.jpg | 6 | 26
+- data\raw\ek_deg\bitmind_nano_banana\218.png | data\raw\kilitli\yapay\Gemini_Generated_Image_ltebs3ltebs3lteb.jpg | 5 | 28
+- data\raw\ek_deg\bitmind_nano_banana\277.png | data\raw\kilitli\yapay\Gemini_Generated_Image_ltebs3ltebs3lteb.jpg | 6 | 28
+- data\raw\ek_deg\bitmind_nano_banana\294.png | data\raw\kilitli\yapay\Gemini_Generated_Image_ltebs3ltebs3lteb.jpg | 6 | 22
+- data\raw\ek_deg\bitmind_nano_banana\57.png | data\raw\kilitli\yapay\Gemini_Generated_Image_ltebs3ltebs3lteb.jpg | 6 | 30
+- data\raw\ek_deg\bitmind_nano_banana\64.png | data\raw\kilitli\yapay\Gemini_Generated_Image_ltebs3ltebs3lteb.jpg | 5 | 24
+
+## Yeni içi algısal
+
+- data\raw\wikimedia_v5\OnePlus_OnePlus_11R_5G\b4d95eeeba87766a.jpg | data\raw\wikimedia\OnePlus_OnePlus_11R_5G\837b3f6715995789.jpg | 5 | 2
+- data\raw\wikimedia_v5\Xiaomi_2210129SG\eab0d171276b678e.jpg | data\raw\wikimedia\Xiaomi_2210129SG\b75ad23805af211a.jpg | 8 | 6
+- data\raw\wikimedia_v5\Xiaomi_POCO_X7\166a0dabbf911935.jpg | data\raw\wikimedia_v5\Xiaomi_POCO_X7\ad448b0a27aa226f.jpg | 3 | 2
+- data\raw\kilitli2\gercek\IMG_20261101_125557.jpg | data\raw\kilitli2\gercek\IMG_20261101_125558.jpg | 4 | 2
+- data\raw\kilitli2\gercek\IMG_20261101_130444.jpg | data\raw\kilitli2\gercek\IMG_20261101_130445.jpg | 4 | 4
+- data\raw\kilitli2\gercek\IMG_20261101_142828.jpg | data\raw\kilitli2\gercek\IMG_20261101_142831.jpg | 4 | 4
+- data\raw\kilitli2\gercek\IMG_20261101_143127.jpg | data\raw\kilitli2\gercek\IMG_20261101_143128.jpg | 2 | 4
+- data\raw\commfor_commercial\FLUX-dev\HFCF_Commercial_0_02079.png | data\raw\commfor_commercial\FLUX-dev\HFCF_Commercial_0_02719.png | 0 | 0
+- data\raw\commfor_commercial\FLUX-dev\HFCF_Commercial_0_02135.png | data\raw\commfor_commercial\FLUX-dev\HFCF_Commercial_0_02802.png | 0 | 0
+- data\raw\commfor_commercial\FLUX-schnell\HFCF_Commercial_0_00221.png | data\raw\commfor_commercial\FLUX-schnell\HFCF_Commercial_0_00599.png | 0 | 0
+- data\raw\commfor_commercial\FLUX-schnell\HFCF_Commercial_0_00221.png | data\raw\commfor_commercial\FLUX-schnell\HFCF_Commercial_0_00654.png | 0 | 0
+- data\raw\commfor_commercial\FLUX-schnell\HFCF_Commercial_0_00524.png | data\raw\commfor_commercial\FLUX-schnell\HFCF_Commercial_0_00971.png | 0 | 0
+- data\raw\commfor_commercial\FLUX-schnell\HFCF_Commercial_0_00599.png | data\raw\commfor_commercial\FLUX-schnell\HFCF_Commercial_0_00654.png | 0 | 0
+- data\raw\commfor_commercial\Imagen3\HFCF_Commercial_1_00882.png | data\raw\commfor_commercial\Imagen3\HFCF_Commercial_1_01010.png | 0 | 0
+- data\raw\commfor_commercial\Imagen3\HFCF_Commercial_1_01043.png | data\raw\commfor_commercial\Imagen3\HFCF_Commercial_1_01201.png | 0 | 0
+- data\raw\ek_deg\bitmind_nano_banana\277.png | data\raw\ek_deg\bitmind_nano_banana\74.png | 6 | 8
+- data\raw\mllm2026\FLUX.2\Structure\0153.png | data\raw\mllm2026\FLUX.2\Structure\0446.png | 3 | 8
+- data\raw\mllm2026\FLUX.2\Structure\0153.png | data\raw\mllm2026\FLUX.2\Structure\2398.png | 5 | 6
+- data\raw\mllm2026\FLUX.2\Structure\0376.png | data\raw\mllm2026\FLUX.2\Structure\1875.png | 5 | 6
+- data\raw\mllm2026\FLUX.2\Structure\0376.png | data\raw\mllm2026\FLUX.2\Structure\2453.png | 10 | 6
+- data\raw\mllm2026\FLUX.2\Structure\0446.png | data\raw\mllm2026\FLUX.2\Structure\2398.png | 6 | 8
+- data\raw\mllm2026\FLUX.2\Structure\0500.png | data\raw\mllm2026\FLUX.2\Structure\2398.png | 10 | 4
+- data\raw\mllm2026\FLUX.2\Structure\0934.png | data\raw\mllm2026\FLUX.2\Structure\2799.png | 5 | 6
+- data\raw\mllm2026\FLUX.2\Structure\1784.png | data\raw\mllm2026\FLUX.2\Structure\2730.png | 9 | 6
+- data\raw\mllm2026\FLUX.2\Structure\1875.png | data\raw\mllm2026\FLUX.2\Structure\2427.png | 8 | 6
+- data\raw\mllm2026\FLUX.2\Structure\1875.png | data\raw\mllm2026\FLUX.2\Structure\2453.png | 7 | 4
+- data\raw\mllm2026\FLUX.2\Structure\1875.png | data\raw\mllm2026\FLUX.2\Structure\2913.png | 6 | 8
+- data\raw\mllm2026\FLUX.2\Structure\2398.png | data\raw\mllm2026\FLUX.2\Structure\2400.png | 10 | 6
+- data\raw\mllm2026\FLUX.2\Structure\2398.png | data\raw\mllm2026\FLUX.2\Structure\2729.png | 9 | 6
+- data\raw\mllm2026\GPT_Image_2\Structure\0250.png | data\raw\mllm2026\GPT_Image_2\Structure\0359.png | 7 | 4
+- data\raw\mllm2026\GPT_Image_2\Structure\0335.png | data\raw\mllm2026\GPT_Image_2\Structure\2978.png | 8 | 6
+- data\raw\mllm2026\GPT_Image_2\Structure\0383.png | data\raw\mllm2026\GPT_Image_2\Structure\2821.png | 2 | 8
+- data\raw\mllm2026\GPT_Image_2\Structure\0436.png | data\raw\mllm2026\GPT_Image_2\Structure\0545.png | 6 | 6
+- data\raw\mllm2026\GPT_Image_2\Structure\0482.png | data\raw\mllm2026\Nano_Banana_2\Structure\0681.png | 7 | 4
+- data\raw\mllm2026\GPT_Image_2\Structure\0578.png | data\raw\mllm2026\GPT_Image_2\Structure\1463.png | 1 | 0
+- data\raw\mllm2026\GPT_Image_2\Structure\0604.png | data\raw\mllm2026\Nano_Banana_2\Structure\2220.png | 6 | 8
+- data\raw\mllm2026\GPT_Image_2\Structure\0609.png | data\raw\mllm2026\GPT_Image_2\Structure\1148.png | 5 | 4
+- data\raw\mllm2026\GPT_Image_2\Structure\0610.png | data\raw\mllm2026\Nano_Banana_2\Structure\2403.png | 9 | 6
+- data\raw\mllm2026\GPT_Image_2\Structure\0797.png | data\raw\mllm2026\GPT_Image_2\Structure\1809.png | 5 | 6
+- data\raw\mllm2026\GPT_Image_2\Structure\0898.png | data\raw\mllm2026\GPT_Image_2\Structure\1660.png | 4 | 4
+- data\raw\mllm2026\GPT_Image_2\Structure\0939.png | data\raw\mllm2026\GPT_Image_2\Structure\1329.png | 6 | 0
+- data\raw\mllm2026\GPT_Image_2\Structure\0948.png | data\raw\mllm2026\GPT_Image_2\Structure\1571.png | 6 | 4
+- data\raw\mllm2026\GPT_Image_2\Structure\1079.png | data\raw\mllm2026\Nano_Banana_2\Structure\1914.png | 9 | 6
+- data\raw\mllm2026\GPT_Image_2\Structure\1180.png | data\raw\mllm2026\GPT_Image_2\Structure\2601.png | 7 | 4
+- data\raw\mllm2026\GPT_Image_2\Structure\1248.png | data\raw\mllm2026\GPT_Image_2\Structure\1291.png | 7 | 2
+- data\raw\mllm2026\GPT_Image_2\Structure\1278.png | data\raw\mllm2026\Nano_Banana_2\Structure\2905.png | 4 | 2
+- data\raw\mllm2026\GPT_Image_2\Structure\1314.png | data\raw\mllm2026\GPT_Image_2\Structure\1453.png | 6 | 6
+- data\raw\mllm2026\GPT_Image_2\Structure\1314.png | data\raw\mllm2026\GPT_Image_2\Structure\2406.png | 6 | 10
+- data\raw\mllm2026\GPT_Image_2\Structure\1328.png | data\raw\mllm2026\Nano_Banana_2\Structure\1657.png | 5 | 4
+- data\raw\mllm2026\GPT_Image_2\Structure\1450.png | data\raw\mllm2026\GPT_Image_2\Structure\1568.png | 3 | 6
+- data\raw\mllm2026\GPT_Image_2\Structure\1450.png | data\raw\mllm2026\GPT_Image_2\Structure\2636.png | 7 | 4
+- data\raw\mllm2026\GPT_Image_2\Structure\1453.png | data\raw\mllm2026\GPT_Image_2\Structure\2406.png | 6 | 4
+- data\raw\mllm2026\GPT_Image_2\Structure\1536.png | data\raw\mllm2026\Nano_Banana_2\Structure\2087.png | 10 | 2
+- data\raw\mllm2026\GPT_Image_2\Structure\1560.png | data\raw\mllm2026\Nano_Banana_2\Structure\0367.png | 2 | 4
+- data\raw\mllm2026\GPT_Image_2\Structure\1568.png | data\raw\mllm2026\GPT_Image_2\Structure\2636.png | 4 | 4
+- data\raw\mllm2026\GPT_Image_2\Structure\1750.png | data\raw\mllm2026\GPT_Image_2\Structure\2457.png | 6 | 2
+- data\raw\mllm2026\GPT_Image_2\Structure\1849.png | data\raw\mllm2026\GPT_Image_2\Structure\2644.png | 6 | 4
+- data\raw\mllm2026\GPT_Image_2\Structure\2656.png | data\raw\mllm2026\Nano_Banana_2\Structure\2563.png | 9 | 4
+- data\raw\mllm2026\GPT_Image_2\Texture\0040.png | data\raw\mllm2026\GPT_Image_2\Texture\1008.png | 3 | 8
+- data\raw\mllm2026\GPT_Image_2\Texture\0518.png | data\raw\mllm2026\GPT_Image_2\Texture\2314.png | 7 | 2
+- data\raw\mllm2026\GPT_Image_2\Texture\0778.png | data\raw\mllm2026\GPT_Image_2\Texture\2711.png | 8 | 4
+- data\raw\mllm2026\GPT_Image_2\Texture\0821.png | data\raw\mllm2026\GPT_Image_2\Texture\1663.png | 6 | 2
+- data\raw\mllm2026\GPT_Image_2\Texture\0927.png | data\raw\mllm2026\GPT_Image_2\Texture\2234.png | 10 | 4
+- data\raw\mllm2026\GPT_Image_2\Texture\1018.png | data\raw\mllm2026\GPT_Image_2\Texture\1724.png | 8 | 4
+- data\raw\mllm2026\GPT_Image_2\Texture\1469.png | data\raw\mllm2026\GPT_Image_2\Texture\1972.png | 5 | 6
+- data\raw\mllm2026\Nano_Banana_2\Structure\0244.png | data\raw\mllm2026\Nano_Banana_2\Structure\2572.png | 6 | 6
+- data\raw\mllm2026\Nano_Banana_2\Structure\0483.png | data\raw\mllm2026\Nano_Banana_2\Structure\1525.png | 5 | 4
+- data\raw\mllm2026\Nano_Banana_2\Structure\0650.png | data\raw\mllm2026\Nano_Banana_2\Structure\0937.png | 0 | 6
+- data\raw\mllm2026\Nano_Banana_2\Structure\0856.png | data\raw\mllm2026\Nano_Banana_2\Structure\2962.png | 8 | 6
+- data\raw\mllm2026\Nano_Banana_2\Structure\0994.png | data\raw\mllm2026\Nano_Banana_2\Structure\1906.png | 9 | 4
+- data\raw\mllm2026\Nano_Banana_2\Structure\1090.png | data\raw\mllm2026\Nano_Banana_2\Structure\2962.png | 3 | 2
+- data\raw\mllm2026\Nano_Banana_2\Structure\1572.png | data\raw\mllm2026\Nano_Banana_2\Structure\1726.png | 1 | 2
+- data\raw\mllm2026\Nano_Banana_2\Structure\1803.png | data\raw\mllm2026\Nano_Banana_2\Structure\2572.png | 5 | 4
+- data\raw\mllm2026\Nano_Banana_2\Structure\2280.png | data\raw\mllm2026\Nano_Banana_2\Structure\2732.png | 4 | 6
+- data\raw\mllm2026\Nano_Banana_2\Structure\2610.png | data\raw\mllm2026\Nano_Banana_2\Structure\3016.png | 2 | 0
+- data\raw\mllm2026\Nano_Banana_2\Texture\1282.png | data\raw\mllm2026\Nano_Banana_2\Texture\1913.png | 0 | 8
+- data\raw\mllm2026\Qwen_Image_2.1\Structure\0006.png | data\raw\mllm2026\Qwen_Image_2.1\Structure\2069.png | 10 | 6
+- data\raw\mllm2026\Qwen_Image_2.1\Structure\0006.png | data\raw\mllm2026\Qwen_Image_2.1\Structure\2924.png | 2 | 4
+- data\raw\mllm2026\Qwen_Image_2.1\Structure\0055.png | data\raw\mllm2026\Qwen_Image_2.1\Structure\0997.png | 5 | 8
+- data\raw\mllm2026\Qwen_Image_2.1\Structure\0055.png | data\raw\mllm2026\Qwen_Image_2.1\Structure\2191.png | 7 | 6
+- data\raw\mllm2026\Qwen_Image_2.1\Structure\0055.png | data\raw\mllm2026\Qwen_Image_2.1\Structure\2335.png | 5 | 10
+- data\raw\mllm2026\Qwen_Image_2.1\Structure\0055.png | data\raw\mllm2026\Qwen_Image_2.1\Structure\2367.png | 4 | 8
+- data\raw\mllm2026\Qwen_Image_2.1\Structure\0167.png | data\raw\mllm2026\Qwen_Image_2.1\Structure\0447.png | 3 | 8
+- data\raw\mllm2026\Qwen_Image_2.1\Structure\0167.png | data\raw\mllm2026\Qwen_Image_2.1\Structure\1054.png | 4 | 6
+- data\raw\mllm2026\Qwen_Image_2.1\Structure\0188.png | data\raw\mllm2026\Qwen_Image_2.1\Structure\0877.png | 4 | 10
+- data\raw\mllm2026\Qwen_Image_2.1\Structure\0188.png | data\raw\mllm2026\Qwen_Image_2.1\Structure\2587.png | 2 | 8
+- data\raw\mllm2026\Qwen_Image_2.1\Structure\0188.png | data\raw\mllm2026\Qwen_Image_2.1\Structure\2857.png | 2 | 10
+- data\raw\mllm2026\Qwen_Image_2.1\Structure\0232.png | data\raw\mllm2026\Qwen_Image_2.1\Structure\1357.png | 6 | 8
+- data\raw\mllm2026\Qwen_Image_2.1\Structure\0232.png | data\raw\mllm2026\Qwen_Image_2.1\Structure\1732.png | 5 | 10
+- data\raw\mllm2026\Qwen_Image_2.1\Structure\0232.png | data\raw\mllm2026\Qwen_Image_2.1\Structure\2630.png | 6 | 10
+- data\raw\mllm2026\Qwen_Image_2.1\Structure\0297.png | data\raw\mllm2026\Qwen_Image_2.1\Structure\2036.png | 5 | 10
+- data\raw\mllm2026\Qwen_Image_2.1\Structure\0363.png | data\raw\mllm2026\Qwen_Image_2.1\Structure\0737.png | 5 | 10
+- data\raw\mllm2026\Qwen_Image_2.1\Structure\0405.png | data\raw\mllm2026\Qwen_Image_2.1\Structure\1685.png | 7 | 6
+- data\raw\mllm2026\Qwen_Image_2.1\Structure\0515.png | data\raw\mllm2026\Qwen_Image_2.1\Structure\1018.png | 1 | 10
+- data\raw\mllm2026\Qwen_Image_2.1\Structure\0515.png | data\raw\mllm2026\Qwen_Image_2.1\Structure\1043.png | 4 | 8
+- data\raw\mllm2026\Qwen_Image_2.1\Structure\0515.png | data\raw\mllm2026\Qwen_Image_2.1\Structure\2548.png | 2 | 6
+- data\raw\mllm2026\Qwen_Image_2.1\Structure\0518.png | data\raw\mllm2026\Qwen_Image_2.1\Structure\0914.png | 5 | 8
+- data\raw\mllm2026\Qwen_Image_2.1\Structure\0541.png | data\raw\mllm2026\Qwen_Image_2.1\Structure\1116.png | 4 | 10
+- data\raw\mllm2026\Qwen_Image_2.1\Structure\0541.png | data\raw\mllm2026\Qwen_Image_2.1\Structure\1124.png | 5 | 8
+- data\raw\mllm2026\Qwen_Image_2.1\Structure\0552.png | data\raw\mllm2026\Qwen_Image_2.1\Structure\1175.png | 6 | 10
+- data\raw\mllm2026\Qwen_Image_2.1\Structure\0552.png | data\raw\mllm2026\Qwen_Image_2.1\Structure\1417.png | 4 | 10
+- data\raw\mllm2026\Qwen_Image_2.1\Structure\0552.png | data\raw\mllm2026\Qwen_Image_2.1\Structure\2797.png | 6 | 10
+- data\raw\mllm2026\Qwen_Image_2.1\Structure\0747.png | data\raw\mllm2026\Qwen_Image_2.1\Structure\1199.png | 2 | 10
+- data\raw\mllm2026\Qwen_Image_2.1\Structure\0747.png | data\raw\mllm2026\Qwen_Image_2.1\Structure\1529.png | 4 | 10
+- data\raw\mllm2026\Qwen_Image_2.1\Structure\0786.png | data\raw\mllm2026\Qwen_Image_2.1\Structure\1124.png | 6 | 8
+- data\raw\mllm2026\Qwen_Image_2.1\Structure\0877.png | data\raw\mllm2026\Qwen_Image_2.1\Structure\2587.png | 2 | 10
+- data\raw\mllm2026\Qwen_Image_2.1\Structure\0877.png | data\raw\mllm2026\Qwen_Image_2.1\Structure\2857.png | 2 | 8
+- data\raw\mllm2026\Qwen_Image_2.1\Structure\0997.png | data\raw\mllm2026\Qwen_Image_2.1\Structure\1814.png | 1 | 10
+- data\raw\mllm2026\Qwen_Image_2.1\Structure\0997.png | data\raw\mllm2026\Qwen_Image_2.1\Structure\2191.png | 6 | 10
+- data\raw\mllm2026\Qwen_Image_2.1\Structure\1018.png | data\raw\mllm2026\Qwen_Image_2.1\Structure\1043.png | 5 | 10
+- data\raw\mllm2026\Qwen_Image_2.1\Structure\1043.png | data\raw\mllm2026\Qwen_Image_2.1\Structure\2548.png | 2 | 4
+- data\raw\mllm2026\Qwen_Image_2.1\Structure\1086.png | data\raw\mllm2026\Qwen_Image_2.1\Structure\1199.png | 4 | 8
+- data\raw\mllm2026\Qwen_Image_2.1\Structure\1086.png | data\raw\mllm2026\Qwen_Image_2.1\Structure\1529.png | 2 | 6
+- data\raw\mllm2026\Qwen_Image_2.1\Structure\1086.png | data\raw\mllm2026\Qwen_Image_2.1\Structure\1597.png | 3 | 10
+- data\raw\mllm2026\Qwen_Image_2.1\Structure\1116.png | data\raw\mllm2026\Qwen_Image_2.1\Structure\1124.png | 7 | 6
+- data\raw\mllm2026\Qwen_Image_2.1\Structure\1124.png | data\raw\mllm2026\Qwen_Image_2.1\Structure\2606.png | 6 | 10
+- data\raw\mllm2026\Qwen_Image_2.1\Structure\1124.png | data\raw\mllm2026\Qwen_Image_2.1\Structure\2938.png | 2 | 10
+- data\raw\mllm2026\Qwen_Image_2.1\Structure\1159.png | data\raw\mllm2026\Qwen_Image_2.1\Structure\2448.png | 10 | 6
+- data\raw\mllm2026\Qwen_Image_2.1\Structure\1175.png | data\raw\mllm2026\Qwen_Image_2.1\Structure\2053.png | 5 | 8
+- data\raw\mllm2026\Qwen_Image_2.1\Structure\1175.png | data\raw\mllm2026\Qwen_Image_2.1\Structure\2797.png | 4 | 8
+- data\raw\mllm2026\Qwen_Image_2.1\Structure\1199.png | data\raw\mllm2026\Qwen_Image_2.1\Structure\1529.png | 2 | 4
+- data\raw\mllm2026\Qwen_Image_2.1\Structure\1199.png | data\raw\mllm2026\Qwen_Image_2.1\Structure\1597.png | 5 | 10
+- data\raw\mllm2026\Qwen_Image_2.1\Structure\1199.png | data\raw\mllm2026\Qwen_Image_2.1\Structure\2680.png | 6 | 6
+- data\raw\mllm2026\Qwen_Image_2.1\Structure\1417.png | data\raw\mllm2026\Qwen_Image_2.1\Structure\2797.png | 8 | 6
+- data\raw\mllm2026\Qwen_Image_2.1\Structure\1529.png | data\raw\mllm2026\Qwen_Image_2.1\Structure\1597.png | 3 | 6
+- data\raw\mllm2026\Qwen_Image_2.1\Structure\1529.png | data\raw\mllm2026\Qwen_Image_2.1\Structure\2680.png | 6 | 6
+- data\raw\mllm2026\Qwen_Image_2.1\Structure\1597.png | data\raw\mllm2026\Qwen_Image_2.1\Structure\2680.png | 9 | 4
+- data\raw\mllm2026\Qwen_Image_2.1\Structure\1731.png | data\raw\mllm2026\Qwen_Image_2.1\Structure\2191.png | 4 | 6
+- data\raw\mllm2026\Qwen_Image_2.1\Structure\1731.png | data\raw\mllm2026\Qwen_Image_2.1\Structure\2367.png | 5 | 6
+- data\raw\mllm2026\Qwen_Image_2.1\Structure\1814.png | data\raw\mllm2026\Qwen_Image_2.1\Structure\2335.png | 1 | 4
+- data\raw\mllm2026\Qwen_Image_2.1\Structure\1869.png | data\raw\mllm2026\Qwen_Image_2.1\Structure\2751.png | 6 | 6
+- data\raw\mllm2026\Qwen_Image_2.1\Structure\2053.png | data\raw\mllm2026\Qwen_Image_2.1\Structure\2558.png | 2 | 10
+- data\raw\mllm2026\Qwen_Image_2.1\Structure\2069.png | data\raw\mllm2026\Qwen_Image_2.1\Structure\2924.png | 10 | 6
+- data\raw\mllm2026\Qwen_Image_2.1\Structure\2191.png | data\raw\mllm2026\Qwen_Image_2.1\Structure\2367.png | 5 | 6
+- data\raw\mllm2026\Qwen_Image_2.1\Structure\2420.png | data\raw\mllm2026\Qwen_Image_2.1\Structure\2471.png | 8 | 6
+- data\raw\mllm2026\Qwen_Image_2.1\Structure\2587.png | data\raw\mllm2026\Qwen_Image_2.1\Structure\2630.png | 2 | 10
+- data\raw\mllm2026\Qwen_Image_2.1\Structure\2587.png | data\raw\mllm2026\Qwen_Image_2.1\Structure\2857.png | 0 | 4
+- data\raw\mllm2026\Qwen_Image_2.1\Structure\2772.png | data\raw\mllm2026\Qwen_Image_2.1\Structure\2797.png | 6 | 8

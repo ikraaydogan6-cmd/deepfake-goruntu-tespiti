@@ -1,0 +1,998 @@
+{
+ "ad": "v2_patchscale_referans",
+ "not": "2. aşama modeli, yeniden eğitim yok; yalnızca referans",
+ "v3_onislem": {
+  "esik": 0.6978630423545837,
+  "esik_kaynagi": "kalibrasyon telefon gerçekleri, cihaz ağırlıklı %90 yüzdelik",
+  "gruplar": {
+   "chatgpt": {
+    "n": 1,
+    "etiket": 1,
+    "yapay_dedi": 1.0,
+    "yapay_dedi_0.5": 1.0
+   },
+   "dalle3": {
+    "n": 25,
+    "etiket": 1,
+    "yapay_dedi": 0.32,
+    "yapay_dedi_0.5": 0.64
+   },
+   "galaxy_a17": {
+    "n": 54,
+    "etiket": 0,
+    "yapay_dedi": 0.09259259259259259,
+    "yapay_dedi_0.5": 0.5555555555555556
+   },
+   "gemini": {
+    "n": 23,
+    "etiket": 1,
+    "yapay_dedi": 0.34782608695652173,
+    "yapay_dedi_0.5": 0.7391304347826086
+   },
+   "hdrplus_cal": {
+    "n": 149,
+    "etiket": 0,
+    "yapay_dedi": 0.10067114093959731,
+    "yapay_dedi_0.5": 0.38926174496644295
+   },
+   "hf_aurora-20-1-25": {
+    "n": 17,
+    "etiket": 1,
+    "yapay_dedi": 0.6470588235294118,
+    "yapay_dedi_0.5": 0.8235294117647058
+   },
+   "hf_ernie-image": {
+    "n": 9,
+    "etiket": 1,
+    "yapay_dedi": 0.6666666666666666,
+    "yapay_dedi_0.5": 1.0
+   },
+   "hf_ernie-image-turbo": {
+    "n": 31,
+    "etiket": 1,
+    "yapay_dedi": 0.45161290322580644,
+    "yapay_dedi_0.5": 0.5806451612903226
+   },
+   "hf_flux.2-klein-9b": {
+    "n": 344,
+    "etiket": 1,
+    "yapay_dedi": 0.02616279069767442,
+    "yapay_dedi_0.5": 0.06395348837209303
+   },
+   "hf_frames-23-1-25": {
+    "n": 8,
+    "etiket": 1,
+    "yapay_dedi": 0.25,
+    "yapay_dedi_0.5": 0.5
+   },
+   "hf_gpt-image-1.5": {
+    "n": 216,
+    "etiket": 1,
+    "yapay_dedi": 0.4398148148148148,
+    "yapay_dedi_0.5": 0.7685185185185185
+   },
+   "hf_gpt-image-2": {
+    "n": 22,
+    "etiket": 1,
+    "yapay_dedi": 0.13636363636363635,
+    "yapay_dedi_0.5": 0.5454545454545454
+   },
+   "hf_halfmoon-4-4-25": {
+    "n": 9,
+    "etiket": 1,
+    "yapay_dedi": 0.4444444444444444,
+    "yapay_dedi_0.5": 0.8888888888888888
+   },
+   "hf_ideogram-2.0": {
+    "n": 9,
+    "etiket": 1,
+    "yapay_dedi": 0.6666666666666666,
+    "yapay_dedi_0.5": 1.0
+   },
+   "hf_illustrious": {
+    "n": 291,
+    "etiket": 1,
+    "yapay_dedi": 0.7044673539518901,
+    "yapay_dedi_0.5": 0.8762886597938144
+   },
+   "hf_lumina-17-2-25": {
+    "n": 20,
+    "etiket": 1,
+    "yapay_dedi": 0.75,
+    "yapay_dedi_0.5": 0.95
+   },
+   "hf_midjourney-7": {
+    "n": 123,
+    "etiket": 1,
+    "yapay_dedi": 0.7154471544715447,
+    "yapay_dedi_0.5": 0.8780487804878049
+   },
+   "hf_nano-banana-pro": {
+    "n": 11,
+    "etiket": 1,
+    "yapay_dedi": 0.45454545454545453,
+    "yapay_dedi_0.5": 0.7272727272727273
+   },
+   "hf_recraft-v2": {
+    "n": 8,
+    "etiket": 1,
+    "yapay_dedi": 0.75,
+    "yapay_dedi_0.5": 0.875
+   },
+   "hf_recraft-v3": {
+    "n": 32,
+    "etiket": 1,
+    "yapay_dedi": 0.59375,
+    "yapay_dedi_0.5": 0.875
+   },
+   "hf_seedream-v5.0": {
+    "n": 11,
+    "etiket": 1,
+    "yapay_dedi": 0.7272727272727273,
+    "yapay_dedi_0.5": 0.8181818181818182
+   },
+   "hf_sora-2": {
+    "n": 25,
+    "etiket": 1,
+    "yapay_dedi": 0.52,
+    "yapay_dedi_0.5": 0.88
+   },
+   "hf_veo-3": {
+    "n": 75,
+    "etiket": 1,
+    "yapay_dedi": 0.49333333333333335,
+    "yapay_dedi_0.5": 0.7466666666666667
+   },
+   "hf_wan-video-2.5": {
+    "n": 34,
+    "etiket": 1,
+    "yapay_dedi": 0.7058823529411765,
+    "yapay_dedi_0.5": 0.9117647058823529
+   },
+   "hf_z-image-turbo": {
+    "n": 478,
+    "etiket": 1,
+    "yapay_dedi": 0.4309623430962343,
+    "yapay_dedi_0.5": 0.6799163179916318
+   },
+   "openfake_val_fake": {
+    "n": 795,
+    "etiket": 1,
+    "yapay_dedi": 0.6955974842767295,
+    "yapay_dedi_0.5": 0.879245283018868
+   },
+   "openfake_val_real": {
+    "n": 801,
+    "etiket": 0,
+    "yapay_dedi": 0.02247191011235955,
+    "yapay_dedi_0.5": 0.11485642946317104
+   }
+  },
+  "yakalama": {
+   "gemini_chatgpt": 0.375,
+   "openfake_val_fake": 0.6955974842767295,
+   "hf_cal_fake": 0.4376762549351382
+  },
+  "birincil": 0.5027579130706226,
+  "telefon_yanlis_yapay": 0.09852216748768473,
+  "telefon_yanlis_yapay_caprazli": 0.10342651912250049,
+  "auc_telefon_vs_yapay": 0.7183394909688012,
+  "auc_tum_cal": 0.8308173496308995,
+  "cihaz_yanlis_yapay": {
+   "Google Nexus 5": 0.09803921568627451,
+   "Google Nexus 5X": 0.10638297872340426,
+   "Samsung Galaxy A17": 0.09259259259259259
+  },
+  "yalniz_galaxy": {
+   "esik": 0.6914054393768311,
+   "yakalama": {
+    "gemini_chatgpt": 0.4166666666666667,
+    "openfake_val_fake": 0.6993710691823899,
+    "hf_cal_fake": 0.4433164128595601
+   }
+  },
+  "boyut": {
+   "spearman_skor_kisa_kenar_gercek": 0.5484802188072091,
+   "spearman_skor_kisa_kenar_yapay": -0.2624642621476074,
+   "telefon_mp_dilimleri": {
+    "0-8MP": {
+     "n": 2,
+     "yanlis_yapay": 0.5
+    },
+    "8-13MP": {
+     "n": 201,
+     "yanlis_yapay": 0.0945273631840796
+    },
+    "13-60MP": {
+     "n": 0,
+     "yanlis_yapay": null
+    },
+    "60-ustMP": {
+     "n": 0,
+     "yanlis_yapay": null
+    }
+   }
+  },
+  "dengeli_bu_esikte": {
+   "gercek_dogru_cihaz_esit": 0.9009950709992429,
+   "ort_yakalama": 0.5027579130706226,
+   "dengeli_dogruluk": 0.7018764920349327
+  },
+  "dengeli": {
+   "esik": 0.6985422962903977,
+   "dengeli_dogruluk": 0.701572845796989,
+   "dengeli_dogruluk_caprazli": 0.6744672988884084,
+   "gercek_dogru_cihaz_esit": 0.9009950709992429,
+   "ort_yakalama": 0.5021506205947351,
+   "cihaz_gercek_dogru": {
+    "Google Nexus 5": 0.9019607843137255,
+    "Google Nexus 5X": 0.8936170212765957,
+    "Samsung Galaxy A17": 0.9074074074074074
+   },
+   "yakalama": {
+    "gemini_chatgpt": 0.375,
+    "openfake_val_fake": 0.6943396226415094,
+    "hf_cal_fake": 0.437112239142696
+   },
+   "yapay_dedi_grup": {
+    "chatgpt": 1.0,
+    "dalle3": 0.32,
+    "galaxy_a17": 0.09259259259259259,
+    "gemini": 0.34782608695652173,
+    "hdrplus_cal": 0.10067114093959731,
+    "hf_aurora-20-1-25": 0.6470588235294118,
+    "hf_ernie-image": 0.6666666666666666,
+    "hf_ernie-image-turbo": 0.45161290322580644,
+    "hf_flux.2-klein-9b": 0.02616279069767442,
+    "hf_frames-23-1-25": 0.25,
+    "hf_gpt-image-1.5": 0.4351851851851852,
+    "hf_gpt-image-2": 0.13636363636363635,
+    "hf_halfmoon-4-4-25": 0.4444444444444444,
+    "hf_ideogram-2.0": 0.6666666666666666,
+    "hf_illustrious": 0.7044673539518901,
+    "hf_lumina-17-2-25": 0.75,
+    "hf_midjourney-7": 0.7154471544715447,
+    "hf_nano-banana-pro": 0.45454545454545453,
+    "hf_recraft-v2": 0.75,
+    "hf_recraft-v3": 0.59375,
+    "hf_seedream-v5.0": 0.7272727272727273,
+    "hf_sora-2": 0.52,
+    "hf_veo-3": 0.49333333333333335,
+    "hf_wan-video-2.5": 0.7058823529411765,
+    "hf_z-image-turbo": 0.4309623430962343,
+    "openfake_val_fake": 0.6943396226415094,
+    "openfake_val_real": 0.02247191011235955
+   },
+   "boyut": {
+    "spearman_skor_kisa_kenar_gercek": 0.5484802188072091,
+    "spearman_skor_kisa_kenar_yapay": -0.2624642621476074,
+    "telefon_mp_dilimleri": {
+     "0-8MP": {
+      "n": 2,
+      "yanlis_yapay": 0.5
+     },
+     "8-13MP": {
+      "n": 201,
+      "yanlis_yapay": 0.0945273631840796
+     },
+     "13-60MP": {
+      "n": 0,
+      "yanlis_yapay": null
+     },
+     "60-ustMP": {
+      "n": 0,
+      "yanlis_yapay": null
+     }
+    }
+   }
+  },
+  "ana": 0.6744672988884084
+ },
+ "v3_onislem_esik_0.5": {
+  "esik": 0.5,
+  "esik_kaynagi": "verilen",
+  "gruplar": {
+   "chatgpt": {
+    "n": 1,
+    "etiket": 1,
+    "yapay_dedi": 1.0,
+    "yapay_dedi_0.5": 1.0
+   },
+   "dalle3": {
+    "n": 25,
+    "etiket": 1,
+    "yapay_dedi": 0.64,
+    "yapay_dedi_0.5": 0.64
+   },
+   "galaxy_a17": {
+    "n": 54,
+    "etiket": 0,
+    "yapay_dedi": 0.5555555555555556,
+    "yapay_dedi_0.5": 0.5555555555555556
+   },
+   "gemini": {
+    "n": 23,
+    "etiket": 1,
+    "yapay_dedi": 0.7391304347826086,
+    "yapay_dedi_0.5": 0.7391304347826086
+   },
+   "hdrplus_cal": {
+    "n": 149,
+    "etiket": 0,
+    "yapay_dedi": 0.38926174496644295,
+    "yapay_dedi_0.5": 0.38926174496644295
+   },
+   "hf_aurora-20-1-25": {
+    "n": 17,
+    "etiket": 1,
+    "yapay_dedi": 0.8235294117647058,
+    "yapay_dedi_0.5": 0.8235294117647058
+   },
+   "hf_ernie-image": {
+    "n": 9,
+    "etiket": 1,
+    "yapay_dedi": 1.0,
+    "yapay_dedi_0.5": 1.0
+   },
+   "hf_ernie-image-turbo": {
+    "n": 31,
+    "etiket": 1,
+    "yapay_dedi": 0.5806451612903226,
+    "yapay_dedi_0.5": 0.5806451612903226
+   },
+   "hf_flux.2-klein-9b": {
+    "n": 344,
+    "etiket": 1,
+    "yapay_dedi": 0.06395348837209303,
+    "yapay_dedi_0.5": 0.06395348837209303
+   },
+   "hf_frames-23-1-25": {
+    "n": 8,
+    "etiket": 1,
+    "yapay_dedi": 0.5,
+    "yapay_dedi_0.5": 0.5
+   },
+   "hf_gpt-image-1.5": {
+    "n": 216,
+    "etiket": 1,
+    "yapay_dedi": 0.7685185185185185,
+    "yapay_dedi_0.5": 0.7685185185185185
+   },
+   "hf_gpt-image-2": {
+    "n": 22,
+    "etiket": 1,
+    "yapay_dedi": 0.5454545454545454,
+    "yapay_dedi_0.5": 0.5454545454545454
+   },
+   "hf_halfmoon-4-4-25": {
+    "n": 9,
+    "etiket": 1,
+    "yapay_dedi": 0.8888888888888888,
+    "yapay_dedi_0.5": 0.8888888888888888
+   },
+   "hf_ideogram-2.0": {
+    "n": 9,
+    "etiket": 1,
+    "yapay_dedi": 1.0,
+    "yapay_dedi_0.5": 1.0
+   },
+   "hf_illustrious": {
+    "n": 291,
+    "etiket": 1,
+    "yapay_dedi": 0.8762886597938144,
+    "yapay_dedi_0.5": 0.8762886597938144
+   },
+   "hf_lumina-17-2-25": {
+    "n": 20,
+    "etiket": 1,
+    "yapay_dedi": 0.95,
+    "yapay_dedi_0.5": 0.95
+   },
+   "hf_midjourney-7": {
+    "n": 123,
+    "etiket": 1,
+    "yapay_dedi": 0.8780487804878049,
+    "yapay_dedi_0.5": 0.8780487804878049
+   },
+   "hf_nano-banana-pro": {
+    "n": 11,
+    "etiket": 1,
+    "yapay_dedi": 0.7272727272727273,
+    "yapay_dedi_0.5": 0.7272727272727273
+   },
+   "hf_recraft-v2": {
+    "n": 8,
+    "etiket": 1,
+    "yapay_dedi": 0.875,
+    "yapay_dedi_0.5": 0.875
+   },
+   "hf_recraft-v3": {
+    "n": 32,
+    "etiket": 1,
+    "yapay_dedi": 0.875,
+    "yapay_dedi_0.5": 0.875
+   },
+   "hf_seedream-v5.0": {
+    "n": 11,
+    "etiket": 1,
+    "yapay_dedi": 0.8181818181818182,
+    "yapay_dedi_0.5": 0.8181818181818182
+   },
+   "hf_sora-2": {
+    "n": 25,
+    "etiket": 1,
+    "yapay_dedi": 0.88,
+    "yapay_dedi_0.5": 0.88
+   },
+   "hf_veo-3": {
+    "n": 75,
+    "etiket": 1,
+    "yapay_dedi": 0.7466666666666667,
+    "yapay_dedi_0.5": 0.7466666666666667
+   },
+   "hf_wan-video-2.5": {
+    "n": 34,
+    "etiket": 1,
+    "yapay_dedi": 0.9117647058823529,
+    "yapay_dedi_0.5": 0.9117647058823529
+   },
+   "hf_z-image-turbo": {
+    "n": 478,
+    "etiket": 1,
+    "yapay_dedi": 0.6799163179916318,
+    "yapay_dedi_0.5": 0.6799163179916318
+   },
+   "openfake_val_fake": {
+    "n": 795,
+    "etiket": 1,
+    "yapay_dedi": 0.879245283018868,
+    "yapay_dedi_0.5": 0.879245283018868
+   },
+   "openfake_val_real": {
+    "n": 801,
+    "etiket": 0,
+    "yapay_dedi": 0.11485642946317104,
+    "yapay_dedi_0.5": 0.11485642946317104
+   }
+  },
+  "yakalama": {
+   "gemini_chatgpt": 0.75,
+   "openfake_val_fake": 0.879245283018868,
+   "hf_cal_fake": 0.6373378454596729
+  },
+  "birincil": 0.755527709492847,
+  "telefon_yanlis_yapay": 0.43349753694581283,
+  "telefon_yanlis_yapay_caprazli": 0.10342651912250049,
+  "auc_telefon_vs_yapay": 0.7183394909688012,
+  "auc_tum_cal": 0.8308173496308995,
+  "cihaz_yanlis_yapay": {
+   "Google Nexus 5": 0.39215686274509803,
+   "Google Nexus 5X": 0.3829787234042553,
+   "Samsung Galaxy A17": 0.5555555555555556
+  },
+  "boyut": {
+   "spearman_skor_kisa_kenar_gercek": 0.5484802188072091,
+   "spearman_skor_kisa_kenar_yapay": -0.2624642621476074,
+   "telefon_mp_dilimleri": {
+    "0-8MP": {
+     "n": 2,
+     "yanlis_yapay": 0.5
+    },
+    "8-13MP": {
+     "n": 201,
+     "yanlis_yapay": 0.43283582089552236
+    },
+    "13-60MP": {
+     "n": 0,
+     "yanlis_yapay": null
+    },
+    "60-ustMP": {
+     "n": 0,
+     "yanlis_yapay": null
+    }
+   }
+  },
+  "dengeli_bu_esikte": {
+   "gercek_dogru_cihaz_esit": 0.5564362860983637,
+   "ort_yakalama": 0.755527709492847,
+   "dengeli_dogruluk": 0.6559819977956054
+  }
+ },
+ "v2_onislem_esik_0.5": {
+  "esik": 0.5,
+  "esik_kaynagi": "verilen",
+  "gruplar": {
+   "chatgpt": {
+    "n": 1,
+    "etiket": 1,
+    "yapay_dedi": 1.0,
+    "yapay_dedi_0.5": 1.0
+   },
+   "dalle3": {
+    "n": 25,
+    "etiket": 1,
+    "yapay_dedi": 0.44,
+    "yapay_dedi_0.5": 0.44
+   },
+   "galaxy_a17": {
+    "n": 54,
+    "etiket": 0,
+    "yapay_dedi": 0.7777777777777778,
+    "yapay_dedi_0.5": 0.7777777777777778
+   },
+   "gemini": {
+    "n": 23,
+    "etiket": 1,
+    "yapay_dedi": 1.0,
+    "yapay_dedi_0.5": 1.0
+   },
+   "hdrplus_cal": {
+    "n": 149,
+    "etiket": 0,
+    "yapay_dedi": 0.48322147651006714,
+    "yapay_dedi_0.5": 0.48322147651006714
+   },
+   "hf_aurora-20-1-25": {
+    "n": 17,
+    "etiket": 1,
+    "yapay_dedi": 0.8235294117647058,
+    "yapay_dedi_0.5": 0.8235294117647058
+   },
+   "hf_ernie-image": {
+    "n": 9,
+    "etiket": 1,
+    "yapay_dedi": 1.0,
+    "yapay_dedi_0.5": 1.0
+   },
+   "hf_ernie-image-turbo": {
+    "n": 31,
+    "etiket": 1,
+    "yapay_dedi": 0.8709677419354839,
+    "yapay_dedi_0.5": 0.8709677419354839
+   },
+   "hf_flux.2-klein-9b": {
+    "n": 344,
+    "etiket": 1,
+    "yapay_dedi": 0.10755813953488372,
+    "yapay_dedi_0.5": 0.10755813953488372
+   },
+   "hf_frames-23-1-25": {
+    "n": 8,
+    "etiket": 1,
+    "yapay_dedi": 0.75,
+    "yapay_dedi_0.5": 0.75
+   },
+   "hf_gpt-image-1.5": {
+    "n": 216,
+    "etiket": 1,
+    "yapay_dedi": 0.8611111111111112,
+    "yapay_dedi_0.5": 0.8611111111111112
+   },
+   "hf_gpt-image-2": {
+    "n": 22,
+    "etiket": 1,
+    "yapay_dedi": 0.5454545454545454,
+    "yapay_dedi_0.5": 0.5454545454545454
+   },
+   "hf_halfmoon-4-4-25": {
+    "n": 9,
+    "etiket": 1,
+    "yapay_dedi": 1.0,
+    "yapay_dedi_0.5": 1.0
+   },
+   "hf_ideogram-2.0": {
+    "n": 9,
+    "etiket": 1,
+    "yapay_dedi": 1.0,
+    "yapay_dedi_0.5": 1.0
+   },
+   "hf_illustrious": {
+    "n": 291,
+    "etiket": 1,
+    "yapay_dedi": 0.9484536082474226,
+    "yapay_dedi_0.5": 0.9484536082474226
+   },
+   "hf_lumina-17-2-25": {
+    "n": 20,
+    "etiket": 1,
+    "yapay_dedi": 0.95,
+    "yapay_dedi_0.5": 0.95
+   },
+   "hf_midjourney-7": {
+    "n": 123,
+    "etiket": 1,
+    "yapay_dedi": 0.943089430894309,
+    "yapay_dedi_0.5": 0.943089430894309
+   },
+   "hf_nano-banana-pro": {
+    "n": 11,
+    "etiket": 1,
+    "yapay_dedi": 0.9090909090909091,
+    "yapay_dedi_0.5": 0.9090909090909091
+   },
+   "hf_recraft-v2": {
+    "n": 8,
+    "etiket": 1,
+    "yapay_dedi": 0.875,
+    "yapay_dedi_0.5": 0.875
+   },
+   "hf_recraft-v3": {
+    "n": 32,
+    "etiket": 1,
+    "yapay_dedi": 0.875,
+    "yapay_dedi_0.5": 0.875
+   },
+   "hf_seedream-v5.0": {
+    "n": 11,
+    "etiket": 1,
+    "yapay_dedi": 0.8181818181818182,
+    "yapay_dedi_0.5": 0.8181818181818182
+   },
+   "hf_sora-2": {
+    "n": 25,
+    "etiket": 1,
+    "yapay_dedi": 0.68,
+    "yapay_dedi_0.5": 0.68
+   },
+   "hf_veo-3": {
+    "n": 75,
+    "etiket": 1,
+    "yapay_dedi": 0.8666666666666667,
+    "yapay_dedi_0.5": 0.8666666666666667
+   },
+   "hf_wan-video-2.5": {
+    "n": 34,
+    "etiket": 1,
+    "yapay_dedi": 0.9411764705882353,
+    "yapay_dedi_0.5": 0.9411764705882353
+   },
+   "hf_z-image-turbo": {
+    "n": 478,
+    "etiket": 1,
+    "yapay_dedi": 0.797071129707113,
+    "yapay_dedi_0.5": 0.797071129707113
+   },
+   "openfake_val_fake": {
+    "n": 795,
+    "etiket": 1,
+    "yapay_dedi": 0.909433962264151,
+    "yapay_dedi_0.5": 0.909433962264151
+   },
+   "openfake_val_real": {
+    "n": 801,
+    "etiket": 0,
+    "yapay_dedi": 0.08239700374531835,
+    "yapay_dedi_0.5": 0.08239700374531835
+   }
+  },
+  "yakalama": {
+   "gemini_chatgpt": 1.0,
+   "openfake_val_fake": 0.909433962264151,
+   "hf_cal_fake": 0.7157360406091371
+  },
+  "birincil": 0.8750566676244294,
+  "telefon_yanlis_yapay": 0.5615763546798029,
+  "telefon_yanlis_yapay_caprazli": 0.15827023878858473,
+  "auc_telefon_vs_yapay": 0.7266484978410266,
+  "auc_tum_cal": 0.8815412785236585,
+  "cihaz_yanlis_yapay": {
+   "Google Nexus 5": 0.49019607843137253,
+   "Google Nexus 5X": 0.46808510638297873,
+   "Samsung Galaxy A17": 0.7777777777777778
+  },
+  "boyut": {
+   "spearman_skor_kisa_kenar_gercek": 0.6664400508347863,
+   "spearman_skor_kisa_kenar_yapay": -0.19669438653030102,
+   "telefon_mp_dilimleri": {
+    "0-8MP": {
+     "n": 2,
+     "yanlis_yapay": 0.5
+    },
+    "8-13MP": {
+     "n": 201,
+     "yanlis_yapay": 0.5621890547263682
+    },
+    "13-60MP": {
+     "n": 0,
+     "yanlis_yapay": null
+    },
+    "60-ustMP": {
+     "n": 0,
+     "yanlis_yapay": null
+    }
+   }
+  },
+  "dengeli_bu_esikte": {
+   "gercek_dogru_cihaz_esit": 0.421313679135957,
+   "ort_yakalama": 0.8750566676244294,
+   "dengeli_dogruluk": 0.6481851733801932
+  }
+ },
+ "v2_onislem_yalniz_esik_ayari": {
+  "esik": 0.7278382182121277,
+  "esik_kaynagi": "kalibrasyon telefon gerçekleri, cihaz ağırlıklı %90 yüzdelik",
+  "gruplar": {
+   "chatgpt": {
+    "n": 1,
+    "etiket": 1,
+    "yapay_dedi": 1.0,
+    "yapay_dedi_0.5": 1.0
+   },
+   "dalle3": {
+    "n": 25,
+    "etiket": 1,
+    "yapay_dedi": 0.08,
+    "yapay_dedi_0.5": 0.44
+   },
+   "galaxy_a17": {
+    "n": 54,
+    "etiket": 0,
+    "yapay_dedi": 0.24074074074074073,
+    "yapay_dedi_0.5": 0.7777777777777778
+   },
+   "gemini": {
+    "n": 23,
+    "etiket": 1,
+    "yapay_dedi": 0.9130434782608695,
+    "yapay_dedi_0.5": 1.0
+   },
+   "hdrplus_cal": {
+    "n": 149,
+    "etiket": 0,
+    "yapay_dedi": 0.026845637583892617,
+    "yapay_dedi_0.5": 0.48322147651006714
+   },
+   "hf_aurora-20-1-25": {
+    "n": 17,
+    "etiket": 1,
+    "yapay_dedi": 0.47058823529411764,
+    "yapay_dedi_0.5": 0.8235294117647058
+   },
+   "hf_ernie-image": {
+    "n": 9,
+    "etiket": 1,
+    "yapay_dedi": 0.7777777777777778,
+    "yapay_dedi_0.5": 1.0
+   },
+   "hf_ernie-image-turbo": {
+    "n": 31,
+    "etiket": 1,
+    "yapay_dedi": 0.5161290322580645,
+    "yapay_dedi_0.5": 0.8709677419354839
+   },
+   "hf_flux.2-klein-9b": {
+    "n": 344,
+    "etiket": 1,
+    "yapay_dedi": 0.020348837209302327,
+    "yapay_dedi_0.5": 0.10755813953488372
+   },
+   "hf_frames-23-1-25": {
+    "n": 8,
+    "etiket": 1,
+    "yapay_dedi": 0.125,
+    "yapay_dedi_0.5": 0.75
+   },
+   "hf_gpt-image-1.5": {
+    "n": 216,
+    "etiket": 1,
+    "yapay_dedi": 0.5231481481481481,
+    "yapay_dedi_0.5": 0.8611111111111112
+   },
+   "hf_gpt-image-2": {
+    "n": 22,
+    "etiket": 1,
+    "yapay_dedi": 0.09090909090909091,
+    "yapay_dedi_0.5": 0.5454545454545454
+   },
+   "hf_halfmoon-4-4-25": {
+    "n": 9,
+    "etiket": 1,
+    "yapay_dedi": 0.5555555555555556,
+    "yapay_dedi_0.5": 1.0
+   },
+   "hf_ideogram-2.0": {
+    "n": 9,
+    "etiket": 1,
+    "yapay_dedi": 0.8888888888888888,
+    "yapay_dedi_0.5": 1.0
+   },
+   "hf_illustrious": {
+    "n": 291,
+    "etiket": 1,
+    "yapay_dedi": 0.7560137457044673,
+    "yapay_dedi_0.5": 0.9484536082474226
+   },
+   "hf_lumina-17-2-25": {
+    "n": 20,
+    "etiket": 1,
+    "yapay_dedi": 0.8,
+    "yapay_dedi_0.5": 0.95
+   },
+   "hf_midjourney-7": {
+    "n": 123,
+    "etiket": 1,
+    "yapay_dedi": 0.7886178861788617,
+    "yapay_dedi_0.5": 0.943089430894309
+   },
+   "hf_nano-banana-pro": {
+    "n": 11,
+    "etiket": 1,
+    "yapay_dedi": 0.6363636363636364,
+    "yapay_dedi_0.5": 0.9090909090909091
+   },
+   "hf_recraft-v2": {
+    "n": 8,
+    "etiket": 1,
+    "yapay_dedi": 0.5,
+    "yapay_dedi_0.5": 0.875
+   },
+   "hf_recraft-v3": {
+    "n": 32,
+    "etiket": 1,
+    "yapay_dedi": 0.625,
+    "yapay_dedi_0.5": 0.875
+   },
+   "hf_seedream-v5.0": {
+    "n": 11,
+    "etiket": 1,
+    "yapay_dedi": 0.45454545454545453,
+    "yapay_dedi_0.5": 0.8181818181818182
+   },
+   "hf_sora-2": {
+    "n": 25,
+    "etiket": 1,
+    "yapay_dedi": 0.28,
+    "yapay_dedi_0.5": 0.68
+   },
+   "hf_veo-3": {
+    "n": 75,
+    "etiket": 1,
+    "yapay_dedi": 0.3466666666666667,
+    "yapay_dedi_0.5": 0.8666666666666667
+   },
+   "hf_wan-video-2.5": {
+    "n": 34,
+    "etiket": 1,
+    "yapay_dedi": 0.6176470588235294,
+    "yapay_dedi_0.5": 0.9411764705882353
+   },
+   "hf_z-image-turbo": {
+    "n": 478,
+    "etiket": 1,
+    "yapay_dedi": 0.40794979079497906,
+    "yapay_dedi_0.5": 0.797071129707113
+   },
+   "openfake_val_fake": {
+    "n": 795,
+    "etiket": 1,
+    "yapay_dedi": 0.6779874213836478,
+    "yapay_dedi_0.5": 0.909433962264151
+   },
+   "openfake_val_real": {
+    "n": 801,
+    "etiket": 0,
+    "yapay_dedi": 0.0149812734082397,
+    "yapay_dedi_0.5": 0.08239700374531835
+   }
+  },
+  "yakalama": {
+   "gemini_chatgpt": 0.9166666666666666,
+   "openfake_val_fake": 0.6779874213836478,
+   "hf_cal_fake": 0.4427523970671179
+  },
+  "birincil": 0.679135495039144,
+  "telefon_yanlis_yapay": 0.08374384236453201,
+  "telefon_yanlis_yapay_caprazli": 0.15827023878858473,
+  "auc_telefon_vs_yapay": 0.7266484978410266,
+  "auc_tum_cal": 0.8815412785236585,
+  "cihaz_yanlis_yapay": {
+   "Google Nexus 5": 0.029411764705882353,
+   "Google Nexus 5X": 0.02127659574468085,
+   "Samsung Galaxy A17": 0.24074074074074073
+  },
+  "yalniz_galaxy": {
+   "esik": 0.7855456650257111,
+   "yakalama": {
+    "gemini_chatgpt": 0.8333333333333334,
+    "openfake_val_fake": 0.5962264150943396,
+    "hf_cal_fake": 0.36097010716300054
+   }
+  },
+  "boyut": {
+   "spearman_skor_kisa_kenar_gercek": 0.6664400508347863,
+   "spearman_skor_kisa_kenar_yapay": -0.19669438653030102,
+   "telefon_mp_dilimleri": {
+    "0-8MP": {
+     "n": 2,
+     "yanlis_yapay": 0.0
+    },
+    "8-13MP": {
+     "n": 201,
+     "yanlis_yapay": 0.0845771144278607
+    },
+    "13-60MP": {
+     "n": 0,
+     "yanlis_yapay": null
+    },
+    "60-ustMP": {
+     "n": 0,
+     "yanlis_yapay": null
+    }
+   }
+  },
+  "dengeli_bu_esikte": {
+   "gercek_dogru_cihaz_esit": 0.9028569662695652,
+   "ort_yakalama": 0.679135495039144,
+   "dengeli_dogruluk": 0.7909962306543546
+  },
+  "dengeli": {
+   "esik": 0.7434066943824291,
+   "dengeli_dogruluk": 0.7994877426305265,
+   "dengeli_dogruluk_caprazli": 0.7848053751007762,
+   "gercek_dogru_cihaz_esit": 0.9337211638004295,
+   "ort_yakalama": 0.6652543214606236,
+   "cihaz_gercek_dogru": {
+    "Google Nexus 5": 0.9705882352941176,
+    "Google Nexus 5X": 0.9787234042553191,
+    "Samsung Galaxy A17": 0.8518518518518519
+   },
+   "yakalama": {
+    "gemini_chatgpt": 0.9166666666666666,
+    "openfake_val_fake": 0.6515723270440251,
+    "hf_cal_fake": 0.4275239706711788
+   },
+   "yapay_dedi_grup": {
+    "chatgpt": 1.0,
+    "dalle3": 0.08,
+    "galaxy_a17": 0.14814814814814814,
+    "gemini": 0.9130434782608695,
+    "hdrplus_cal": 0.026845637583892617,
+    "hf_aurora-20-1-25": 0.4117647058823529,
+    "hf_ernie-image": 0.7777777777777778,
+    "hf_ernie-image-turbo": 0.5161290322580645,
+    "hf_flux.2-klein-9b": 0.01744186046511628,
+    "hf_frames-23-1-25": 0.125,
+    "hf_gpt-image-1.5": 0.5138888888888888,
+    "hf_gpt-image-2": 0.09090909090909091,
+    "hf_halfmoon-4-4-25": 0.4444444444444444,
+    "hf_ideogram-2.0": 0.7777777777777778,
+    "hf_illustrious": 0.7422680412371134,
+    "hf_lumina-17-2-25": 0.75,
+    "hf_midjourney-7": 0.7723577235772358,
+    "hf_nano-banana-pro": 0.6363636363636364,
+    "hf_recraft-v2": 0.5,
+    "hf_recraft-v3": 0.59375,
+    "hf_seedream-v5.0": 0.45454545454545453,
+    "hf_sora-2": 0.28,
+    "hf_veo-3": 0.30666666666666664,
+    "hf_wan-video-2.5": 0.6176470588235294,
+    "hf_z-image-turbo": 0.38702928870292885,
+    "openfake_val_fake": 0.6515723270440251,
+    "openfake_val_real": 0.0149812734082397
+   },
+   "boyut": {
+    "spearman_skor_kisa_kenar_gercek": 0.6664400508347863,
+    "spearman_skor_kisa_kenar_yapay": -0.19669438653030102,
+    "telefon_mp_dilimleri": {
+     "0-8MP": {
+      "n": 2,
+      "yanlis_yapay": 0.0
+     },
+     "8-13MP": {
+      "n": 201,
+      "yanlis_yapay": 0.05970149253731343
+     },
+     "13-60MP": {
+      "n": 0,
+      "yanlis_yapay": null
+     },
+     "60-ustMP": {
+      "n": 0,
+      "yanlis_yapay": null
+     }
+    }
+   }
+  },
+  "ana": 0.7848053751007762
+ }
+}

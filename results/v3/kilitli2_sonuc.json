@@ -1,0 +1,611 @@
+{
+ "model": "clipft_l14_l4",
+ "model_sha256": "57b6e0b4015918fe177622c7bcaa856ca633c64e0be314fd8c79ecbd49763330",
+ "zaman": "2026-12-04T20:37:55",
+ "esik": 0.20197141662240028,
+ "n_gercek": 52,
+ "n_yapay": 52,
+ "genel": {
+  "dengeli": 0.5673076923076923,
+  "gercek_dogru": 0.1346153846153846,
+  "yakalama": 1.0,
+  "auc": 0.9367603550295858
+ },
+ "wilson": {
+  "gercek_dogru": [
+   0.06676881669032911,
+   0.25273320275407984
+  ],
+  "yakalama": [
+   0.9312077628655455,
+   1.0
+  ]
+ },
+ "bootstrap_95": {
+  "dengeli": [
+   0.5288461538461539,
+   0.6153846153846154
+  ],
+  "auc": [
+   0.8890532544378698,
+   0.9744822485207101
+  ]
+ },
+ "karisiklik": {
+  "gercek->gercek": 7,
+  "gercek->yapay": 45,
+  "yapay->yapay": 52,
+  "yapay->gercek": 0
+ },
+ "alt_gruplar": {
+  "kayit_yolu": {
+   "bilgisayar (EXIF yok)": {
+    "n": 26,
+    "dogru": 26,
+    "oran": 1.0,
+    "wilson": [
+     0.871271076371412,
+     1.0
+    ],
+    "ortanca_puan": 0.7506402134895325,
+    "auc_tum_gerceklere_karsi": 0.9363905325443788
+   },
+   "telefon (EXIF)": {
+    "n": 26,
+    "dogru": 26,
+    "oran": 1.0,
+    "wilson": [
+     0.871271076371412,
+     1.0
+    ],
+    "ortanca_puan": 0.7287231981754303,
+    "auc_tum_gerceklere_karsi": 0.937130177514793
+   }
+  },
+  "cozunurluk": {
+   "~1 MP": {
+    "n": 21,
+    "dogru": 21,
+    "oran": 1.0,
+    "wilson": [
+     0.8453609790128563,
+     1.0
+    ],
+    "ortanca_puan": 0.7293059229850769,
+    "auc_tum_gerceklere_karsi": 0.9203296703296703
+   },
+   "~4 MP": {
+    "n": 31,
+    "dogru": 31,
+    "oran": 1.0,
+    "wilson": [
+     0.889744602991977,
+     1.0
+    ],
+    "ortanca_puan": 0.7385320663452148,
+    "auc_tum_gerceklere_karsi": 0.9478908188585607
+   }
+  },
+  "kayit_yolu_x_cozunurluk": {
+   "bilgisayar (EXIF yok) / ~1 MP": {
+    "n": 1,
+    "dogru": 1,
+    "oran": 1.0,
+    "wilson": [
+     0.2065493117918027,
+     1.0
+    ],
+    "ortanca_puan": 0.2834221422672272,
+    "auc_tum_gerceklere_karsi": 0.40384615384615385
+   },
+   "bilgisayar (EXIF yok) / ~4 MP": {
+    "n": 25,
+    "dogru": 25,
+    "oran": 1.0,
+    "wilson": [
+     0.866807747239609,
+     1.0
+    ],
+    "ortanca_puan": 0.7627483606338501,
+    "auc_tum_gerceklere_karsi": 0.9576923076923076
+   },
+   "telefon (EXIF) / ~1 MP": {
+    "n": 20,
+    "dogru": 20,
+    "oran": 1.0,
+    "wilson": [
+     0.8388748398148705,
+     1.0
+    ],
+    "ortanca_puan": 0.7350566685199738,
+    "auc_tum_gerceklere_karsi": 0.9461538461538461
+   },
+   "telefon (EXIF) / ~4 MP": {
+    "n": 6,
+    "dogru": 6,
+    "oran": 1.0,
+    "wilson": [
+     0.6096657083436265,
+     1.0
+    ],
+    "ortanca_puan": 0.6792466938495636,
+    "auc_tum_gerceklere_karsi": 0.9070512820512822
+   }
+  },
+  "gercek_boyut": {
+   "16320x12288 (yön birleşik)": {
+    "n": 4,
+    "dogru": 0,
+    "oran": 0.0,
+    "wilson": [
+     0.0,
+     0.4898908403969213
+    ],
+    "ortanca_puan": 0.2779693081974983
+   },
+   "3072x3072 (yön birleşik)": {
+    "n": 1,
+    "dogru": 0,
+    "oran": 0.0,
+    "wilson": [
+     0.0,
+     0.7934506882081973
+    ],
+    "ortanca_puan": 0.24276481568813324
+   },
+   "3264x2448 (yön birleşik)": {
+    "n": 2,
+    "dogru": 2,
+    "oran": 1.0,
+    "wilson": [
+     0.3423802239546494,
+     1.0
+    ],
+    "ortanca_puan": 0.07976783812046051
+   },
+   "4000x3000 (yön birleşik)": {
+    "n": 45,
+    "dogru": 5,
+    "oran": 0.1111111111111111,
+    "wilson": [
+     0.048404717639364256,
+     0.23499097115314704
+    ],
+    "ortanca_puan": 0.3280085623264313
+   }
+  },
+  "gercek_model": {
+   "2303CRA44A": {
+    "n": 47,
+    "dogru": 7,
+    "oran": 0.14893617021276595,
+    "wilson": [
+     0.07406719956120218,
+     0.27685622541273525
+    ],
+    "ortanca_puan": 0.32003670930862427
+   },
+   "23117RA68G": {
+    "n": 5,
+    "dogru": 0,
+    "oran": 0.0,
+    "wilson": [
+     0.0,
+     0.43448246865939283
+    ],
+    "ortanca_puan": 0.24339909851551056
+   }
+  }
+ },
+ "eslesmis_cift_yapay_buyuk": {
+  "n": 52,
+  "oran": 0.9615384615384616
+ },
+ "yanlis": [
+  {
+   "dosya": "IMG_20261101_142722.jpg",
+   "sinif": "gercek",
+   "istek_no": 41,
+   "puan": 0.2110740840435028,
+   "boyut": "3000x4000",
+   "kayit_yolu": "",
+   "mp_grup": ""
+  },
+  {
+   "dosya": "IMG_20261101_142828.jpg",
+   "sinif": "gercek",
+   "istek_no": 43,
+   "puan": 0.21535849571228027,
+   "boyut": "12288x16320",
+   "kayit_yolu": "",
+   "mp_grup": ""
+  },
+  {
+   "dosya": "IMG_20261101_114248.jpg",
+   "sinif": "gercek",
+   "istek_no": 2,
+   "puan": 0.21644245088100433,
+   "boyut": "4000x3000",
+   "kayit_yolu": "",
+   "mp_grup": ""
+  },
+  {
+   "dosya": "IMG_20261101_114707.jpg",
+   "sinif": "gercek",
+   "istek_no": 5,
+   "puan": 0.21842998266220093,
+   "boyut": "4000x3000",
+   "kayit_yolu": "",
+   "mp_grup": ""
+  },
+  {
+   "dosya": "IMG_20261101_143100.jpg",
+   "sinif": "gercek",
+   "istek_no": 46,
+   "puan": 0.22049371898174286,
+   "boyut": "3000x4000",
+   "kayit_yolu": "",
+   "mp_grup": ""
+  },
+  {
+   "dosya": "IMG_20261101_130017.jpg",
+   "sinif": "gercek",
+   "istek_no": 28,
+   "puan": 0.22482329607009888,
+   "boyut": "3000x4000",
+   "kayit_yolu": "",
+   "mp_grup": ""
+  },
+  {
+   "dosya": "IMG_20261101_144116.jpg",
+   "sinif": "gercek",
+   "istek_no": 52,
+   "puan": 0.24276481568813324,
+   "boyut": "3072x3072",
+   "kayit_yolu": "",
+   "mp_grup": ""
+  },
+  {
+   "dosya": "IMG_20261101_143156.jpg",
+   "sinif": "gercek",
+   "istek_no": 49,
+   "puan": 0.24339909851551056,
+   "boyut": "16320x12288",
+   "kayit_yolu": "",
+   "mp_grup": ""
+  },
+  {
+   "dosya": "IMG_20261101_125558.jpg",
+   "sinif": "gercek",
+   "istek_no": 15,
+   "puan": 0.24446280300617218,
+   "boyut": "3000x4000",
+   "kayit_yolu": "",
+   "mp_grup": ""
+  },
+  {
+   "dosya": "IMG_20261101_142806.jpg",
+   "sinif": "gercek",
+   "istek_no": 42,
+   "puan": 0.2537482678890228,
+   "boyut": "4000x3000",
+   "kayit_yolu": "",
+   "mp_grup": ""
+  },
+  {
+   "dosya": "IMG_20261101_130018.jpg",
+   "sinif": "gercek",
+   "istek_no": 29,
+   "puan": 0.2588965594768524,
+   "boyut": "3000x4000",
+   "kayit_yolu": "",
+   "mp_grup": ""
+  },
+  {
+   "dosya": "IMG_20261101_114611.jpg",
+   "sinif": "gercek",
+   "istek_no": 3,
+   "puan": 0.26448148488998413,
+   "boyut": "4000x3000",
+   "kayit_yolu": "",
+   "mp_grup": ""
+  },
+  {
+   "dosya": "IMG_20261101_125934.jpg",
+   "sinif": "gercek",
+   "istek_no": 26,
+   "puan": 0.27000704407691956,
+   "boyut": "4000x3000",
+   "kayit_yolu": "",
+   "mp_grup": ""
+  },
+  {
+   "dosya": "IMG_20261101_130132.jpg",
+   "sinif": "gercek",
+   "istek_no": 34,
+   "puan": 0.2713049352169037,
+   "boyut": "3000x4000",
+   "kayit_yolu": "",
+   "mp_grup": ""
+  },
+  {
+   "dosya": "IMG_20261101_125938.jpg",
+   "sinif": "gercek",
+   "istek_no": 27,
+   "puan": 0.2870539724826813,
+   "boyut": "4000x3000",
+   "kayit_yolu": "",
+   "mp_grup": ""
+  },
+  {
+   "dosya": "IMG_20261101_143127.jpg",
+   "sinif": "gercek",
+   "istek_no": 47,
+   "puan": 0.2876681387424469,
+   "boyut": "4000x3000",
+   "kayit_yolu": "",
+   "mp_grup": ""
+  },
+  {
+   "dosya": "IMG_20261101_143213.jpg",
+   "sinif": "gercek",
+   "istek_no": 51,
+   "puan": 0.2880793809890747,
+   "boyut": "4000x3000",
+   "kayit_yolu": "",
+   "mp_grup": ""
+  },
+  {
+   "dosya": "IMG_20261101_143128.jpg",
+   "sinif": "gercek",
+   "istek_no": 48,
+   "puan": 0.30073514580726624,
+   "boyut": "4000x3000",
+   "kayit_yolu": "",
+   "mp_grup": ""
+  },
+  {
+   "dosya": "IMG_20261101_125718.jpg",
+   "sinif": "gercek",
+   "istek_no": 19,
+   "puan": 0.309704065322876,
+   "boyut": "3000x4000",
+   "kayit_yolu": "",
+   "mp_grup": ""
+  },
+  {
+   "dosya": "IMG_20261101_142831.jpg",
+   "sinif": "gercek",
+   "istek_no": 44,
+   "puan": 0.3125395178794861,
+   "boyut": "12288x16320",
+   "kayit_yolu": "",
+   "mp_grup": ""
+  },
+  {
+   "dosya": "IMG_20261101_130050.jpg",
+   "sinif": "gercek",
+   "istek_no": 30,
+   "puan": 0.32003670930862427,
+   "boyut": "4000x3000",
+   "kayit_yolu": "",
+   "mp_grup": ""
+  },
+  {
+   "dosya": "IMG_20261101_114704.jpg",
+   "sinif": "gercek",
+   "istek_no": 4,
+   "puan": 0.3280085623264313,
+   "boyut": "4000x3000",
+   "kayit_yolu": "",
+   "mp_grup": ""
+  },
+  {
+   "dosya": "IMG_20261101_143207.jpg",
+   "sinif": "gercek",
+   "istek_no": 50,
+   "puan": 0.33161842823028564,
+   "boyut": "16320x12288",
+   "kayit_yolu": "",
+   "mp_grup": ""
+  },
+  {
+   "dosya": "IMG_20261101_125519.jpg",
+   "sinif": "gercek",
+   "istek_no": 13,
+   "puan": 0.33834829926490784,
+   "boyut": "3000x4000",
+   "kayit_yolu": "",
+   "mp_grup": ""
+  },
+  {
+   "dosya": "IMG_20261101_115353.jpg",
+   "sinif": "gercek",
+   "istek_no": 9,
+   "puan": 0.3459699749946594,
+   "boyut": "4000x3000",
+   "kayit_yolu": "",
+   "mp_grup": ""
+  },
+  {
+   "dosya": "IMG_20261101_130105.jpg",
+   "sinif": "gercek",
+   "istek_no": 32,
+   "puan": 0.3548855483531952,
+   "boyut": "4000x3000",
+   "kayit_yolu": "",
+   "mp_grup": ""
+  },
+  {
+   "dosya": "IMG_20261101_125739.jpg",
+   "sinif": "gercek",
+   "istek_no": 22,
+   "puan": 0.3563537001609802,
+   "boyut": "3000x4000",
+   "kayit_yolu": "",
+   "mp_grup": ""
+  },
+  {
+   "dosya": "IMG_20261101_130055.jpg",
+   "sinif": "gercek",
+   "istek_no": 31,
+   "puan": 0.3755209743976593,
+   "boyut": "3000x4000",
+   "kayit_yolu": "",
+   "mp_grup": ""
+  },
+  {
+   "dosya": "IMG_20261101_124634.jpg",
+   "sinif": "gercek",
+   "istek_no": 11,
+   "puan": 0.3965751826763153,
+   "boyut": "4000x3000",
+   "kayit_yolu": "",
+   "mp_grup": ""
+  },
+  {
+   "dosya": "IMG_20261101_125625.jpg",
+   "sinif": "gercek",
+   "istek_no": 17,
+   "puan": 0.40800750255584717,
+   "boyut": "4000x3000",
+   "kayit_yolu": "",
+   "mp_grup": ""
+  },
+  {
+   "dosya": "IMG_20261101_125830.jpg",
+   "sinif": "gercek",
+   "istek_no": 24,
+   "puan": 0.4426952302455902,
+   "boyut": "4000x3000",
+   "kayit_yolu": "",
+   "mp_grup": ""
+  },
+  {
+   "dosya": "IMG_20261101_125618.jpg",
+   "sinif": "gercek",
+   "istek_no": 16,
+   "puan": 0.4501584470272064,
+   "boyut": "4000x3000",
+   "kayit_yolu": "",
+   "mp_grup": ""
+  },
+  {
+   "dosya": "IMG_20261101_140915.jpg",
+   "sinif": "gercek",
+   "istek_no": 40,
+   "puan": 0.45076560974121094,
+   "boyut": "4000x3000",
+   "kayit_yolu": "",
+   "mp_grup": ""
+  },
+  {
+   "dosya": "IMG_20261101_130108.jpg",
+   "sinif": "gercek",
+   "istek_no": 33,
+   "puan": 0.47710472345352173,
+   "boyut": "4000x3000",
+   "kayit_yolu": "",
+   "mp_grup": ""
+  },
+  {
+   "dosya": "IMG_20261101_125732.jpg",
+   "sinif": "gercek",
+   "istek_no": 21,
+   "puan": 0.47989422082901,
+   "boyut": "3000x4000",
+   "kayit_yolu": "",
+   "mp_grup": ""
+  },
+  {
+   "dosya": "IMG_20261101_124616.jpg",
+   "sinif": "gercek",
+   "istek_no": 10,
+   "puan": 0.4959390461444855,
+   "boyut": "3000x4000",
+   "kayit_yolu": "",
+   "mp_grup": ""
+  },
+  {
+   "dosya": "IMG_20261101_130444.jpg",
+   "sinif": "gercek",
+   "istek_no": 37,
+   "puan": 0.5071579813957214,
+   "boyut": "4000x3000",
+   "kayit_yolu": "",
+   "mp_grup": ""
+  },
+  {
+   "dosya": "IMG_20261101_125505.jpg",
+   "sinif": "gercek",
+   "istek_no": 12,
+   "puan": 0.5115723013877869,
+   "boyut": "3000x4000",
+   "kayit_yolu": "",
+   "mp_grup": ""
+  },
+  {
+   "dosya": "IMG_20261101_130242.jpg",
+   "sinif": "gercek",
+   "istek_no": 36,
+   "puan": 0.5123962759971619,
+   "boyut": "4000x3000",
+   "kayit_yolu": "",
+   "mp_grup": ""
+  },
+  {
+   "dosya": "IMG_20261101_130445.jpg",
+   "sinif": "gercek",
+   "istek_no": 38,
+   "puan": 0.5203264355659485,
+   "boyut": "4000x3000",
+   "kayit_yolu": "",
+   "mp_grup": ""
+  },
+  {
+   "dosya": "IMG_20261101_140912.jpg",
+   "sinif": "gercek",
+   "istek_no": 39,
+   "puan": 0.5346314311027527,
+   "boyut": "4000x3000",
+   "kayit_yolu": "",
+   "mp_grup": ""
+  },
+  {
+   "dosya": "IMG_20261101_130144.jpg",
+   "sinif": "gercek",
+   "istek_no": 35,
+   "puan": 0.5534794926643372,
+   "boyut": "4000x3000",
+   "kayit_yolu": "",
+   "mp_grup": ""
+  },
+  {
+   "dosya": "IMG_20261101_125639.jpg",
+   "sinif": "gercek",
+   "istek_no": 18,
+   "puan": 0.5583964586257935,
+   "boyut": "4000x3000",
+   "kayit_yolu": "",
+   "mp_grup": ""
+  },
+  {
+   "dosya": "IMG_20261101_125752.jpg",
+   "sinif": "gercek",
+   "istek_no": 23,
+   "puan": 0.5647233128547668,
+   "boyut": "4000x3000",
+   "kayit_yolu": "",
+   "mp_grup": ""
+  },
+  {
+   "dosya": "IMG_20261101_125844.jpg",
+   "sinif": "gercek",
+   "istek_no": 25,
+   "puan": 0.6490029096603394,
+   "boyut": "4000x3000",
+   "kayit_yolu": "",
+   "mp_grup": ""
+  }
+ ]
+}

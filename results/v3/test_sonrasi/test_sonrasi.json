@@ -1,0 +1,841 @@
+{
+ "etiket": "TEST SONRASI, KEŞİF AMAÇLI",
+ "dagilim": {
+  "Kal. gerçek: Samsung Galaxy A17": {
+   "n": 54,
+   "ortanca": 0.054791636765003204,
+   "esik_ustu_oran": 0.09259259259259259,
+   "c10": 0.00887134959921241,
+   "c90": 0.19961402118206023
+  },
+  "Kal. gerçek: Google Nexus 5": {
+   "n": 102,
+   "ortanca": 0.000984415499260649,
+   "esik_ustu_oran": 0.0,
+   "c10": 8.88019938429352e-05,
+   "c90": 0.03745963573455811
+  },
+  "Kal. gerçek: Google Nexus 5X": {
+   "n": 47,
+   "ortanca": 0.0015869589988142252,
+   "esik_ustu_oran": 0.0,
+   "c10": 0.00014816940820310266,
+   "c90": 0.012464880198240274
+  },
+  "Kal. yapay: Gemini/ChatGPT": {
+   "n": 24,
+   "ortanca": 0.352664589881897,
+   "esik_ustu_oran": 0.7083333333333334,
+   "c10": 0.012772592250257734,
+   "c90": 0.6984336197376251
+  },
+  "Kal. yapay: OpenFake": {
+   "n": 795,
+   "ortanca": 0.9423916339874268,
+   "esik_ustu_oran": 0.9937106918238994,
+   "c10": 0.6416195034980774,
+   "c90": 0.9982211112976074
+  },
+  "Kal. yapay: HF yeni üreticiler": {
+   "n": 1773,
+   "ortanca": 0.8987557888031006,
+   "esik_ustu_oran": 0.9368302312464749,
+   "c10": 0.3092801332473755,
+   "c90": 0.9995321989059448
+  },
+  "Kilitli2 gerçek: 2303CRA44A": {
+   "n": 47,
+   "ortanca": 0.320037,
+   "esik_ustu_oran": 0.851063829787234,
+   "c10": 0.1723906,
+   "c90": 0.526048
+  },
+  "Kilitli2 gerçek: 23117RA68G": {
+   "n": 5,
+   "ortanca": 0.243399,
+   "esik_ustu_oran": 1.0,
+   "c10": 0.2263208,
+   "c90": 0.3239868
+  },
+  "Kilitli2 yapay: Gemini": {
+   "n": 52,
+   "ortanca": 0.7376849999999999,
+   "esik_ustu_oran": 1.0,
+   "c10": 0.4722311,
+   "c90": 0.9359067
+  }
+ },
+ "kilitli2_tarama_en_iyi": {
+  "esik": 0.46,
+  "gercek_dogru": 0.7692307692307693,
+  "yakalama": 0.9230769230769231,
+  "dengeli": 0.8461538461538463
+ },
+ "kilitli2_auc": 0.9367603550295858,
+ "kilitli2_tarama": [
+  {
+   "esik": 0.05,
+   "gercek_dogru": 0.0,
+   "yakalama": 1.0,
+   "dengeli": 0.5
+  },
+  {
+   "esik": 0.06,
+   "gercek_dogru": 0.0,
+   "yakalama": 1.0,
+   "dengeli": 0.5
+  },
+  {
+   "esik": 0.07,
+   "gercek_dogru": 0.0,
+   "yakalama": 1.0,
+   "dengeli": 0.5
+  },
+  {
+   "esik": 0.08,
+   "gercek_dogru": 0.038461538461538464,
+   "yakalama": 1.0,
+   "dengeli": 0.5192307692307693
+  },
+  {
+   "esik": 0.09,
+   "gercek_dogru": 0.057692307692307696,
+   "yakalama": 1.0,
+   "dengeli": 0.5288461538461539
+  },
+  {
+   "esik": 0.1,
+   "gercek_dogru": 0.057692307692307696,
+   "yakalama": 1.0,
+   "dengeli": 0.5288461538461539
+  },
+  {
+   "esik": 0.11,
+   "gercek_dogru": 0.057692307692307696,
+   "yakalama": 1.0,
+   "dengeli": 0.5288461538461539
+  },
+  {
+   "esik": 0.12,
+   "gercek_dogru": 0.057692307692307696,
+   "yakalama": 1.0,
+   "dengeli": 0.5288461538461539
+  },
+  {
+   "esik": 0.13,
+   "gercek_dogru": 0.057692307692307696,
+   "yakalama": 1.0,
+   "dengeli": 0.5288461538461539
+  },
+  {
+   "esik": 0.14,
+   "gercek_dogru": 0.07692307692307693,
+   "yakalama": 1.0,
+   "dengeli": 0.5384615384615384
+  },
+  {
+   "esik": 0.15,
+   "gercek_dogru": 0.07692307692307693,
+   "yakalama": 1.0,
+   "dengeli": 0.5384615384615384
+  },
+  {
+   "esik": 0.16,
+   "gercek_dogru": 0.07692307692307693,
+   "yakalama": 1.0,
+   "dengeli": 0.5384615384615384
+  },
+  {
+   "esik": 0.17,
+   "gercek_dogru": 0.09615384615384616,
+   "yakalama": 1.0,
+   "dengeli": 0.5480769230769231
+  },
+  {
+   "esik": 0.18,
+   "gercek_dogru": 0.11538461538461539,
+   "yakalama": 1.0,
+   "dengeli": 0.5576923076923077
+  },
+  {
+   "esik": 0.19,
+   "gercek_dogru": 0.1346153846153846,
+   "yakalama": 1.0,
+   "dengeli": 0.5673076923076923
+  },
+  {
+   "esik": 0.2,
+   "gercek_dogru": 0.1346153846153846,
+   "yakalama": 1.0,
+   "dengeli": 0.5673076923076923
+  },
+  {
+   "esik": 0.21,
+   "gercek_dogru": 0.1346153846153846,
+   "yakalama": 1.0,
+   "dengeli": 0.5673076923076923
+  },
+  {
+   "esik": 0.22,
+   "gercek_dogru": 0.21153846153846154,
+   "yakalama": 1.0,
+   "dengeli": 0.6057692307692307
+  },
+  {
+   "esik": 0.23,
+   "gercek_dogru": 0.25,
+   "yakalama": 1.0,
+   "dengeli": 0.625
+  },
+  {
+   "esik": 0.24,
+   "gercek_dogru": 0.25,
+   "yakalama": 1.0,
+   "dengeli": 0.625
+  },
+  {
+   "esik": 0.25,
+   "gercek_dogru": 0.3076923076923077,
+   "yakalama": 1.0,
+   "dengeli": 0.6538461538461539
+  },
+  {
+   "esik": 0.26,
+   "gercek_dogru": 0.34615384615384615,
+   "yakalama": 1.0,
+   "dengeli": 0.6730769230769231
+  },
+  {
+   "esik": 0.27,
+   "gercek_dogru": 0.36538461538461536,
+   "yakalama": 1.0,
+   "dengeli": 0.6826923076923077
+  },
+  {
+   "esik": 0.28,
+   "gercek_dogru": 0.40384615384615385,
+   "yakalama": 1.0,
+   "dengeli": 0.7019230769230769
+  },
+  {
+   "esik": 0.29,
+   "gercek_dogru": 0.46153846153846156,
+   "yakalama": 0.9807692307692307,
+   "dengeli": 0.7211538461538461
+  },
+  {
+   "esik": 0.3,
+   "gercek_dogru": 0.46153846153846156,
+   "yakalama": 0.9807692307692307,
+   "dengeli": 0.7211538461538461
+  },
+  {
+   "esik": 0.31,
+   "gercek_dogru": 0.5,
+   "yakalama": 0.9807692307692307,
+   "dengeli": 0.7403846153846154
+  },
+  {
+   "esik": 0.32,
+   "gercek_dogru": 0.5192307692307693,
+   "yakalama": 0.9615384615384616,
+   "dengeli": 0.7403846153846154
+  },
+  {
+   "esik": 0.33,
+   "gercek_dogru": 0.5576923076923077,
+   "yakalama": 0.9615384615384616,
+   "dengeli": 0.7596153846153846
+  },
+  {
+   "esik": 0.34,
+   "gercek_dogru": 0.5961538461538461,
+   "yakalama": 0.9615384615384616,
+   "dengeli": 0.7788461538461539
+  },
+  {
+   "esik": 0.35,
+   "gercek_dogru": 0.6153846153846154,
+   "yakalama": 0.9615384615384616,
+   "dengeli": 0.7884615384615385
+  },
+  {
+   "esik": 0.36,
+   "gercek_dogru": 0.6538461538461539,
+   "yakalama": 0.9615384615384616,
+   "dengeli": 0.8076923076923077
+  },
+  {
+   "esik": 0.37,
+   "gercek_dogru": 0.6538461538461539,
+   "yakalama": 0.9615384615384616,
+   "dengeli": 0.8076923076923077
+  },
+  {
+   "esik": 0.38,
+   "gercek_dogru": 0.6730769230769231,
+   "yakalama": 0.9423076923076923,
+   "dengeli": 0.8076923076923077
+  },
+  {
+   "esik": 0.39,
+   "gercek_dogru": 0.6730769230769231,
+   "yakalama": 0.9423076923076923,
+   "dengeli": 0.8076923076923077
+  },
+  {
+   "esik": 0.4,
+   "gercek_dogru": 0.6923076923076923,
+   "yakalama": 0.9230769230769231,
+   "dengeli": 0.8076923076923077
+  },
+  {
+   "esik": 0.41,
+   "gercek_dogru": 0.7115384615384616,
+   "yakalama": 0.9230769230769231,
+   "dengeli": 0.8173076923076923
+  },
+  {
+   "esik": 0.42,
+   "gercek_dogru": 0.7115384615384616,
+   "yakalama": 0.9230769230769231,
+   "dengeli": 0.8173076923076923
+  },
+  {
+   "esik": 0.43,
+   "gercek_dogru": 0.7115384615384616,
+   "yakalama": 0.9230769230769231,
+   "dengeli": 0.8173076923076923
+  },
+  {
+   "esik": 0.44,
+   "gercek_dogru": 0.7115384615384616,
+   "yakalama": 0.9230769230769231,
+   "dengeli": 0.8173076923076923
+  },
+  {
+   "esik": 0.45,
+   "gercek_dogru": 0.7307692307692307,
+   "yakalama": 0.9230769230769231,
+   "dengeli": 0.8269230769230769
+  },
+  {
+   "esik": 0.46,
+   "gercek_dogru": 0.7692307692307693,
+   "yakalama": 0.9230769230769231,
+   "dengeli": 0.8461538461538463
+  },
+  {
+   "esik": 0.47,
+   "gercek_dogru": 0.7692307692307693,
+   "yakalama": 0.9038461538461539,
+   "dengeli": 0.8365384615384616
+  },
+  {
+   "esik": 0.48,
+   "gercek_dogru": 0.8076923076923077,
+   "yakalama": 0.8653846153846154,
+   "dengeli": 0.8365384615384616
+  },
+  {
+   "esik": 0.49,
+   "gercek_dogru": 0.8076923076923077,
+   "yakalama": 0.8653846153846154,
+   "dengeli": 0.8365384615384616
+  },
+  {
+   "esik": 0.5,
+   "gercek_dogru": 0.8269230769230769,
+   "yakalama": 0.8653846153846154,
+   "dengeli": 0.8461538461538461
+  },
+  {
+   "esik": 0.51,
+   "gercek_dogru": 0.8461538461538461,
+   "yakalama": 0.8269230769230769,
+   "dengeli": 0.8365384615384615
+  },
+  {
+   "esik": 0.52,
+   "gercek_dogru": 0.8846153846153846,
+   "yakalama": 0.8076923076923077,
+   "dengeli": 0.8461538461538461
+  },
+  {
+   "esik": 0.53,
+   "gercek_dogru": 0.9038461538461539,
+   "yakalama": 0.7884615384615384,
+   "dengeli": 0.8461538461538461
+  },
+  {
+   "esik": 0.54,
+   "gercek_dogru": 0.9230769230769231,
+   "yakalama": 0.7692307692307693,
+   "dengeli": 0.8461538461538463
+  },
+  {
+   "esik": 0.55,
+   "gercek_dogru": 0.9230769230769231,
+   "yakalama": 0.75,
+   "dengeli": 0.8365384615384616
+  },
+  {
+   "esik": 0.56,
+   "gercek_dogru": 0.9615384615384616,
+   "yakalama": 0.7115384615384616,
+   "dengeli": 0.8365384615384616
+  },
+  {
+   "esik": 0.57,
+   "gercek_dogru": 0.9807692307692307,
+   "yakalama": 0.6923076923076923,
+   "dengeli": 0.8365384615384615
+  },
+  {
+   "esik": 0.58,
+   "gercek_dogru": 0.9807692307692307,
+   "yakalama": 0.6923076923076923,
+   "dengeli": 0.8365384615384615
+  },
+  {
+   "esik": 0.59,
+   "gercek_dogru": 0.9807692307692307,
+   "yakalama": 0.6730769230769231,
+   "dengeli": 0.8269230769230769
+  },
+  {
+   "esik": 0.6,
+   "gercek_dogru": 0.9807692307692307,
+   "yakalama": 0.6538461538461539,
+   "dengeli": 0.8173076923076923
+  },
+  {
+   "esik": 0.61,
+   "gercek_dogru": 0.9807692307692307,
+   "yakalama": 0.6538461538461539,
+   "dengeli": 0.8173076923076923
+  },
+  {
+   "esik": 0.62,
+   "gercek_dogru": 0.9807692307692307,
+   "yakalama": 0.6538461538461539,
+   "dengeli": 0.8173076923076923
+  },
+  {
+   "esik": 0.63,
+   "gercek_dogru": 0.9807692307692307,
+   "yakalama": 0.6538461538461539,
+   "dengeli": 0.8173076923076923
+  },
+  {
+   "esik": 0.64,
+   "gercek_dogru": 0.9807692307692307,
+   "yakalama": 0.6538461538461539,
+   "dengeli": 0.8173076923076923
+  },
+  {
+   "esik": 0.65,
+   "gercek_dogru": 1.0,
+   "yakalama": 0.6538461538461539,
+   "dengeli": 0.8269230769230769
+  },
+  {
+   "esik": 0.66,
+   "gercek_dogru": 1.0,
+   "yakalama": 0.6538461538461539,
+   "dengeli": 0.8269230769230769
+  },
+  {
+   "esik": 0.67,
+   "gercek_dogru": 1.0,
+   "yakalama": 0.6346153846153846,
+   "dengeli": 0.8173076923076923
+  },
+  {
+   "esik": 0.68,
+   "gercek_dogru": 1.0,
+   "yakalama": 0.6346153846153846,
+   "dengeli": 0.8173076923076923
+  },
+  {
+   "esik": 0.69,
+   "gercek_dogru": 1.0,
+   "yakalama": 0.6346153846153846,
+   "dengeli": 0.8173076923076923
+  },
+  {
+   "esik": 0.7,
+   "gercek_dogru": 1.0,
+   "yakalama": 0.5961538461538461,
+   "dengeli": 0.7980769230769231
+  },
+  {
+   "esik": 0.71,
+   "gercek_dogru": 1.0,
+   "yakalama": 0.5961538461538461,
+   "dengeli": 0.7980769230769231
+  },
+  {
+   "esik": 0.72,
+   "gercek_dogru": 1.0,
+   "yakalama": 0.5769230769230769,
+   "dengeli": 0.7884615384615384
+  },
+  {
+   "esik": 0.73,
+   "gercek_dogru": 1.0,
+   "yakalama": 0.5192307692307693,
+   "dengeli": 0.7596153846153846
+  },
+  {
+   "esik": 0.74,
+   "gercek_dogru": 1.0,
+   "yakalama": 0.4807692307692308,
+   "dengeli": 0.7403846153846154
+  },
+  {
+   "esik": 0.75,
+   "gercek_dogru": 1.0,
+   "yakalama": 0.46153846153846156,
+   "dengeli": 0.7307692307692308
+  },
+  {
+   "esik": 0.76,
+   "gercek_dogru": 1.0,
+   "yakalama": 0.46153846153846156,
+   "dengeli": 0.7307692307692308
+  },
+  {
+   "esik": 0.77,
+   "gercek_dogru": 1.0,
+   "yakalama": 0.4423076923076923,
+   "dengeli": 0.7211538461538461
+  },
+  {
+   "esik": 0.78,
+   "gercek_dogru": 1.0,
+   "yakalama": 0.40384615384615385,
+   "dengeli": 0.7019230769230769
+  },
+  {
+   "esik": 0.79,
+   "gercek_dogru": 1.0,
+   "yakalama": 0.40384615384615385,
+   "dengeli": 0.7019230769230769
+  },
+  {
+   "esik": 0.8,
+   "gercek_dogru": 1.0,
+   "yakalama": 0.36538461538461536,
+   "dengeli": 0.6826923076923077
+  },
+  {
+   "esik": 0.81,
+   "gercek_dogru": 1.0,
+   "yakalama": 0.34615384615384615,
+   "dengeli": 0.6730769230769231
+  },
+  {
+   "esik": 0.82,
+   "gercek_dogru": 1.0,
+   "yakalama": 0.3269230769230769,
+   "dengeli": 0.6634615384615384
+  },
+  {
+   "esik": 0.83,
+   "gercek_dogru": 1.0,
+   "yakalama": 0.3269230769230769,
+   "dengeli": 0.6634615384615384
+  },
+  {
+   "esik": 0.84,
+   "gercek_dogru": 1.0,
+   "yakalama": 0.28846153846153844,
+   "dengeli": 0.6442307692307692
+  },
+  {
+   "esik": 0.85,
+   "gercek_dogru": 1.0,
+   "yakalama": 0.25,
+   "dengeli": 0.625
+  },
+  {
+   "esik": 0.86,
+   "gercek_dogru": 1.0,
+   "yakalama": 0.25,
+   "dengeli": 0.625
+  },
+  {
+   "esik": 0.87,
+   "gercek_dogru": 1.0,
+   "yakalama": 0.23076923076923078,
+   "dengeli": 0.6153846153846154
+  },
+  {
+   "esik": 0.88,
+   "gercek_dogru": 1.0,
+   "yakalama": 0.23076923076923078,
+   "dengeli": 0.6153846153846154
+  },
+  {
+   "esik": 0.89,
+   "gercek_dogru": 1.0,
+   "yakalama": 0.21153846153846154,
+   "dengeli": 0.6057692307692307
+  },
+  {
+   "esik": 0.9,
+   "gercek_dogru": 1.0,
+   "yakalama": 0.21153846153846154,
+   "dengeli": 0.6057692307692307
+  },
+  {
+   "esik": 0.91,
+   "gercek_dogru": 1.0,
+   "yakalama": 0.17307692307692307,
+   "dengeli": 0.5865384615384616
+  },
+  {
+   "esik": 0.92,
+   "gercek_dogru": 1.0,
+   "yakalama": 0.15384615384615385,
+   "dengeli": 0.5769230769230769
+  },
+  {
+   "esik": 0.93,
+   "gercek_dogru": 1.0,
+   "yakalama": 0.11538461538461539,
+   "dengeli": 0.5576923076923077
+  },
+  {
+   "esik": 0.94,
+   "gercek_dogru": 1.0,
+   "yakalama": 0.09615384615384616,
+   "dengeli": 0.5480769230769231
+  },
+  {
+   "esik": 0.95,
+   "gercek_dogru": 1.0,
+   "yakalama": 0.09615384615384616,
+   "dengeli": 0.5480769230769231
+  }
+ ],
+ "exif_ozet": {
+  "kilitli1 | Apple iPhone 15": {
+   "n": 14,
+   "mp_ortanca": 18.35,
+   "iso_ortanca": 112.5,
+   "pozlama_ortanca_s": 0.018333333333333333,
+   "bayt_piksel_ortanca": 0.201,
+   "jpeg_q_ort_ortanca": 5.77,
+   "puan_ortanca": null,
+   "boyutlar": [
+    "3024x4032",
+    "4284x5712"
+   ],
+   "yazilim": [
+    "26.5",
+    "26.5.2",
+    "26.6.1"
+   ]
+  },
+  "kilitli1 | Xiaomi 23117RA68G": {
+   "n": 8,
+   "mp_ortanca": 10.9,
+   "iso_ortanca": 50.0,
+   "pozlama_ortanca_s": 0.008022999999999999,
+   "bayt_piksel_ortanca": 0.3275,
+   "jpeg_q_ort_ortanca": 5.77,
+   "puan_ortanca": null,
+   "boyutlar": [
+    "2288x4080",
+    "3072x4080",
+    "4080x2288",
+    "4080x3072"
+   ],
+   "yazilim": [
+    "MediaTek Camera Application\u0000\u0000\u0000"
+   ]
+  },
+  "kilitli1 | Xiaomi Redmi Note 13 Pro": {
+   "n": 29,
+   "mp_ortanca": 12.5,
+   "iso_ortanca": 50.0,
+   "pozlama_ortanca_s": 0.00356,
+   "bayt_piksel_ortanca": 0.317,
+   "jpeg_q_ort_ortanca": 5.77,
+   "puan_ortanca": null,
+   "boyutlar": [
+    "3072x4080",
+    "4080x3072"
+   ],
+   "yazilim": [
+    "MediaTek Camera Application\u0000\u0000\u0000"
+   ]
+  },
+  "kilitli2 | Xiaomi 2303CRA44A": {
+   "n": 47,
+   "mp_ortanca": 12.0,
+   "iso_ortanca": 936.0,
+   "pozlama_ortanca_s": 0.020001,
+   "bayt_piksel_ortanca": 0.261,
+   "jpeg_q_ort_ortanca": 5.77,
+   "puan_ortanca": 0.320037,
+   "boyutlar": [
+    "3000x4000",
+    "3264x2448",
+    "4000x3000"
+   ],
+   "yazilim": [
+    "MediaTek Camera Application\u0000\u0000\u0000"
+   ]
+  },
+  "kilitli2 | Xiaomi 23117RA68G": {
+   "n": 5,
+   "mp_ortanca": 200.5,
+   "iso_ortanca": 250.0,
+   "pozlama_ortanca_s": 0.009996,
+   "bayt_piksel_ortanca": 0.12,
+   "jpeg_q_ort_ortanca": 5.77,
+   "puan_ortanca": 0.243399,
+   "boyutlar": [
+    "12288x16320",
+    "16320x12288",
+    "3072x3072"
+   ],
+   "yazilim": [
+    "MediaTek Camera Application\u0000\u0000\u0000"
+   ]
+  },
+  "kal_galaxy | samsung Galaxy A17 5G": {
+   "n": 54,
+   "mp_ortanca": 12.5,
+   "iso_ortanca": 320.0,
+   "pozlama_ortanca_s": 0.02,
+   "bayt_piksel_ortanca": 0.3145,
+   "jpeg_q_ort_ortanca": 4.835,
+   "puan_ortanca": 0.054791636765003204,
+   "boyutlar": [
+    "1932x2576",
+    "2556x3408",
+    "3060x4080",
+    "3096x4128",
+    "4080x3060"
+   ],
+   "yazilim": [
+    "A176BXXS3BYJ1",
+    "A176BXXS4BZA5",
+    "A176BXXS5BZBE"
+   ]
+  }
+ },
+ "kilitli2_puan_exif_spearman": {
+  "iso": {
+   "spearman": 0.15108435847421287,
+   "p": 0.28500096189282764,
+   "n": 52
+  },
+  "pozlama_s": {
+   "spearman": 0.05991783885424919,
+   "p": 0.6730616121020672,
+   "n": 52
+  },
+  "mp": {
+   "spearman": 0.12606811954180572,
+   "p": 0.3731698790781931,
+   "n": 52
+  },
+  "bayt_piksel": {
+   "spearman": -0.24676073314923458,
+   "p": 0.0778086599315478,
+   "n": 52
+  },
+  "odak_mm": {
+   "spearman": 0.03083377835657219,
+   "p": 0.8282145265210131,
+   "n": 52
+  }
+ },
+ "gradcam": [
+  {
+   "ornek": "kilitli2 gerçek, en yüksek",
+   "dosya": "IMG_20261101_125639.jpg",
+   "puan": 0.558396,
+   "parca_puanlari": [
+    0.923,
+    0.268,
+    0.091,
+    0.994,
+    0.762,
+    0.112,
+    0.784,
+    0.708,
+    0.383
+   ]
+  },
+  {
+   "ornek": "kilitli2 gerçek, en yüksek",
+   "dosya": "IMG_20261101_125752.jpg",
+   "puan": 0.564723,
+   "parca_puanlari": [
+    0.924,
+    0.237,
+    0.772,
+    0.359,
+    0.748,
+    0.85,
+    0.147,
+    0.47,
+    0.576
+   ]
+  },
+  {
+   "ornek": "kilitli2 gerçek, en yüksek",
+   "dosya": "IMG_20261101_125844.jpg",
+   "puan": 0.649003,
+   "parca_puanlari": [
+    0.607,
+    0.673,
+    0.202,
+    0.362,
+    0.711,
+    0.6,
+    0.818,
+    0.913,
+    0.953
+   ]
+  },
+  {
+   "ornek": "kilitli2 gerçek, en düşük",
+   "dosya": "IMG_20261101_115003.jpg",
+   "puan": 0.075985,
+   "parca_puanlari": [
+    0.012,
+    0.025,
+    0.043,
+    0.037,
+    0.057,
+    0.102,
+    0.041,
+    0.056,
+    0.311
+   ]
+  },
+  {
+   "ornek": "kal. Galaxy gerçek, ortanca",
+   "dosya": "33771.jpg",
+   "puan": 0.05779648572206497,
+   "parca_puanlari": [
+    0.108,
+    0.009,
+    0.005,
+    0.029,
+    0.096,
+    0.245,
+    0.005,
+    0.007,
+    0.02
+   ]
+  }
+ ]
+}

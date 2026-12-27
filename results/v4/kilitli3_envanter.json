@@ -1,0 +1,49 @@
+{
+ "drive_listesi": 451,
+ "indirilen_ok": 451,
+ "goruntu_dosyasi": 451,
+ "goruntu_disi": [],
+ "dahil": 354,
+ "dahil_gercek": 354,
+ "dahil_yapay": 0,
+ "dislama_nedenleri": {
+  "önceki setle çakışma": 61,
+  "data/raw içinde aynı dosya": 61,
+  "yapay": 5,
+  "algısal kopya": 9,
+  "elle": 14,
+  "WhatsApp": 2,
+  "gerçek ama kamera EXIF'i yok": 9,
+  "birebir kopya": 1
+ },
+ "cihazlar_tum": {
+  "gercek | (EXIF yok)": 9,
+  "gercek | Apple iPhone 17": 261,
+  "gercek | Xiaomi 23117RA68G": 10,
+  "gercek | Xiaomi 2312DRA50G": 101,
+  "gercek | Xiaomi Redmi Note 13 Pro": 29,
+  "gercek | Xiaomi Redmi Note 8": 15,
+  "yapay | (EXIF yok)": 26
+ },
+ "cihazlar_dahil": {
+  "gercek | Apple iPhone 17": 246,
+  "gercek | Xiaomi 2312DRA50G": 93,
+  "gercek | Xiaomi Redmi Note 8": 15
+ },
+ "klasor_sinif_dahil": {
+  "(kök) | gercek | dışarıda": 58,
+  "(kök) | gercek | dahil": 116,
+  "(kök) | yapay | dışarıda": 1,
+  "ikinci100 | gercek | dışarıda": 3,
+  "ikinci100 | gercek | dahil": 97,
+  "ikinci100 | yapay | dışarıda": 25,
+  "proje_foto | gercek | dışarıda": 9,
+  "proje_foto | gercek | dahil": 91,
+  "üçüncü51 | gercek | dışarıda": 1,
+  "üçüncü51 | gercek | dahil": 50
+ },
+ "kilitli2_etkinlik": 0,
+ "set_ici_algisal_cift": 9,
+ "data_raw_taranan": 175507,
+ "onceki_set_dosya": 418
+}

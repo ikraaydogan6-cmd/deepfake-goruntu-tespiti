@@ -1,0 +1,268 @@
+cihaz,aile,cikis_yili,gunumuz,bolme,n,kaynaklar
+Apple iPhone 11 Pro Max,apple,2019,0,cal,6,wikimedia+wikimedia_v5
+Apple iPhone 12,apple,2020,0,train,6,wikimedia+wikimedia_v5
+Apple iPhone 14,apple,2022,1,cal,7,sim_tel+wikimedia+wikimedia_v5
+Apple iPhone 15,apple,2023,1,cal,6,wikimedia_v5
+Apple iPhone 17,apple,2025,1,train,246,kilitli3
+Apple iPhone 17 Pro,apple,2025,1,train,6,wikimedia_v5
+Apple iPhone 7,apple,,0,train,1,wikimedia
+Apple iPhone 8 Plus,apple,2017,0,cal,3,wikimedia
+Apple iPhone SE,apple,2018,0,train,2,wikimedia
+Apple iPhone SE (3rd generation),apple,2022,1,train,7,wikimedia+wikimedia_v5
+Apple iPhone XS,apple,2018,0,cal,1,wikimedia
+Google Nexus 5,google,2016,0,cal,102,hdrplus
+Google Nexus 5X,google,2016,0,cal,47,hdrplus
+Google Nexus 6,google,2016,0,train,626,hdrplus
+Google Nexus 6P,google,2016,0,train,472,hdrplus
+Google Pixel,google,,0,train,92,hdrplus
+Google Pixel 10,google,2025,1,train,9,wikimedia+wikimedia_v5
+Google Pixel 10 Pro,google,2025,1,cal,5,sim_tel+wikimedia_v5
+Google Pixel 10 Pro XL,google,2025,1,cal,6,wikimedia_v5
+Google Pixel 10a,google,2025,1,train,9,wikimedia+wikimedia_v5
+Google Pixel 2 XL,google,2017,0,train,9,wikimedia+wikimedia_v5
+Google Pixel 4a,google,2019,0,train,7,wikimedia+wikimedia_v5
+Google Pixel 4a (5G),google,2019,0,cal,2,wikimedia
+Google Pixel 6,google,2021,1,train,6,wikimedia_v5
+Google Pixel 6 Pro,google,2021,1,cal,6,wikimedia_v5
+Google Pixel 6a,google,2021,0,train,7,wikimedia+wikimedia_v5
+Google Pixel 7,google,2022,1,train,6,wikimedia_v5
+Google Pixel 7 Pro,google,2022,1,cal,6,wikimedia_v5
+Google Pixel 7a,google,2022,1,train,6,wikimedia_v5
+Google Pixel 8,google,2023,1,cal,8,wikimedia+wikimedia_v5
+Google Pixel 8 Pro,google,2023,1,train,6,wikimedia_v5
+Google Pixel 8a,google,2023,1,train,5,wikimedia_v5
+Google Pixel 9,google,2024,1,train,6,wikimedia_v5
+Google Pixel 9 Pro,google,2024,1,cal,6,wikimedia_v5
+Google Pixel 9 Pro Fold,google,2024,1,train,6,wikimedia_v5
+Google Pixel 9 Pro XL,google,2024,1,train,6,wikimedia_v5
+Google Pixel 9a,google,2024,1,cal,6,sim_tel+wikimedia_v5
+Google Pixel XL,google,,0,train,261,hdrplus
+HMD Nokia 2,diger,,0,train,1,wikimedia
+HMD Nokia 2.3,diger,,0,train,7,wikimedia+wikimedia_v5
+HMD Nokia 5.3,diger,,0,train,2,wikimedia
+HMD Nokia 6.2,diger,,0,cal,1,wikimedia
+HMD Nokia C1,diger,,0,train,10,wikimedia+wikimedia_v5
+HONOR CLK-LX1,diger,,0,train,6,wikimedia_v5
+HONOR CLK-LX3,diger,,0,cal,7,wikimedia+wikimedia_v5
+HONOR CRT-LX1,diger,,0,train,8,wikimedia+wikimedia_v5
+HONOR CRT-LX3,diger,,0,cal,4,wikimedia+wikimedia_v5
+HONOR CRT-NX1,diger,,0,train,9,wikimedia+wikimedia_v5
+HONOR GFY-LX3,diger,,0,train,9,wikimedia+wikimedia_v5
+HONOR JLH-AN00,diger,,0,train,11,wikimedia+wikimedia_v5
+HONOR MTN-NX1M,diger,,0,train,2,wikimedia_v5
+HONOR MTN-NX3,diger,,0,cal,8,wikimedia+wikimedia_v5
+HONOR TFY-LX1,diger,,0,train,6,wikimedia_v5
+HONOR TFY-LX3,diger,,0,train,7,wikimedia+wikimedia_v5
+HUAWEI ALP-L09,diger,,0,train,1,wikimedia
+HUAWEI AQM-LX1,diger,,0,train,1,wikimedia
+HUAWEI BLL-L23,diger,,0,train,5,wikimedia
+HUAWEI COR-L29,diger,,0,train,1,wikimedia
+HUAWEI CRO-U00,diger,,0,train,3,wikimedia
+HUAWEI DRA-L21,diger,,0,train,2,wikimedia
+HUAWEI DRA-LX3,diger,,0,train,3,wikimedia
+HUAWEI ELS-AN00,diger,,0,cal,2,wikimedia
+HUAWEI LLD-AL20,diger,,0,train,1,wikimedia
+HUAWEI MYA-U29,diger,,0,cal,5,wikimedia
+HUAWEI PCT-L29,diger,,0,train,4,wikimedia
+HUAWEI POT-LX1,diger,,0,train,5,wikimedia+wikimedia_v5
+HUAWEI STK-AL00,diger,,0,train,2,wikimedia
+HUAWEI TRT-L53,diger,,0,train,1,wikimedia
+HUAWEI TRT-LX2,diger,,0,train,1,wikimedia
+HUAWEI VOG-L29,diger,,0,train,1,wikimedia
+Nothing A065,diger,2023,1,train,8,wikimedia+wikimedia_v5
+Nothing AIN065,diger,,0,train,2,wikimedia_v5
+OPPO A15s,bbk,,0,train,7,wikimedia+wikimedia_v5
+OPPO A16k,bbk,,0,train,10,wikimedia+wikimedia_v5
+OPPO A17,bbk,2022,1,train,7,wikimedia+wikimedia_v5
+OPPO A53s,bbk,,0,train,6,wikimedia_v5
+OPPO A53s 5G,bbk,,0,cal,5,wikimedia_v5
+OPPO A54,bbk,,0,cal,8,wikimedia+wikimedia_v5
+OPPO A54 5G,bbk,,0,train,6,wikimedia_v5
+OPPO A54s,bbk,,0,train,6,wikimedia_v5
+OPPO A55,bbk,,0,cal,6,wikimedia_v5
+OPPO A57,bbk,2022,1,train,2,wikimedia_v5
+OPPO A57s,bbk,,0,train,6,wikimedia_v5
+OPPO A58,bbk,2023,1,train,6,wikimedia_v5
+OPPO A58 5G,bbk,2023,1,train,5,wikimedia_v5
+OPPO A59 5G,bbk,,0,train,6,wikimedia_v5
+OPPO A60,bbk,2024,1,train,7,wikimedia+wikimedia_v5
+OPPO A73,bbk,,0,train,6,wikimedia_v5
+OPPO A73 5G,bbk,,0,train,6,wikimedia_v5
+OPPO A74,bbk,,0,train,6,wikimedia_v5
+OPPO A74 5G,bbk,,0,train,6,wikimedia_v5
+OPPO A76,bbk,,0,train,6,wikimedia_v5
+OPPO A77,bbk,2022,1,train,6,wikimedia_v5
+OPPO A77 5G,bbk,2022,1,train,6,wikimedia_v5
+OPPO A77s,bbk,,0,train,6,wikimedia_v5
+OPPO A78 5G,bbk,2023,1,train,7,wikimedia+wikimedia_v5
+OPPO A79 5G,bbk,,0,train,6,wikimedia_v5
+OPPO A80 5G,bbk,2024,1,cal,6,sim_tel+wikimedia_v5
+OPPO A83,bbk,,0,train,2,wikimedia_v5
+OPPO A91,bbk,,0,train,6,wikimedia_v5
+OPPO A92,bbk,,0,train,6,wikimedia_v5
+OPPO A94,bbk,,0,train,7,wikimedia+wikimedia_v5
+OPPO A94 5G,bbk,,0,train,7,wikimedia+wikimedia_v5
+OPPO CPH1801,bbk,2021,0,train,3,wikimedia
+OPPO F11 Pro,bbk,,0,train,8,wikimedia+wikimedia_v5
+OPPO F7 Youth,bbk,,0,train,2,wikimedia
+OPPO Find X5,bbk,2022,1,train,6,wikimedia_v5
+OPPO R9s,bbk,,0,cal,1,wikimedia
+OPPO Realme 1,bbk,,0,train,2,wikimedia
+OPPO Realme 2,bbk,,0,cal,1,wikimedia
+OPPO Reno3,bbk,,0,train,4,wikimedia
+OPPO Reno4 Pro 5G,bbk,,0,train,10,wikimedia+wikimedia_v5
+OPPO Reno6 5G,bbk,2021,0,train,1,wikimedia
+OPPO Reno8 T,bbk,2022,1,train,9,wikimedia+wikimedia_v5
+OPPO realme 2,bbk,,0,cal,1,wikimedia
+OnePlus 10 Pro 5G,bbk,2022,1,cal,9,sim_tel+wikimedia+wikimedia_v5
+OnePlus 10R 5G,bbk,2022,1,train,7,wikimedia+wikimedia_v5
+OnePlus 11 5G,bbk,2023,1,train,8,wikimedia+wikimedia_v5
+OnePlus 11R 5G,bbk,2023,1,cal,6,wikimedia_v5
+OnePlus IN2023,bbk,,0,train,1,wikimedia
+OnePlus KB2000,bbk,,0,cal,1,wikimedia
+OnePlus Nord CE 2,bbk,,0,cal,6,wikimedia+wikimedia_v5
+Samsung Galaxy A15,samsung,2024,1,train,9,wikimedia+wikimedia_v5
+Samsung Galaxy A15 5G,samsung,2024,1,train,5,wikimedia+wikimedia_v5
+Samsung Galaxy A17,samsung,2025,1,cal,54,sim_tel+telefon
+Samsung Galaxy A36 5G,samsung,2025,1,train,9,wikimedia+wikimedia_v5
+Samsung Galaxy M33 5G,samsung,2022,1,train,12,wikimedia_v5
+Samsung Galaxy M36 5G,samsung,2025,1,train,9,wikimedia+wikimedia_v5
+Samsung Galaxy S21 FE,samsung,2021,0,train,7,wikimedia+wikimedia_v5
+Samsung Galaxy S24 FE,samsung,2024,1,cal,5,sim_tel+wikimedia_v5
+Samsung Galaxy Z Flip5,samsung,2023,1,train,1,wikimedia
+Samsung SM-A035M,samsung,,0,train,9,wikimedia+wikimedia_v5
+Samsung SM-A105F,samsung,,0,train,2,wikimedia
+Samsung SM-A202F,samsung,,0,cal,4,wikimedia+wikimedia_v5
+Samsung SM-A315G,samsung,,0,cal,2,wikimedia
+Samsung SM-A405FN,samsung,,0,train,2,wikimedia
+Samsung SM-A526B,samsung,,0,train,2,wikimedia
+Samsung SM-A530F,samsung,,0,cal,6,wikimedia+wikimedia_v5
+Samsung SM-A725F,samsung,,0,cal,1,wikimedia
+Samsung SM-C5000,samsung,,0,train,2,wikimedia
+Samsung SM-C7000,samsung,,0,train,2,wikimedia
+Samsung SM-G750H,samsung,,0,train,1,wikimedia
+Samsung SM-J260F,samsung,,0,train,1,wikimedia
+Samsung SM-J400F,samsung,,0,train,5,wikimedia
+Samsung SM-J730G,samsung,,0,train,2,wikimedia
+Samsung SM-J730GM,samsung,,0,train,1,wikimedia
+Samsung SM-M135F,samsung,,0,train,5,wikimedia_v5
+Samsung SM-M317F,samsung,,0,train,1,wikimedia
+Samsung SM-M536B,samsung,,0,train,8,wikimedia+wikimedia_v5
+Samsung SM-N970F,samsung,,0,cal,1,wikimedia
+Samsung SM-N976B,samsung,,0,train,3,wikimedia
+Samsung SM-N976N,samsung,,0,train,3,wikimedia_v5
+Samsung SM-T295,samsung,,0,train,7,wikimedia+wikimedia_v5
+Samsung SM-T870,samsung,,0,train,9,wikimedia+wikimedia_v5
+Sony G8232,diger,,0,train,1,wikimedia
+Sony H3311,diger,,0,train,2,wikimedia
+Sony H4113,diger,,0,train,2,wikimedia
+Sony XQ-GE74,diger,,0,train,7,wikimedia+wikimedia_v5
+VISION Apple iPad2,apple,2016,0,cal,60,vision
+VISION Apple iPadMini,apple,2016,0,cal,60,vision
+VISION Apple iPhone4,apple,2016,0,train,30,vision
+VISION Apple iPhone4s,apple,2016,0,train,60,vision
+VISION Apple iPhone5,apple,2016,0,train,60,vision
+VISION Apple iPhone5c,apple,2016,0,cal,180,vision
+VISION Apple iPhone6,apple,2016,0,train,60,vision
+VISION Apple iPhone6Plus,apple,2016,0,cal,60,vision
+VISION Asus Zenfone2Laser,diger,2016,0,train,30,vision
+VISION Huawei Ascend,diger,2016,0,cal,60,vision
+VISION Huawei Honor5c,diger,2016,0,cal,60,vision
+VISION Huawei P8,diger,2016,0,cal,60,vision
+VISION Huawei P9,diger,2016,0,cal,60,vision
+VISION Huawei P9Lite,diger,2016,0,train,30,vision
+VISION LG D290,diger,2016,0,train,30,vision
+VISION Lenovo P70A,diger,2016,0,cal,60,vision
+VISION Microsoft Lumia640LTE,diger,2016,0,train,29,vision
+VISION OnePlus A3000,bbk,2016,0,train,30,vision
+VISION OnePlus A3003,bbk,2016,0,train,30,vision
+VISION Samsung GalaxyS3,samsung,2016,0,cal,60,vision
+VISION Samsung GalaxyS3Mini,samsung,2016,0,train,60,vision
+VISION Samsung GalaxyS4Mini,samsung,2016,0,train,30,vision
+VISION Samsung GalaxyS5,samsung,2016,0,train,30,vision
+VISION Samsung GalaxyTab3,samsung,2016,0,train,30,vision
+VISION Samsung GalaxyTabA,samsung,2016,0,cal,60,vision
+VISION Samsung GalaxyTrendPlus,samsung,2016,0,train,30,vision
+VISION Sony XperiaZ1Compact,diger,2016,0,train,30,vision
+VISION Wiko Ridge4G,diger,2016,0,train,29,vision
+VISION Xiaomi RedmiNote3,xiaomi,2016,0,train,30,vision
+Xiaomi 14T,xiaomi,2024,1,train,4,wikimedia_v5
+Xiaomi 15 Pro,xiaomi,2025,1,train,7,wikimedia+wikimedia_v5
+Xiaomi 15T,xiaomi,2025,1,cal,7,sim_tel+wikimedia+wikimedia_v5
+Xiaomi 15T Pro,xiaomi,2025,1,cal,5,sim_tel+wikimedia_v5
+Xiaomi 2201116PG,xiaomi,2022,1,cal,5,sim_tel+wikimedia_v5
+Xiaomi 22041216G,xiaomi,2022,1,cal,6,sim_tel+wikimedia_v5
+Xiaomi 22071219CG,xiaomi,2022,1,train,6,wikimedia_v5
+Xiaomi 22071219CI,xiaomi,2022,1,train,7,wikimedia+wikimedia_v5
+Xiaomi 22081212C,xiaomi,2022,1,train,5,wikimedia_v5
+Xiaomi 22081212UG,xiaomi,2022,1,train,8,wikimedia+wikimedia_v5
+Xiaomi 2210129SG,xiaomi,2022,1,cal,7,sim_tel+wikimedia+wikimedia_v5
+Xiaomi 2306EPN60G,xiaomi,,0,train,8,wikimedia+wikimedia_v5
+Xiaomi 23078PND5G,xiaomi,,0,train,9,wikimedia+wikimedia_v5
+Xiaomi M2006C3LVG,xiaomi,,0,train,6,wikimedia_v5
+Xiaomi M2007J17C,xiaomi,,0,cal,9,wikimedia+wikimedia_v5
+Xiaomi M2007J22G,xiaomi,,0,train,1,wikimedia
+Xiaomi MI 8 Pro,xiaomi,,0,train,1,wikimedia
+Xiaomi Mi 9T,xiaomi,,0,train,2,wikimedia
+Xiaomi Mi Note 10 Lite,xiaomi,,0,train,1,wikimedia
+Xiaomi POCO C85,xiaomi,2025,1,cal,8,sim_tel+wikimedia+wikimedia_v5
+Xiaomi POCO X7,xiaomi,2025,1,train,3,wikimedia_v5
+Xiaomi POCO X7 Pro,xiaomi,2025,1,cal,6,wikimedia_v5
+Xiaomi POCOPHONE F1,xiaomi,,0,train,1,wikimedia
+Xiaomi REDMI Note 15 Pro 5G,xiaomi,2025,1,train,8,wikimedia+wikimedia_v5
+Xiaomi Redmi 15,xiaomi,2025,1,train,8,wikimedia+wikimedia_v5
+Xiaomi Redmi 5,xiaomi,,0,train,1,wikimedia
+Xiaomi Redmi 6,xiaomi,,0,train,5,wikimedia
+Xiaomi Redmi 6 Pro,xiaomi,,0,train,1,wikimedia
+Xiaomi Redmi A5,xiaomi,,0,cal,6,wikimedia_v5
+Xiaomi Redmi Note 12S,xiaomi,2023,1,cal,44,kilitli2+sim_tel
+Xiaomi Redmi Note 13 Pro,xiaomi,2023,1,cal,4,kilitli2
+Xiaomi Redmi Note 13 Pro 5G,xiaomi,2023,1,cal,93,kilitli3+sim_tel
+Xiaomi Redmi Note 14 Pro,xiaomi,2024,1,train,8,wikimedia+wikimedia_v5
+Xiaomi Redmi Note 14 Pro+ 5G,xiaomi,2024,1,cal,6,sim_tel+wikimedia+wikimedia_v5
+Xiaomi Redmi Note 8,xiaomi,2019,0,cal,15,kilitli3
+motorola edge 30 ultra,diger,2022,1,train,7,wikimedia+wikimedia_v5
+motorola edge 50 fusion,diger,2024,1,train,8,wikimedia+wikimedia_v5
+motorola edge 60,diger,2025,1,train,7,wikimedia+wikimedia_v5
+motorola moto e(7),diger,,0,cal,11,wikimedia+wikimedia_v5
+motorola moto e(7) plus,diger,,0,train,9,wikimedia+wikimedia_v5
+motorola moto e6 play,diger,,0,train,1,wikimedia
+motorola moto g 5G - 2023,diger,2023,1,train,10,wikimedia+wikimedia_v5
+motorola moto g power,diger,,0,cal,1,wikimedia
+motorola moto g pro,diger,,0,cal,8,wikimedia+wikimedia_v5
+motorola moto g pure,diger,,0,train,10,wikimedia+wikimedia_v5
+motorola moto g stylus 5G,diger,,0,train,4,wikimedia_v5
+motorola moto g stylus 5G (2022),diger,2022,1,train,9,wikimedia+wikimedia_v5
+motorola moto g(6) play,diger,,0,cal,4,wikimedia
+motorola moto g(7) power,diger,,0,train,1,wikimedia
+motorola moto g(8) play,diger,,0,cal,7,wikimedia+wikimedia_v5
+motorola moto g(8) plus,diger,,0,train,1,wikimedia
+motorola moto g04s,diger,,0,cal,4,wikimedia_v5
+motorola moto g22,diger,2022,1,train,8,wikimedia+wikimedia_v5
+motorola moto g82 5G,diger,2022,1,cal,9,sim_tel+wikimedia+wikimedia_v5
+motorola moto g84 5G,diger,2023,1,cal,8,sim_tel+wikimedia+wikimedia_v5
+motorola one,diger,,0,train,1,wikimedia
+motorola one macro,diger,,0,cal,1,wikimedia
+realme 12 Pro+ 5G,bbk,2024,1,train,8,wikimedia+wikimedia_v5
+realme 3 Pro,bbk,,0,train,1,wikimedia
+realme 9i,bbk,2022,1,cal,6,wikimedia_v5
+realme C21-Y,bbk,,0,cal,7,wikimedia+wikimedia_v5
+realme C25Y,bbk,,0,train,9,wikimedia+wikimedia_v5
+realme C25s,bbk,,0,train,9,wikimedia+wikimedia_v5
+realme C30s,bbk,2022,1,cal,12,wikimedia+wikimedia_v5
+realme NARZO 70x 5G,bbk,,0,train,7,wikimedia+wikimedia_v5
+vivo 1820,bbk,,0,train,1,wikimedia
+vivo 1901,bbk,,0,cal,2,wikimedia
+vivo 1902,bbk,,0,cal,1,wikimedia
+vivo 1907,bbk,,0,train,2,wikimedia
+vivo V2031,bbk,2020,0,train,5,wikimedia_v5
+vivo V2050,bbk,2020,0,cal,7,wikimedia+wikimedia_v5
+vivo V2225,bbk,2022,1,train,6,wikimedia_v5
+vivo V2310,bbk,2023,1,cal,4,sim_tel+wikimedia_v5
+vivo V30,bbk,2024,1,cal,9,sim_tel+wikimedia+wikimedia_v5
+vivo V40,bbk,2024,1,cal,3,sim_tel+wikimedia_v5
+vivo X100,bbk,2024,1,cal,7,sim_tel+wikimedia+wikimedia_v5
+vivo X300 Pro,bbk,2025,1,cal,6,sim_tel+wikimedia+wikimedia_v5
+vivo X80,bbk,2022,1,cal,3,wikimedia_v5
+vivo Y17s,bbk,,0,train,6,wikimedia_v5
+vivo Y56 5G,bbk,,0,train,6,wikimedia_v5

@@ -1,0 +1,3 @@
+# Dosyalar bayt bayt aynı saklansın: protokol ve sabitleme dosyalarının SHA-256 özetleri
+# satır sonu dönüşümüyle bozulmasın.
+* -text

@@ -1,0 +1,183 @@
+{
+  "n_pairs": 51,
+  "models": {
+    "patchscale_9": {
+      "role": "ana",
+      "real": [
+        9,
+        51
+      ],
+      "real_ci": [
+        0.09572403422876292,
+        0.3025414263705203
+      ],
+      "fake": [
+        51,
+        51
+      ],
+      "fake_ci": [
+        0.9299533790738349,
+        0.9999999999999999
+      ],
+      "balanced_acc": 0.5882352941176471,
+      "balanced_acc_ci": [
+        0.5392156862745098,
+        0.6470588235294118
+      ],
+      "auc": 0.9311803152633602,
+      "auc_ci": [
+        0.8815840061514802,
+        0.9711649365628605
+      ],
+      "real_by_phone": {
+        "Apple iPhone 15": [
+          2,
+          14
+        ],
+        "Xiaomi 23117RA68G": [
+          1,
+          8
+        ],
+        "Xiaomi Redmi Note 13 Pro": [
+          6,
+          29
+        ]
+      },
+      "fake_by_input": {
+        "inputTo var": [
+          22,
+          22
+        ],
+        "inputTo yok": [
+          29,
+          29
+        ]
+      }
+    },
+    "cifake": {
+      "role": "önceden ilan edilmiş ikincil analiz",
+      "real": [
+        14,
+        51
+      ],
+      "real_ci": [
+        0.1711427516887183,
+        0.40946650872896384
+      ],
+      "fake": [
+        31,
+        51
+      ],
+      "fake_ci": [
+        0.47085158877595645,
+        0.7297265910242824
+      ],
+      "balanced_acc": 0.4411764705882353,
+      "balanced_acc_ci": [
+        0.3627450980392157,
+        0.5196078431372549
+      ],
+      "auc": 0.459438677431757,
+      "auc_ci": [
+        0.3748462129950019,
+        0.5440215301806998
+      ],
+      "real_by_phone": {
+        "Apple iPhone 15": [
+          6,
+          14
+        ],
+        "Xiaomi 23117RA68G": [
+          1,
+          8
+        ],
+        "Xiaomi Redmi Note 13 Pro": [
+          7,
+          29
+        ]
+      },
+      "fake_by_input": {
+        "inputTo var": [
+          14,
+          22
+        ],
+        "inputTo yok": [
+          17,
+          29
+        ]
+      }
+    },
+    "clip_b16": {
+      "role": "önceden ilan edilmiş ikincil analiz",
+      "real": [
+        19,
+        51
+      ],
+      "real_ci": [
+        0.2532051938481438,
+        0.5097478663879375
+      ],
+      "fake": [
+        44,
+        51
+      ],
+      "fake_ci": [
+        0.7427830763077481,
+        0.9318889830203283
+      ],
+      "balanced_acc": 0.6176470588235294,
+      "balanced_acc_ci": [
+        0.5392156862745098,
+        0.696078431372549
+      ],
+      "auc": 0.6939638600538254,
+      "auc_ci": [
+        0.6063052672049211,
+        0.7789311803152633
+      ],
+      "real_by_phone": {
+        "Apple iPhone 15": [
+          5,
+          14
+        ],
+        "Xiaomi 23117RA68G": [
+          2,
+          8
+        ],
+        "Xiaomi Redmi Note 13 Pro": [
+          12,
+          29
+        ]
+      },
+      "fake_by_input": {
+        "inputTo var": [
+          18,
+          22
+        ],
+        "inputTo yok": [
+          26,
+          29
+        ]
+      }
+    }
+  },
+  "differences": {
+    "cifake": {
+      "balanced_acc_diff": 0.1470588235294118,
+      "ci": [
+        0.04901960784313719,
+        0.2450980392156863
+      ]
+    },
+    "clip_b16": {
+      "balanced_acc_diff": -0.02941176470588236,
+      "ci": [
+        -0.11764705882352944,
+        0.06862745098039214
+      ]
+    }
+  },
+  "freeze_sha256": "6590a218ece4f26d2ad191e52e2351798dfaba99cd2158b859714118e3cde9e7",
+  "predictions_sha256": "78f2d81764c91dc98eebcda3524d2fea2c84c82c5d9ff03792aff0eae6c91106",
+  "finished_at": "2026-11-30T13:41:03+03:00"
+}

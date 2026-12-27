@@ -1,0 +1,159 @@
+{
+ "ad": "mevcut_clipft_l14_l4",
+ "kalibrasyon": {
+  "ana": 0.902796866342203,
+  "dengeli_caprazsiz": 0.91234608686017,
+  "esik": 0.27766903579235075,
+  "gercek_kaynak_dogru": {
+   "vision": 0.9717171717171716,
+   "wikimedia": 0.9166666666666667,
+   "galaxy_a17": 0.9814814814814815,
+   "hdrplus_cal": 1.0
+  },
+  "yapay_grup_yakalama": {
+   "openfake": 0.9911949685534591,
+   "guncel_aile": 0.6481746298293062,
+   "gorulmemis": 0.9323079328792652
+  },
+  "bantlar": {
+   "alt": 0.16191498950123787,
+   "ust": 0.4609078335762024,
+   "bant_yok": false
+  },
+  "auc_gercek_vs_yapay": 0.9604231105695629,
+  "cihaz_gercek_dogru": {
+   "vision | VISION Huawei P9": 0.9,
+   "vision | VISION Apple iPhone5c": 0.9555555555555556,
+   "vision | VISION Lenovo P70A": 0.9,
+   "vision | VISION Samsung GalaxyS3": 1.0,
+   "vision | VISION Apple iPad2": 1.0,
+   "vision | VISION Apple iPhone6Plus": 1.0,
+   "vision | VISION Apple iPadMini": 1.0,
+   "vision | VISION Huawei P8": 1.0,
+   "vision | VISION Huawei Honor5c": 0.9666666666666667,
+   "vision | VISION Huawei Ascend": 0.9666666666666667,
+   "vision | VISION Samsung GalaxyTabA": 1.0,
+   "wikimedia | Xiaomi 2210129SG": 1.0,
+   "wikimedia | HUAWEI MYA-U29": 1.0,
+   "wikimedia | OnePlus OnePlus 10 Pro 5G": 1.0,
+   "wikimedia | motorola moto g84 5G": 1.0,
+   "wikimedia | HONOR CLK-LX3": 1.0,
+   "wikimedia | samsung SM-A725F": 1.0,
+   "wikimedia | OPPO OPPO A54": 1.0,
+   "wikimedia | Xiaomi Xiaomi 15T": 1.0,
+   "wikimedia | motorola moto e(7)": 1.0,
+   "wikimedia | samsung SM-N970F": 1.0,
+   "wikimedia | HUAWEI ELS-AN00": 1.0,
+   "wikimedia | samsung SM-A315G": 1.0,
+   "wikimedia | realme realme C30s": 0.8333333333333334,
+   "wikimedia | OPPO Realme 2": 1.0,
+   "wikimedia | vivo vivo V30": 1.0,
+   "wikimedia | Google Pixel 8": 0.5,
+   "wikimedia | motorola moto g pro": 1.0,
+   "wikimedia | motorola motorola one macro": 1.0,
+   "wikimedia | samsung SM-A202F": 0.5,
+   "wikimedia | Xiaomi Redmi Note 14 Pro+ 5G": 1.0,
+   "wikimedia | motorola moto g(6) play": 1.0,
+   "wikimedia | OnePlus OnePlus Nord CE 2": 1.0,
+   "wikimedia | Apple iPhone XS": 1.0,
+   "wikimedia | Xiaomi POCO C85": 1.0,
+   "wikimedia | vivo vivo X300 Pro": 0.0,
+   "wikimedia | samsung SM-A530F": 1.0,
+   "wikimedia | motorola moto g82 5G": 1.0,
+   "wikimedia | Google Pixel 4a (5G)": 1.0,
+   "wikimedia | OPPO realme 2": 1.0,
+   "wikimedia | OnePlus OnePlus 11R 5G": 1.0,
+   "wikimedia | Xiaomi M2007J17C": 0.3333333333333333,
+   "wikimedia | HONOR MTN-NX3": 1.0,
+   "wikimedia | motorola moto g power": 1.0,
+   "wikimedia | OnePlus KB2000": 1.0,
+   "wikimedia | Apple iPhone 8 Plus": 1.0,
+   "wikimedia | realme realme C21-Y": 1.0,
+   "wikimedia | OPPO OPPO R9s": 1.0,
+   "wikimedia | Apple iPhone 14": 1.0,
+   "wikimedia | HMD Nokia 6.2": 1.0,
+   "wikimedia | vivo vivo 1901": 1.0,
+   "wikimedia | Apple iPhone 11 Pro Max": 0.0,
+   "wikimedia | HONOR CRT-LX3": 1.0,
+   "wikimedia | vivo V2050": 1.0,
+   "wikimedia | motorola moto g(8) play": 1.0,
+   "wikimedia | vivo vivo 1902": 1.0,
+   "wikimedia | vivo vivo X100": 1.0,
+   "galaxy_a17 | Samsung Galaxy A17": 0.9814814814814815,
+   "hdrplus_cal | Google Nexus 5": 1.0,
+   "hdrplus_cal | Google Nexus 5X": 1.0
+  },
+  "uretici_yakalama": {
+   "openfake | openfake": 0.9911949685534591,
+   "guncel_aile | telefon_gemini_chatgpt": 0.5833333333333334,
+   "guncel_aile | hf_gpt-image-2": 0.9545454545454546,
+   "guncel_aile | hf_nano-banana-pro": 1.0,
+   "guncel_aile | mllm_Nano_Banana_2": 0.36486486486486486,
+   "guncel_aile | mllm_GPT_Image_2": 0.3381294964028777,
+   "gorulmemis | hf_z-image-turbo": 0.9456066945606695,
+   "gorulmemis | hf_gpt-image-1.5": 0.9814814814814815,
+   "gorulmemis | hf_illustrious": 1.0,
+   "gorulmemis | hf_flux.2-klein-9b": 0.7034883720930233,
+   "gorulmemis | hf_ernie-image": 1.0,
+   "gorulmemis | hf_veo-3": 0.9733333333333334,
+   "gorulmemis | hf_recraft-v3": 0.65625,
+   "gorulmemis | hf_recraft-v2": 1.0,
+   "gorulmemis | hf_midjourney-7": 0.9349593495934959,
+   "gorulmemis | hf_seedream-v5.0": 1.0,
+   "gorulmemis | hf_wan-video-2.5": 1.0,
+   "gorulmemis | hf_ernie-image-turbo": 0.9354838709677419,
+   "gorulmemis | hf_sora-2": 0.96,
+   "gorulmemis | hf_aurora-20-1-25": 1.0,
+   "gorulmemis | hf_lumina-17-2-25": 1.0,
+   "gorulmemis | hf_ideogram-2.0": 0.8888888888888888,
+   "gorulmemis | hf_frames-23-1-25": 1.0,
+   "gorulmemis | hf_halfmoon-4-4-25": 1.0,
+   "gorulmemis | mllm_Qwen_Image_2.1": 0.7609427609427609,
+   "gorulmemis | mllm_FLUX.2": 0.9057239057239057
+  },
+  "ayri_gruplar": {
+   "dalle3": {
+    "n": 25,
+    "yakalama": 1.0
+   },
+   "vision_cal_fb": {
+    "n": 195,
+    "gercek_dogru": 0.9692307692307692
+   },
+   "vision_cal_wa": {
+    "n": 195,
+    "gercek_dogru": 0.9794871794871794
+   }
+  },
+  "sabit_esiklerde": {
+   "0.20197141662240028": {
+    "dengeli": 0.9083600034006867,
+    "gercek": {
+     "vision": 0.9343434343434344,
+     "wikimedia": 0.8695652173913043,
+     "galaxy_a17": 0.9074074074074074,
+     "hdrplus_cal": 1.0
+    },
+    "yapay": {
+     "openfake": 0.9937106918238994,
+     "guncel_aile": 0.7155088705448418,
+     "gorulmemis": 0.9574534136787692
+    }
+   },
+   "0.455": {
+    "dengeli": 0.8823557848463777,
+    "gercek": {
+     "vision": 0.9959595959595959,
+     "wikimedia": 0.9456521739130435,
+     "galaxy_a17": 1.0,
+     "hdrplus_cal": 1.0
+    },
+    "yapay": {
+     "openfake": 0.969811320754717,
+     "guncel_aile": 0.513540764440045,
+     "gorulmemis": 0.8545737964790246
+    }
+   }
+  }
+ }
+}

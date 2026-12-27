@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/ufPKr3pl2EElK5opLRyO9N3kDc0</id>
+  <title>arXiv Query: search_query=&amp;id_list=2601.00553&amp;start=0&amp;max_results=10</title>
+  <updated>2026-12-06T08:36:10Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=&amp;start=0&amp;max_results=10&amp;id_list=2601.00553" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2601.00553v2</id>
+    <title>A Comprehensive Dataset for Human vs. AI Generated Image Detection</title>
+    <updated>2026-05-25T05:48:09Z</updated>
+    <link href="https://arxiv.org/abs/2601.00553v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2601.00553v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Multimodal generative AI systems like Stable Diffusion, DALL-E, and MidJourney have fundamentally changed how synthetic images are created. These tools drive innovation but also enable the spread of misleading content, false information, and manipulated media. As generated images become harder to distinguish from photographs, detecting them has become an urgent priority. To combat this challenge, we release MS COCOAI, a novel dataset for AI generated image detection consisting of 96000 real and synthetic datapoints, built using the MS COCO dataset. To generate synthetic images, we use five generators: Stable Diffusion 3, Stable Diffusion 2.1, SDXL, DALL-E 3, and MidJourney v6. Based on the dataset, we propose two tasks: (1) classifying images as real or generated, and (2) identifying which model produced a given synthetic image. The dataset is available at https://huggingface.co/datasets/Rajarshi-Roy-research/Defactify_Image_Dataset.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-01-02T03:58:18Z</published>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Rajarshi Roy</name>
+    </author>
+    <author>
+      <name>Ashhar Aziz</name>
+    </author>
+    <author>
+      <name>Shashwat Bajpai</name>
+    </author>
+    <author>
+      <name>Nasrin Imanpour</name>
+    </author>
+    <author>
+      <name>Gurpreet Singh</name>
+    </author>
+    <author>
+      <name>Shwetangshu Biswas</name>
+    </author>
+    <author>
+      <name>Kapil Wanaskar</name>
+    </author>
+    <author>
+      <name>Parth Patwa</name>
+    </author>
+    <author>
+      <name>Subhankar Ghosh</name>
+    </author>
+    <author>
+      <name>Shreyas Dixit</name>
+    </author>
+    <author>
+      <name>Nilesh Ranjan Pal</name>
+    </author>
+    <author>
+      <name>Vipula Rawte</name>
+    </author>
+    <author>
+      <name>Ritvik Garimella</name>
+    </author>
+    <author>
+      <name>Amitava Das</name>
+    </author>
+    <author>
+      <name>Amit Sheth</name>
+    </author>
+    <author>
+      <name>Gaytri Jena</name>
+    </author>
+    <author>
+      <name>Vasu Sharma</name>
+    </author>
+    <author>
+      <name>Aishwarya Naresh Reganti</name>
+    </author>
+    <author>
+      <name>Vinija Jain</name>
+    </author>
+    <author>
+      <name>Aman Chadha</name>
+    </author>
+  </entry>
+</feed>

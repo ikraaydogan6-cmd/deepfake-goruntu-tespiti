@@ -1,0 +1,9 @@
+{
+ "aciklama": "v4 eğitim ve kalibrasyonundan çıkarılan telefon modelleri. Eşleşme: küçük harf, yalnız harf/rakam, alt dize (ör. 'iphone17' -> iPhone 17 Pro da çıkar; ihtiyatlı).",
+ "kaynak": {
+  "arkadas_seti_kilitli3": ["iPhone 17", "2312DRA50G", "Redmi Note 13 Pro 5G", "Redmi Note 8"],
+  "kilitli1": ["iPhone 15", "Redmi Note 13 Pro", "23117RA68G"],
+  "kilitli2": ["2303CRA44A", "2303ERA42L", "Redmi Note 12S", "23117RA68G"]
+ },
+ "modeller": ["iPhone 17", "2312DRA50G", "Redmi Note 13 Pro", "Redmi Note 8", "iPhone 15", "23117RA68G", "2303CRA44A", "2303ERA42L", "Redmi Note 12S"]
+}

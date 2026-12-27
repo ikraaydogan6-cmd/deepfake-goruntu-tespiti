@@ -1,0 +1,46 @@
+{
+ "model": "clipft_l14_l4",
+ "parcalar": [
+  "clipft_l14_l4"
+ ],
+ "esik": 0.20197141662240028,
+ "n": 54,
+ "varyantlar": {
+  "orijinal": {
+   "ort_skor": 0.09003295228575114,
+   "yapay_dedi": 0.09259259259259259,
+   "orijinale_gore_ort_fark": 0.0,
+   "orijinale_gore_ort_mutlak_fark": 0.0
+  },
+  "jpeg75": {
+   "ort_skor": 0.07613000295262921,
+   "yapay_dedi": 0.09259259259259259,
+   "orijinale_gore_ort_fark": -0.01390294933312193,
+   "orijinale_gore_ort_mutlak_fark": 0.01848295794075562
+  },
+  "kisa1536_jpeg90": {
+   "ort_skor": 0.08766573620960116,
+   "yapay_dedi": 0.1111111111111111,
+   "orijinale_gore_ort_fark": -0.0023672160761499844,
+   "orijinale_gore_ort_mutlak_fark": 0.011770828402842637
+  },
+  "kisa1024_png": {
+   "ort_skor": 0.08748006718923096,
+   "yapay_dedi": 0.1111111111111111,
+   "orijinale_gore_ort_fark": -0.0025528850965201855,
+   "orijinale_gore_ort_mutlak_fark": 0.011135761125910061
+  },
+  "kisa1024_jpeg90": {
+   "ort_skor": 0.08967313209238152,
+   "yapay_dedi": 0.12962962962962962,
+   "orijinale_gore_ort_fark": -0.0003598201933696314,
+   "orijinale_gore_ort_mutlak_fark": 0.012632564857119211
+  },
+  "kisa768_jpeg85": {
+   "ort_skor": 0.09149866013494493,
+   "yapay_dedi": 0.1111111111111111,
+   "orijinale_gore_ort_fark": 0.0014657078491937784,
+   "orijinale_gore_ort_mutlak_fark": 0.017015915083767916
+  }
+ }
+}

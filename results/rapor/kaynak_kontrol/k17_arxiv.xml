@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/kYZsqH9vPyDHy413DeFbLz570ik</id>
+  <title>arXiv Query: search_query=&amp;id_list=2110.00476&amp;start=0&amp;max_results=10</title>
+  <updated>2026-12-06T08:36:13Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=&amp;start=0&amp;max_results=10&amp;id_list=2110.00476" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2110.00476v1</id>
+    <title>ResNet strikes back: An improved training procedure in timm</title>
+    <updated>2021-10-01T15:09:22Z</updated>
+    <link href="https://arxiv.org/abs/2110.00476v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2110.00476v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The influential Residual Networks designed by He et al. remain the gold-standard architecture in numerous scientific publications. They typically serve as the default architecture in studies, or as baselines when new architectures are proposed. Yet there has been significant progress on best practices for training neural networks since the inception of the ResNet architecture in 2015. Novel optimization &amp; data-augmentation have increased the effectiveness of the training recipes. In this paper, we re-evaluate the performance of the vanilla ResNet-50 when trained with a procedure that integrates such advances. We share competitive training settings and pre-trained models in the timm open-source library, with the hope that they will serve as better baselines for future work. For instance, with our more demanding training setting, a vanilla ResNet-50 reaches 80.4% top-1 accuracy at resolution 224x224 on ImageNet-val without extra data or distillation. We also report the performance achieved with popular models with our training procedure.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-10-01T15:09:22Z</published>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Ross Wightman</name>
+    </author>
+    <author>
+      <name>Hugo Touvron</name>
+    </author>
+    <author>
+      <name>Hervé Jégou</name>
+    </author>
+  </entry>
+</feed>

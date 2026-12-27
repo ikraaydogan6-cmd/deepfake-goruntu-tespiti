@@ -1,0 +1,74 @@
+[
+ {
+  "dosya": "1_gercek_pixel9pro.jpg",
+  "etiket": "Gerçek · Google Pixel 9 Pro",
+  "kaynak": "data/raw/wikimedia_v5/Google_Pixel_9_Pro/e3362aa97bf909f0.jpg",
+  "lisans": "Wikimedia Commons, Amakuha, CC BY 4.0, 'Emmanuel United Church, Odessa, ON - 2025 - 5.jpg'",
+  "bolum": "cal",
+  "grup": "wiki5_cal",
+  "kalibrasyon_puani": 0.0143
+ },
+ {
+  "dosya": "2_gercek_motog84.jpg",
+  "etiket": "Gerçek · Motorola moto g84",
+  "kaynak": "data/raw/wikimedia_v5/motorola_moto_g84_5G/eb7f2d14ae62782b.jpg",
+  "lisans": "Wikimedia Commons, SilviaPen, CC BY-SA 4.0, 'Capo d'Orlando - Chiesa di Cristo Re - 2025-09-11 00-57-45 002.jpg'",
+  "bolum": "cal",
+  "grup": "wiki5_cal",
+  "kalibrasyon_puani": 0.0106
+ },
+ {
+  "dosya": "3_gercek_motoe7.jpg",
+  "etiket": "Gerçek · Motorola moto e(7)",
+  "kaynak": "data/raw/wikimedia_v5/motorola_moto_e_7/3a43086a63d8b615.jpg",
+  "lisans": "Wikimedia Commons, Rafael Deminicis, CC BY-SA 4.0, 'Bar Carango da Orla.jpg'",
+  "bolum": "cal",
+  "grup": "wiki5_cal",
+  "kalibrasyon_puani": 0.0139
+ },
+ {
+  "dosya": "4_yapay_midjourney7.png",
+  "etiket": "Yapay · Midjourney 7",
+  "kaynak": "data/raw/openfake_hf/midjourney_7/8f8adc0b7db20fb09fbd.png",
+  "lisans": "OpenFake (Hugging Face, ComplexDataLab/OpenFake), CC BY-NC 4.0",
+  "bolum": "cal",
+  "grup": "hf_midjourney-7",
+  "kalibrasyon_puani": 0.8165
+ },
+ {
+  "dosya": "5_yapay_gptimage15.jpg",
+  "etiket": "Yapay · GPT Image 1.5",
+  "kaynak": "data/raw/openfake_hf/gpt_image_1.5/0900ad781f12ea1de7e0.jpg",
+  "lisans": "OpenFake (Hugging Face, ComplexDataLab/OpenFake), CC BY-NC 4.0",
+  "bolum": "cal",
+  "grup": "hf_gpt-image-1.5",
+  "kalibrasyon_puani": 0.9397
+ },
+ {
+  "dosya": "6_yapay_sora2.png",
+  "etiket": "Yapay · Sora 2",
+  "kaynak": "data/raw/openfake_hf/sora_2/aaafbc74a3787f037657.png",
+  "lisans": "OpenFake (Hugging Face, ComplexDataLab/OpenFake), CC BY-NC 4.0",
+  "bolum": "cal",
+  "grup": "hf_sora-2",
+  "kalibrasyon_puani": 0.9602
+ },
+ {
+  "dosya": "7_yapay_dalle3.jpg",
+  "etiket": "Yapay · DALL·E 3",
+  "kaynak": "data/raw/telefon/yapay/dalle3_03.jpg",
+  "lisans": "ekibin ürettiği görsel (telefon test seti)",
+  "bolum": "cal",
+  "grup": "dalle3",
+  "kalibrasyon_puani": 0.9943
+ },
+ {
+  "dosya": "8_yapay_gemini_kacirilan.jpg",
+  "etiket": "Yapay · Gemini (model kaçırıyor)",
+  "kaynak": "data/raw/telefon/yapay/Gemini_Generated_Image_6j6l156j6l156j6l.jpg",
+  "lisans": "ekibin ürettiği Gemini görseli (telefon test seti)",
+  "bolum": "cal",
+  "grup": "gemini",
+  "kalibrasyon_puani": 0.0245
+ }
+]

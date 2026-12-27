@@ -1,0 +1,13 @@
+# torch ve torchvision CUDA indeksinden ayrıca kurulur (README'ye bakın):
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu130
+timm
+scikit-learn
+matplotlib
+gradio
+pillow
+numpy
+tqdm
+kaggle
+jupyter
+pyarrow
+pillow-heif
