@@ -1287,3 +1287,20 @@ Toplam yaklaşık **69 GB** açıldı. Bekleme klasörünün silinmesi 1037 sn s
 - Metinlerde GPS/e-posta/anahtar taraması: proje kayıtlarında yok. Wikimedia aday listelerinde fotoğrafçıların herkese açık e-postaları vardı (zaten hariç). `app/examples_v5/1_…` ve `2_…` Wikimedia fotoğraflarında fotoğrafçının yayınladığı GPS EXIF'i var (kamuya açık; dokunulmadı).
 - README GitHub için yeniden yazıldı. Sayılar: kalibrasyon yakalama 0,864 / günümüz gerçek 0,909 / AUC 0,987 (`secim_v5.md`), kilitli 4: 39/76, 101/117, dengeli 0,688, AUC 0,783 (`kilitli4_sonuc.md`). Model SHA-256 `cc5725dc…` dosyayla yeniden doğrulandı.
 - LICENSE eklenmedi: kullanıcıya soruldu.
+
+## 27 Aralık 2026 — GitHub kararları ve ilk commit
+
+- Kullanıcı kararları: MIT lisansı, eklenecek liste onaylandı, depo herkese açık (public), model GitHub Releases'e yüklenecek.
+- `LICENSE` eklendi: MIT, 2026, "İkra Aydoğan, Zeynep Aksu, Zafer Büyükyavuz". README'nin lisans bölümü buna göre güncellendi.
+- `.gitattributes` (`* -text`) eklendi: Git satır sonlarını dönüştürseydi, klonlanan protokol dosyalarının SHA-256 özetleri kayıtlarla tutmazdı. Bütün `*.sha256` kayıtları, depoya girecek dosyalarla tek tek karşılaştırıldı; hepsi tuttu.
+- Commit `abb39bb` (492 dosya; ilk hâli 0bc93ad, e-posta değişince yeniden yazıldı). Öncesinde kontrol edildi: `data/raw`, `.pt/.pth`, Grad-CAM, Drive listeleri ve yedekler yok.
+- Push yapılamadı: GitHub CLI (`gh`) bu bilgisayarda kurulu değil. Kullanıcıya soruldu.
+- Kullanıcı kararı: commit e-postası GitHub'ın gizli adresi (`…+ikraaydogan6-cmd@users.noreply.github.com`) olsun. Yalnızca bu depo için `git config user.email` ayarlandı (genel ayar değişmedi). Commit `--amend --reset-author` ile yeniden yazıldı (push öncesi olduğu için güvenli).
+- README "Hazırlayanlar" satırı GitHub profillerine bağlandı: İkra → `ikraaydogan6-cmd` (depo sahibi; kullanıcı adı git ayarından ve noreply adresinden), Zeynep → `zeynep-aksuu`, Zafer → `Zaff1`. Kullanıcı isteğiyle henüz commit edilmedi.
+
+## 27 Aralık 2026 — GitHub'a yükleme
+
+- GitHub CLI 2.108.0 kuruldu (winget), kullanıcı `ikraaydogan6-cmd` hesabıyla giriş yaptı (hesap kimliği 284275295, noreply adresiyle aynı). `gh auth setup-git` ile git, gh kimlik bilgisini kullanıyor.
+- Depo: https://github.com/ikraaydogan6-cmd/deepfake-goruntu-tespiti (public). İlk commit `abb39bb` push edildi.
+- Release `v1.0` — "v5 model (kilitli test 4)": `v5_v5_b8_ema_w_r336_best.pt`, 403.123.713 bayt. GitHub'ın hesapladığı özet `sha256:cc5725dc…c4c3b`, kayıttakiyle aynı. Doğrudan indirme bağlantısı oturum açmadan da çalışıyor.
+- README "Model ağırlıkları" bölümü: Releases'ten indirme (bağlantı + PowerShell komutu) ve SHA-256 doğrulaması. Profil bağlantıları ve bu not aynı commit'te.

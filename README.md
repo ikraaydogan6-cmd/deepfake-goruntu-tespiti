@@ -4,7 +4,7 @@ Yapay zekâ ile üretilmiş görselleri gerçek fotoğraflardan ayırmaya çalı
 Projenin asıl amacı yüksek bir sayı göstermek değil, modeli **önceden kaydedilmiş, tek seferlik kilitli testlerle
 dürüstçe ölçmekti.**
 
-**Hazırlayanlar:** İkra Aydoğan, Zeynep Aksu, Zafer Büyükyavuz
+**Hazırlayanlar:** [İkra Aydoğan](https://github.com/ikraaydogan6-cmd), [Zeynep Aksu](https://github.com/zeynep-aksuu), [Zafer Büyükyavuz](https://github.com/Zaff1)
 Ders: Çoklu Ortam · Aralık 2026
 
 ---
@@ -108,11 +108,16 @@ pip install -r requirements.txt
 
 ## Model ağırlıkları
 
-Model ağırlıkları **depoda yoktur** (dosya yaklaşık 385 MB, GitHub sınırını aşıyor).
+Model ağırlıkları depo dosyalarının arasında değil, **GitHub Releases'te** durur (dosya yaklaşık 385 MB).
 
-1. `v5_v5_b8_ema_w_r336_best.pt` dosyasını ekipten isteyin.
-2. Dosyayı `results/models/` klasörüne koyun.
-3. Doğru dosya olduğunu SHA-256 özetiyle doğrulayın:
+1. `v5_v5_b8_ema_w_r336_best.pt` dosyasını [v1.0 sürümünden](https://github.com/ikraaydogan6-cmd/deepfake-goruntu-tespiti/releases/tag/v1.0) indirip
+   `results/models/` klasörüne koyun. PowerShell ile:
+
+   ```powershell
+   Invoke-WebRequest https://github.com/ikraaydogan6-cmd/deepfake-goruntu-tespiti/releases/download/v1.0/v5_v5_b8_ema_w_r336_best.pt -OutFile results\models\v5_v5_b8_ema_w_r336_best.pt
+   ```
+
+2. Doğru dosya olduğunu SHA-256 özetiyle doğrulayın:
 
    ```powershell
    Get-FileHash results\models\v5_v5_b8_ema_w_r336_best.pt -Algorithm SHA256
